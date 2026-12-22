@@ -1,87 +1,87 @@
-# MiSide — AlwaysAI Mod (Peace Mode uchun)
+# MiSide — AlwaysAI Mod (for Peace Mode)
 
-> AI bilan to'liq gaplashish moduli. MiSide o'yinining Peace Mode rejimiga
-> qo'shimcha: Mita/Cappie endi **AI bilan haqiqiy suhbat quradi** — tayyor (scripted) gaplar emas.
+> Full AI conversation mod. Adds AI-powered dialogue to MiSide's Peace Mode:
+> Mita/Cappie now speak with **real AI responses** instead of pre-written (scripted) lines.
 
-## ⚠️ Ogohlantirish
-- Bu **fan-mod**, AIHASTO bilan aloqasi yo'q.
-- O'yin 0.93.2 (RePack SE7EN, 7launcher) bilan sinovdan o'tgan.
-- O'yinni ruxsatingizsiz ochish yo'q — o'zingiz ochasiz.
+## ⚠️ Warning
+- This is a **fan-mod**, not affiliated with AIHASTO.
+- Tested with game version 0.93.2 (RePack SE7EN, 7launcher).
+- You must launch the game yourself — the mod never opens it for you.
 
-## 🚀 Imkoniyatlar (AlwaysAI)
+## 🚀 Features (AlwaysAI)
 
-### Asosiy tugmalar
-| Tugma | Vazifa |
+### Main controls
+| Key | Action |
 |---|---|
-| **T** | AI chat oynasini ochadi (menyu emas, darhol yozish) |
-| **Enter** | Yozganingizni yuboradi |
-| **ESC** | Chatni yopadi (mouse bo'shaydi) |
-| **E** | Interaksiya (Peace Mode menyusi) |
+| **T** | Opens the AI chat input (directly, not a menu) |
+| **Enter** | Sends your message |
+| **ESC** | Closes the chat (frees the mouse) |
+| **E** | Interact (Peace Mode menu) |
 
-### To'liq AI
-- **Har xil joyda AI**: yurib yurganingizda Mita o'zi AI bilan gapiradi (idle talk).
-- **Har bir hodisada AI**: sillash (head pat), quchoqlash (hug), sovg'a (gift), ovqat (meal/cook), uyqu (sleep) — hammasi AI reaksiyasi bilan.
-- **Kontekst 1M token**: 2000 xabar suhbat tarixi, model `qwen/qwen4-35b-a3b` (native 1M context).
-- **Xotira**: har Mita uchun alohida memory fayl, avtomatik compact qilinadi.
-- **HUD ko'rsatkichi**: yuqori o'ng burchakda `2.2K/1M (1%)` — qancha kontekst ishlatilgani.
-- **Ovoz (TTS)**: Edge-TTS orqali Mita AI javoblarini ovoz bilan aytadi (default o'chiq, yoqish mumkin).
+### Full AI
+- **AI everywhere**: while you walk around, Mita talks with AI (idle talk).
+- **AI for every event**: head pat, hug, gift, cooking, meals, sleep — all get AI reactions.
+- **1M token context**: 2000-message chat history, model `qwen/qwen4-35b-a3b` (native 1M context).
+- **Memory**: separate memory file per Mita, auto-compacted.
+- **HUD indicator**: top-right corner shows `2.2K/1M (1%)` — how much context is used.
+- **Voice (TTS)**: Edge-TTS makes Mita speak AI answers out loud (off by default).
 
-## 📦 O'rnatish
+## 📦 Installation
 
 ```
-1. D:\MiSide papkasini oching (o'yin papkasi).
-2. BepInEx\plugins\ papkasida AlwaysAI.dll va MiSidePeaceMode.dll tursin.
-3. O'yinni oching (MiSideFull.exe yoki 7launcher).
-4. Asosiy menyu → Peaceful Mode.
-5. 7 Mita ichidan tanlang (masalan Cappie).
-6. T tugmasini bosing va gaplashishni boshlang!
+1. Open the D:\MiSide folder (the game folder).
+2. Make sure BepInEx\plugins\ contains AlwaysAI.dll and MiSidePeaceMode.dll.
+3. Launch the game (MiSideFull.exe or 7launcher).
+4. Main menu → Peaceful Mode.
+5. Pick one of the 7 Mitas (e.g. Cappie).
+6. Press T and start talking!
 ```
 
-## 🔧 Sozlamalar
+## 🔧 Settings
 `BepInEx\config\com.abubakr.miside.alwaysai.cfg`:
 
-| Sozlama | Default | Tavsif |
+| Setting | Default | Description |
 |---|---|---|
-| Enabled | true | Plugin yoqilganmi |
-| EOpensChat | false | E ham darhol chat ochsinmi |
-| AiIdleTalk | false | Idle AI (o'zi gapirishi) — eksperimental |
-| AiTopics | true | Talk mavzulari AI orqali |
-| HistoryLimit | 2000 | Kontekst xabarlar soni |
-| MaxTokens | 800 | Javob token limiti |
-| TTS | false | Ovoz bilan gapirish |
-| Voice | en-US-AnaNeural | Edge-TTS ovozi (Cappie'ga mos) |
+| Enabled | true | Plugin on/off |
+| EOpensChat | false | E also opens chat directly |
+| AiIdleTalk | false | Idle AI (Mita speaks on her own) — experimental |
+| AiTopics | true | Talk menu uses AI |
+| HistoryLimit | 2000 | Context messages count |
+| MaxTokens | 800 | Response token limit |
+| TTS | false | Speak answers aloud |
+| Voice | en-US-AnaNeural | Edge-TTS voice (fits Cappie) |
 
-## 🧠 AI sozlamalari (kr.miside.peacemode.cfg)
-`[AiChat]` bo'limida:
+## 🧠 AI settings (kr.miside.peacemode.cfg)
+In the `[AiChat]` section:
 ```
 Enabled = true
 Endpoint = https://integrate.api.nvidia.com/v1/chat/completions
 Model = qwen/qwen4-35b-a3b
-ApiKey = <SIZNING KALITINGIZ>
+ApiKey = <YOUR KEY>
 ```
-API kalitini **o'zingiz kiriting** (bu repoda yo'q — xavfsizlik uchun).
+Enter your own API key (not included in this repo — for security).
 
-## 📁 Repozitoriya tuzilishi
+## 📁 Repository structure
 ```
 MiSide/
-├── AlwaysAI/            # Asosiy mod (Harmony patchlar, AI chat, HUD)
+├── AlwaysAI/            # Main mod (Harmony patches, AI chat, HUD)
 │   ├── Plugin.cs
 │   ├── AlwaysAIHooks.cs
-│   ├── FullAIHooks.cs   # Hodisalar AI (pat/hug/gift/meal/sleep)
+│   ├── FullAIHooks.cs   # Event AI (pat/hug/gift/meal/sleep)
 │   ├── HudContextPatch.cs
-│   ├── VoicePlayback.cs # TTS ijro
+│   ├── VoicePlayback.cs # TTS playback
 │   └── InputLimitPatch.cs
-├── TTS/                 # Edge-TTS protsessori
-├── Patcher/             # MiSidePeaceMode.dll characterLimit patchi
-├── LoveMod/             # Eski sevgi modlari (Kiss/Hug) + ikonka
+├── TTS/                 # Edge-TTS processor
+├── Patcher/             # MiSidePeaceMode.dll characterLimit patcher
+├── LoveMod/             # Old kiss/hug mods + icons
 ├── BepInEx/plugins/     # AlwaysAI.dll + MiSidePeaceMode.dll
 └── README.md
 ```
 
-## ⚖️ Litsenziya
-Fan-mod. MiSide (c) AIHASTO. Kod MIT.
+## ⚖️ License
+Fan-mod. MiSide (c) AIHASTO. Code is MIT.
 
 ---
-**Yaratuvchi**: misrabubakr
-**O'yin**: MiSide 0.93.2 (RePack SE7EN)
-**Mod turlari**: AlwaysAI v1.0, MiSidePeaceMode v1.1.3
+**Author**: misrabubakr
+**Game**: MiSide 0.93.2 (RePack SE7EN)
+**Mod versions**: AlwaysAI v1.0, MiSidePeaceMode v1.1.3
