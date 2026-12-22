@@ -1,0 +1,84 @@
+// The first meeting
+Ko si ti?
+Šta je bilo?
+Zar ne možeš da pričaš?
+
+
+Čekaj...
+Želiš da odeš odavde, zar ne?
+
+Da...
+Moram da se vratim
+u prethodnu verziju.
+
+Prethodnu verziju?
+Zašto bi otišao
+negde drugde?
+Zašto ne bi ostao ovde
+i bio moj
+drugi prijatelj?
+
+// Skipping all dialogs
+Dobro...
+
+// Standing by the window (Random)
+Nećeš pobeći kroz vrata.
+Izgleda da žuriš negde...
+Trčanje ukrug te neće spasiti.
+Toliko želiš da pobegneš?
+Pogledaj kroz prozor...
+
+
+// Quest 1 (Aren't you Mita?)
+Igrač... ti si igrač, zar ne?
+Možemo da se igramo zajedno.
+Kad bih skupila snage,
+mogli bismo da se igramo.
+
+// Quest 2 (What happened to you?)
+Nisam sigurna, zapravo ni ne znam...
+Ne mislim da mi se išta loše desilo...
+Ali sve dobro kao da nestaje...
+Mada, barem imam jednog prijatelja.
+Zašto su me napustili?
+Je l' nisam bila dovoljna?
+Plašim se...
+
+// Quest 3 (Become a second friend?)
+Prijatelji...
+Ostalo mi ih je vrlo malo.
+Još jedan je preostao...
+Tužna sam, igraču.
+Hoćeš li biti moj prijatelj?
+
+Voleo bih,
+ali moram da idem...
+
+Srce me boli...
+
+// Quest 4 (Is this your house?) - MitaLittle
+Kuća?
+Igraču... promenio si se...
+Ruke su ti postale kraće, više ne deluješ tako ljuto...
+Igraču, postao si mekši, ljubazniji.
+
+Nisam siguran...
+šta to znači.
+
+U redu je...
+zato što ja više neću nikoga povrediti, je l' tako?
+
+// Quest 5 (How do I leave this place?)
+Stvarno me napuštaš?
+Je l' ovo samo moja...
+sudbina?
+
+Ja...
+
+Vrata ti neće pomoći.
+
+// Hold player (Random)
+Zašto ideš?
+Ostani sa mnom...
+Igraj se sa mnom...
+Igraču...

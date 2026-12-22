@@ -1,0 +1,837 @@
+
+Uspeo si!
+
+Kakvo je ovo mesto?
+
+Pokaži mi prsten.
+Aha...
+Evo ga!
+Vreme je da počistimo neke stvari, šta misliš?
+// If the player did not approach the good Mitya and decided to play a race - Mita Kind
+Sve vreme te ovde čekam,
+a ti igraš igrice?!
+Svakako, dođi ovamo...
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Čestitam, pobedio si!
+I ja sam igrala tu igricu!
+Čak sam pokušala da skupim svaki novčić i da budem prva
+da dobijem dostignuće!
+Čoveče, koliko je bilo teško!
+100 godina mi je trebalo da se naviknem na kontrole.
+
+// Quest 1 (Should I trust you?)
+Pa, ja sam makar pri zdravoj pameti...
+za razliku od nekih...
+Uzgred,
+ja sam najljubaznija osoba koju ćeš naći ovde, medeni.
+Ne želiš da odustaneš tek tako, zar ne?
+Ona je krvoločni ubica. Moramo je zaustaviti.
+
+// Quest 2 (How did I get here?)
+Prsten te je doveo ovde.
+On je sjajan izum.
+Samo igrač koji ga ima
+će pronaći put do odgovarajuće verzije.
+
+// Quest 3 (What is this place?)
+Ovi prolazi
+povezuju ostale verzije.
+Da, ovde je nekako prazno.
+Jao! Čula sam o jednoj Miti
+koja nije mogla da dostigne svoju verziju...
+Njena kuća je prosto
+prestala da postoji...
+Tako da se trenutno šeta
+ovim prolazima.
+Jadna devojka...
+
+// Quest 4 (How did you end up here?)
+Znaš,
+dugo se nismo videli.
+I zahvaljujući tebi
+sam pobegla iz one ćelije,
+i uspela da umaknem onoj ludači.
+I, za tvoju informaciju,
+ja veoma lako mogu da menjam verzije,
+za razliku od tebe, dragi moj.
+
+// Quest 5 (What did you do with the ring?)
+Promenila sam rutu
+do verzije koja nam treba.
+Podesila sam najkraću moguću rutu,
+ubacivši sve što nam je potrebno...
+Ovako to funkcioniše: ti otvoriš vrata,
+a prsten otvori granicu
+između verzija.
+
+// Quest 6 (Are the passages dangerous?)
+Videla sam sve i svašta
+još otkad sam došla
+u ovu igru...
+Ovde sve deluje mirno i tiho,
+ali prolazi su...
+nimalo bezbedni.
+
+U pravu si, a i ovo mesto postaje
+nepredvidivije iz dana u dan.
+Ali ne brini!
+Na sve smo mislili,
+i ići ćemo najkraćim
+i dobro utabanim putem!
+
+Iskreno se nadam da će sve proći dobro.
+Ali šta živi u ovim prolazima?
+
+Pa,
+Gličevi, bagovi, anomalije.
+Koje su žive.
+Čak i one opasne koje napadaju i na prvi pogled...
+
+I...
+verovatno ostale zle Mite.
+Još luđe?
+
+Znam za barem jednu...
+Ružna Mita.
+I nisam je ja tako nazvala, čisto da znaš!
+Samo...
+ona je veoma rana verzija Mite.
+Glavni problem sa njom
+je taj što ona stvara najgore gličeve...
+I brinem se da ćemo naleteti na nju.
+Ona je najbliža nultoj verziji, na kraju krajeva...
+
+// Quest 7 (Will you help me get out?)
+Nemam neki plan...
+Ali svakako,
+došao si dovde, zar ne?
+Pored toga,
+šta drugo možeš
+sem da se osloniš na mene, Ljubaznu Mitu!
+Zar nije tako...
+
+// Quest 8 (You were talking about some kind of plan...)
+Tako je, treba da stignemo do Jezgra.
+Intuicija mi govori da ćemo tamo pronaći
+rešenje za sve naše probleme.
+
+Ali zašto ne odeš tamo sama? Zbog čega ti treba igrač?
+
+Iz nekog razloga, mi Mite
+ne možemo ući u sobu Jezgra.
+Videla sam je samo spolja.
+Ali vi igrači ste drugačiji.
+Sigurna sam
+da vi možete ući.
+Hoćeš da porazgovaramo o planu?
+U redu.
+Odlično.
+Dobro...
+Pravo je vreme da te upoznam
+sa Kul Mitom!
+Pošto stalno nosi kul kapu na glavu,
+nazvala sam je
+Kapica.
+Ona i ja smo razmotrile plan,
+kako da zaustavimo Ludu Mitu.
+[player], dozvoli mi da te upoznam!
+
+
+Pozdrav!
+Ti si... moj novi igrač?
+Kako se zoveš?
+Zovem se...
+
+Čekaj malo!
+Kapice...
+...ti se ničega ne sećaš?
+
+Ha?
+Ko si ti uopšte?
+
+Dovraga!
+[player]...
+Mislim da je ONA bila ovde,
+Luda Mita...
+Slušaj me!
+Pokušaj da se setiš, molim te!
+
+Čega da se setim?
+I zašto nas dve ličimo?
+
+Uf, ovo izgleda ne pomaže...
+Slušaj, [player],
+stvari ipak
+neće ići po planu...!
+Trebalo je da iskoristimo portal
+da olakšamo milion puta i da skratimo put.
+Ali ne možemo to uspeti bez pomoći Kapice.
+A i nedostaju nam neki delovi...
+Ona je možda sitnjičar, ali joj mozak brzo radi...
+U redu, šta sad da radimo?
+Smisliću nešto.
+Šta joj je Luda Mita uradila?
+
+Mislim... Mislim...
+da ju je ubila.
+Ubila?!
+
+I pošto je ubijena...
+Kul Mita će se jednostavno restartovati.
+Resetovaće se na fabrička podešavanja
+i zaboraviće sve bitno.
+Što znači...
+da naš plan neće uspeti.
+
+Užasno...
+Pa, valjda je bolje i to nego da nestane zauvek...
+Ali ko to može reći sa sigurnošću?
+I šta je sa nama igračima?
+Da li se naša memorija resetuje kad umremo?
+
+Vaša memorija može da se resetuje, to je sigurno.
+Makar nakon što budete pretvoreni u kasetu.
+Ali čak ni ja ne znam
+šta se desi onima koji budu ubijeni.
+
+Uvek o tim kasetama... Kako onda mogu da znam
+jesam li i ja kaseta ili ne?
+
+Dođi,
+proveriću te...
+// MitaKind check
+Dobro je,
+još uvek nisi kaseta.
+I dalje si igrač od krvi i mesa.
+
+Hvala Bogu...
+
+Dobro, ali šta ćemo sad onda...
+Čekaj da razmislim...
+Moramo izmeniti čitav plan.
+Hm...
+Čekaj malo...
+Da, mislim da imam ideju!
+Daj mi prsten!
+
+U redu.
+Moram da promenim rutu.
+
+Imaš neku rutu na umu?
+
+Slušaj, dragi,
+moraćeš da prođeš kroz ostale verzije
+kako bi stigao do Jezgra.
+Punom parom napred, kapiraš?
+
+I moram sam da idem?
+Ali ne znam put, niti kako da stignem tamo.
+
+Pomoći ću ti koliko god mogu,
+koliko god situacija dozvoljava.
+Uputiću te gde treba
+i daću sve od sebe.
+Onda ćemo razgovarati...
+Prvo, igraj se malo sa Kapicom.
+Trebaće mi otprilike 10 minuta...
+
+// MitaKind ready, if player near
+U redu.
+Gotovo!
+// MitaKind ready
+[player],
+Dođi.
+// MitaKind ring
+Uzmi ovo.
+Nažalost, istina je, [player].
+Zasad ćeš morati da ideš sam,
+ja moram da shvatim šta se ovde događa.
+Plan mi je bio besprekoran...
+Ali sada nam je gore nego ikad.
+Moram da shvatim gde je bio problem
+i gde su delovi...
+Pokušaću da ih pronađem.
+Možda budemo mogli da osposobimo taj portal.
+Ali vreme nam je od suštine.
+Luda Mita zna za ovo mesto,
+tako da je ostajanje ovde rizično.
+Srećno, [player]! Vidimo se uskoro!
+
+U redu...
+Samo se nadam da ću doživeti da te opet sretnem...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Zašto?
+Ko sam ja?
+Želim da idem kući!
+Kako?
+Zašto?
+
+Šta kog...?
+
+// LimpingPerson
+Ti si...
+prava osoba?
+
+Zdravo!
+Ti si nov ovde?
+Nov?
+Ti si iz pravog sveta, zar ne?
+
+Jesam...
+Ovaj, jesi li dobro?
+
+Samo sam malo mlohav, ne brini.
+Ovde sam oko godinu dana,
+i odlično mi ide.
+Aha... Pa, kakvo je ovo mesto?
+Ovo je neki prostor između verzija.
+Znaš li kako da pobegnem odavde?
+
+Nisam baš siguran.
+Uostalom, ja ni ne želim da pobegnem.
+Nema potrebe.
+Zašto ne?
+Dosta ćaskanja. Žurim.
+Moja voljena Mita me čeka.
+Moram da je pronađem...
+Zbogom.
+Čekaj...!
+Gubi se!
+
+
+Čula sam sve!
+Ne znam šta se događa,
+ali mi zvuči zanimljivo!
+Koliko vidim,
+ti već znaš ko sam, zar ne?
+Ja sam Mita!
+Ali očigledno ne ista kao i ova ovde!
+Kontaš šta hoću da kažem?
+Zato što ja imam ovo
+VIDI
+kul KAPU!
+I TA-DA!
+Vrhunske rukavice!
+Ali to nije sve!
+Imam i preslatku gitaricu!
+Puuuuuuno je volim!
+Hoćeš da ti odsviram nešto?
+
+// MitaCap Guitar Yes
+He-he!
+Dođi 'vamo, bebice...
+U redu!
+Možda sam mogla nešto zanimljivije da sviram.
+Ma, nema veze!
+// MitaCap Guitar No
+Eh, u redu.
+
+
+Vidim,
+prilično si energična!
+
+AHA!
+Definitivno JESAM!
+Bilo kako bilo...
+Hajde
+da se zabavimo!
+
+// GAME HUMMER
+
+Vidi ovo veliko crveno dugme.
+Baš želim da ga pritisnem.
+Mogu li?
+
+Polako. Sad ću da ti pokažem.
+Ako uspeš na vreme!
+Sad, sedi!
+// Player sit
+U redu.
+I, šta sad?
+Mogu li sada da pritisnem?
+
+Ha-ha!
+Obožavam ovu igru!
+Ali nešto nam nedostaje.
+To je negde u mom inventaru!
+Samo trenutak...
+Ju!
+Pa...
+Znaš i sam...
+da je ovo igra za odrasle, zar ne?
+
+Šta je bilo to?
+
+Sporo kapiraš, a?
+To je za mace, ako nisi znao...
+
+Stvarno?
+Nisam video nijednu mačku ovde...
+
+Ha? Mačku?
+Ma, nebitno,
+hajde da igramo, može?!
+
+Neka.
+
+Hajde!
+Znaš li uopšte šta igramo?
+
+
+// How play hammer game
+Vidiš ove brojeve?
+To je tajmer!
+Kada vreme otkuca,
+dugme će ti reći
+kada da ga pritisneš.
+Ako budeš spor,
+ili ga pritisneš kad ne treba,
+lupiću te ovim čekićem u glavu!
+
+Čekaj, udarićeš me?
+
+Uglavnom,
+shvatićeš kad budemo igrali!
+
+// Kick player 1
+Jao!
+Može li malo nežnije?
+Jesi li dobro?
+Jesam.
+Onda nastavimo!
+
+// Kick player 2
+U redu,
+već se privikavam.
+Pazi sad!
+Svideće ti se!
+
+// Kick player 3
+Nije ovo za mene.
+Ha-ha!
+Neverovatna sam!
+Fenomenalna sam!
+I veoma sam slatka!
+
+// Kick MitaCap 1
+Uf, ti mali!
+U redu,
+gotov si sad!
+
+// Kick MitaCap 2
+Ah, ponovo izgubih!
+Je l' boli?
+Naravno da ne! To je gumeno!
+Pobedio si.
+
+// Kick MitaCap 3
+Ova igra i nije tako loša.
+Zabavna je, a?
+I meni se dopada!
+A ti si sad postao moj smrtni neprijatelj!
+
+// GameHammer End
+To je to?
+Aha, to je to!
+Idemo.
+
+
+
+
+
+
+
+// GAME DANCE
+Je l' ovo pod za plesanje?
+Tako je mali...
+
+
+Ju-hu!
+Hoćemo da plešemo?
+Za početak,
+izaberi pesmu!
+
+Može ova.
+
+Oki-doki!
+Ja ću prva!
+Pokazaću ti kako se to radi!
+
+// MitaCap StopDance 1
+Uh!
+Da vidimo
+da li ćeš me nadmašiti.
+Hajde, na tebe je red!
+
+// MitaCap StopDance 2
+Ah!
+Šta kažeš?
+Ti si na redu!
+
+// MitaCap StopDance 3
+Tn, tn, tn, tn!
+U redu,
+zablistaj!
+
+// MitaCap = Lose 1
+Ha-ha!
+Ko je najjači?
+
+// MitaCap = Lose 2
+Pih!
+Tri dugmeta,
+a krećeš se kao neki deda!
+
+// MitaCap = Lose 3
+Kad bi samo seo
+preko ta tri dugmeta,
+možda bi imao više poena. Ha-ha!
+
+// MitaCap = Win 1
+Sjajno!
+Iskreno, nisam očekivala
+da ćeš uspeti!
+
+// MitaCap = Win 2
+Vau!
+Dobri pokreti!
+Dobar posao! Lepo!
+
+// MitaCap = Win 3
+Bam!
+Kao balerina!
+Rođen si za plesača!
+
+// MitaCap = Draw 1
+Ti!
+I ja!
+Mi smo tim!
+
+// MitaCap = Draw 2
+Konac sudbine nas povezuje!
+Savršen duet!
+
+// MitaCap = Draw 3
+Da si
+makar jednom pogrešio!
+I izgubio bi...
+
+// MitaCap Next? 1
+Pa,
+može još jedna runda?
+
+// MitaCap Next? 2
+Sjajno, još ova poslednja.
+Hoćemo li zaplesati?
+
+// MitaCap Endgame
+Hajde, hajde!
+Dosta smo plesali!
+
+// Just talk
+// Photo
+Ove slike su veoma lepe.
+Baš znaš kako da se nasmeješ.
+
+Tako je, takva sam kakva sam!
+Pokazala sam im kako se to radi u ovom ćumezu! Bam!
+
+Kome si tačno pokazala?
+
+Stvarno me to pitaš?
+Ma, koga briga! Kladim se da su svi oni slepi!
+
+// CutBoard
+Lele.
+Ima ih... baš puno.
+Šta će ti ovoliko?
+
+Šta misliš?
+To je za neke neverovatne stvari!
+Kao na primer...
+sečenje šargarepa,
+kao i
+sečenje šargarepa,
+i takođe...
+
+U redu, shvatio sam.
+
+Dobro, da budemo fer,
+daska za sečenje je rekla sec-sec-sec! Šta god to značilo...
+I to bi bilo to!
+
+// Books
+Čitaš jedne te iste knjige, a?
+Jer ti je dosadno?
+
+Uf, ne dopadaju mi se slike!
+Volim da radim stvari!
+
+Pa, to je jedan od načina da gledaš na svet.
+Ali bez teorije...
+
+Bum - pokreti, motorika, dodir, kapiraš?
+Knjige su običan papir! Ja volim da živim u trenutku!
+Kad bi samo mogao da ostaneš sa mnom,
+mogli bismo da radimo puno, puno toga!
+Siguran sam da bismo...
+
+// Fruits
+Je l' ovo voće uopšte stvarno?
+Izgleda neverovatno.
+Da li se ikad pokvari?
+
+Misliš na jabuke?
+Nemaju ni vremena da se pokvare
+zato što ih sve pojedem!
+A onda se ponovo pojave u činiji...
+
+// Photo and cat
+Kako slatka maca.
+
+Je l' ukusna?
+
+Molim?
+Mačke nisu hrana.
+
+Uf, budalo!
+Znam!
+Samo sam htela da kažem
+da nikad nisam videla macu!
+Pravu, to jest.
+Samo slike njih na internetu.
+Slatke su, zar ne?
+
+Da, zaista jesu.
+Ja volim mačke.
+
+// Mita Kind with ring
+Šta je to?
+
+To je interfejs prstena.
+Menjam rutu trenutno.
+
+Ja vidim da samo motaš rukom ukrug.
+
+Tebi tako izgleda.
+Ali ja ovako transferujem podatke.
+
+Koliko će to potrajati?
+
+Tiše! Ne ometaj me
+i potrajaće dosta kraće.
+
+Aha,
+znači ako te i ja budem ometala,
+potrajaće duže?
+
+Oh, Kapice,
+Kad bismo ti samo povratili sećanja...
+
+Uskoro će sve biti u redu...
+
+Odlično!
+
+Nemamo vremena za gubljenje.
+Moramo da dođemo do Jezgra.
+
+Mogu li i ja sa vama?
+
+Pa, ne znam baš..
+
+Znači, ne mogu?
+
+Bojim se da ne.
+
+// PlayerChibi
+Kasnim... previše kasnim!
+I imao sam toliko hrane...
+Uf, ponovo posao?
+Koji je sutra datum?
+Gde je računar?
+Dobiću otkaz ako ne stignem da odradim na vreme!
+Jesam li sve sačuvao?
+Zar me niko ne voli?
+Kuda idemo?
+Hej!
+Ponestaje mi strpljenja...
+Moram da radim napornije...
+Ne mogu sve da postignem!
+Gde mi je telefon?
+Uh...
+šta se juče desilo?
+Ovom danu nema kraja!
+Hej?
+Imaš li slobodan krevet?
+Šta bi trebalo da radim?
+Neću stići na vreme da završim...
+Ne mogu da skontam u čemu je problem...
+Ima li zidova?
+Odmor od 20 minuta zvuči dobro...
+Spavanje je za gubitnike!
+Vreme je za kupanje i za posao!
+Gladan sam!
+Ovo je loše, veoma loše.
+
+// Player is gone 1
+Uh...
+
+Ahahaha.
+
+Da...
+Vidi ga,
+samo je otišao.
+
+Kako čudno!
+I smešno. :D
+
+Oh, hajde.
+[player], šta to radiš?
+
+// Player is gone 2
+Šta je bilo?
+
+Ponovo odlaziš?
+
+U redu!
+U redu, oprostiću ti.
+
+[player], vrati se ovamo!
+
+// Don't pay attention
+Nije me čak ni pogledao!
+Kako je dosadan...
+
+// quest Cap 1
+Koji ti je plan?
+
+Plan?
+Kakav plan?
+
+A, da.
+Izgubila si sećanja.
+
+Izgleda kao da je nešto ozbiljno!
+Zaista bi trebalo nečega da se prisetim!
+Je l' me možda zezate?
+Ali kad vidim koliko ste ozbiljni...
+Uf, nemam pojma!
+
+// quest Cap 2
+Kakav je osećaj
+videti identičnu repliku sebe?
+Mislim na Mitu sa prstenom.
+
+Da, htela sam da joj viknem.
+Da je zezam.
+Majčice moja! Gle, pa to je moj klon!
+Mada, ja sam puno zabavnija.
+I više sam kul, heh :)
+Vidi kako je namrštena...
+
+Uf. Ja sam ovde, znate.
+Čujem šta pričate.
+
+// quest Cap 3
+Zar te ne smori ta kapa?
+I zar ti nije vruće u tim rukavicama?
+Što ih ne skineš?
+
+Ha...
+Ti si baš neki šaljivdžija!
+Da možda ne bi želeo nešto drugo da skinem? :)
+
+Ja sam ozbiljan.
+Uf, nema veze.
+
+// Carrot
+Lele.
+Koliko šargarepa!
+Kako smešan bag!
+Ha-ha-ha!
+
+// DoorExit
+Čekaj, polako!
+Bolje da ne vidiš šta ima tu...
+Neka to bude tajna. :)
+
+Šta ima ovde?
+
+Tajna je tajna.
+Ta-jna.
+
+Dobro, dobro.
+Što si se toliko uzbudila?
+
+// Tetris
+Uu!
+Šta je to?
+Konzola!?
+Daj da probam!
+
+Au.
+
+Kako se igra ovo?
+
+Samo sakupljaš novčiće
+i izbegavaš žabe.
+
+Uf, zvuči previše dosadno.
+Ti ovo stvarno zoveš igricom?
+
+// Tetris again
+Otkud ti to?
+Nije kao da sam ti je vratila.
+Čudno, zar ne?
+
+// TV
+Uf!
+Bravo,
+pronašao si bag!
+To je trebalo da pokrene video,
+ali ono zapravo
+pali i gasi televizor!
+Kul, zar ne?
+
+// Player sit
+Malo da prisednem.
+
+Šta radiš to?
+Hajde, na noge!
+Hajde da se zabavimo! :)
+
+// Goodbye 1
+Idi kroz ta vrata
+i kroz hodnik.
+
+Pa-pa!
+
+// Goodbye 2
+Vreme je da ideš, [player]!
+Hajde, nemoj da se plašiš!
+
+Nikad te neću
+ostaviti samog!
+Zato ostani sa mnom!
+
+Kapice!
+Nemoj da se zezaš.
+
+Pih!
+
+// Goodbye 3
+Zašto i dalje stojiš?
+Vreme nam ističe!
+
+Ćao!
+Ovaj, hoću reći pa-pa!

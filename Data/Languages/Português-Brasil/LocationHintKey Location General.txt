@@ -1,0 +1,132 @@
+Pressionar
+Falar
+Colocar anel
+Procurar o botão
+Apertar
+Ficar de pé
+Pegar o Anel
+Deletar jogo
+Terminar
+Pressionar
+Parar
+Correr
+Abrir mensagem
+Baixar aplicativo
+Iniciar aplicativo
+Falar
+
+Pegar bateria
+
+Checar
+Colocar de volta
+Entregar a tesoura
+Recusar
+Comer
+Levanta-se
+Tenta ficar em pé
+Tomar os comprimidos
+Aceitar o molho
+Pegar as cartas
+Olhar cartas
+Esconder cartas
+Direita
+Esquerda
+Jogar carta
+Ficar
+Recusar
+
+Cartuchos
+Abrir
+
+Beber suco
+Recusar
+
+Mover para a direita
+Mover para a esquerda
+Pular
+Agachar
+Atacar
+
+Virar para a direita
+Virar para a esquerda
+Colocar de volta
+
+Soltar
+
+Acordar
+Sentar-se
+Levanta-se
+Ligar o computador
+Comer o miojo
+Terminar
+Ir dormir
+
+Encontrar mais peças
+
+Toca aí!
+Melhor não
+
+Eu sei
+Eu não sei
+Bater fraco
+Bater com força
+Apertar!
+
+Esquerda
+Meio
+Direita
+
+Direita
+Selecionar
+Esquerda
+
+Mais uma
+É o bastante
+
+Interferir
+
+Puxar alavanca
+
+Selecionar direita
+Selecionar esquerda
+
+Virar à direita
+Virar à esquerda
+Pular
+Abrir porta
+
+Selecionar o jogo
+Parar de jogar
+Continuar
+Jogar
+
+
+Fechar porta
+
+Direita
+Esquerda
+Baixo
+Cima
+
+Dar um passo para trás
+Pressione um botão
+
+Comer
+Beber
+Pegar um hambúrguer
+Pegar um pão achatado
+Adicionar leite
+Adicionar açúcar
+Adicionar farinha
+Adicionar óleo
+Adicionar um ovo
+Misture
+Adicione a mistura
+Vire
+Demais
+
+Eles ficam bem em você
+Só tira isso
+
+Fala comigo
+Não precisa

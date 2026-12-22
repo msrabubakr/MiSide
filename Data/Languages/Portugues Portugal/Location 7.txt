@@ -1,0 +1,19 @@
+// Nomes das faixas
+Cracker
+Bubble drink
+Balão
+// Missão nenhuma
+Deixa estar.
+// Missão "Conhecendo a Mita Bondosa"
+Devo confiar em ti?
+Como é que eu vim parar aqui?
+Que lugar é este?
+Como vieste parar aqui?
+O que fizeste com o anel?
+As passagens são perigosas?
+Ajudas-me a escapar?
+Mencionaste um plano.
+// Missão MitaCap
+Lembraste de alguma coisa?
+O que achas da Mita que tem o anel?
+Usas sempre esse chapéu?

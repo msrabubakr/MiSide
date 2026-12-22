@@ -1,0 +1,11 @@
+// Quest none
+Nieważne.
+// Quest
+Jesteś Mita, prawda?
+Co ci się stało?
+Zostać twoim drugim przyjacielem?
+Czy to twój dom?
+Jak mogę opuścić to miejsce?
+
+// TV
+PREMIERA!

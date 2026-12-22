@@ -1,0 +1,246 @@
+
+Čekaj, polako!
+Budi tih...
+Opasno je ići dalje.
+Nego...
+kako si došao ovde?
+
+Ovaj...
+Prsten otvara odgovarajuća vrata.
+Iskreno, pojma nemam kako funkcioniše.
+
+Prsten?
+
+Šta je ovo mesto?
+Previše je mračno.
+
+Reći ću ti kasnije.
+Za sada, idi do izlaza.
+Sretnimo se u arkadnoj mašini.
+
+
+
+Požuri, ne odugovlači!
+
+
+// After mini-game
+Pa, kapiraš li poentu igre sada?
+
+Ja sam napravljen od krvi i mesa, a vi od modela skeletona?
+
+Ou!
+Zvuči jezivo kad tako kažeš.
+Ali, da. To je suština.
+
+Dobro, ali zašto treba to da razumem?
+
+Misliš da sam se šalila kad sam ti rekla
+da je opasno ići dalje?
+Naići ćeš na... napuštene modele...
+One koje su "greška".
+Agresivne su i možda budu pokušale da te ubiju.
+
+Šta onda treba da radim?
+Samo ću ići
+gde god se vrata otvore.
+
+Vau!
+Onda im ne okreći leđa.
+I ne ispuštaj ih iz vidokruga!
+Postide se kad ih gledaš,
+toliko da se ukoče u mestu.
+Upamti to!
+
+
+
+
+
+
+
+// Quest 1 (Why are there other Mitas down there?)
+One su sveže napravljene.
+Treba im vremena
+da dobiju svest o sebi.
+Onda ih ja vodim
+ka njihovim ličnim kućama.
+
+// Quest 2 (Why is it so dark downstairs?)
+Mi Mite smo "napravljene" u mraku,
+zbog toga moramo da ostanemo tu neko vreme.
+Zamisli
+bol koji osetiš kad iz mraka izađeš na svetlost...
+
+// Quest 3 (What are you doing here?)
+I dalje ne razumeš?
+Pomažem novim Mitama!
+Ko će im drugi pomoći da nema mene?
+Ti?
+
+// Quest 4 (Why do we need this conveyor?)
+Čemu služi ova pokretna traka?
+Ima li mesta ovde za sve?
+
+Čekaj, nemoj mi reći da ne razumeš
+kako ovaj svet funkcioniše...
+I da je beskonačan?
+
+Beskonačan?
+Ovaj...
+Šta hoćeš da kažeš?
+Ako je verzija 1.9 poslednja,
+onda to znači da postoji 19 svetova.
+
+Gospode, ti uopšte ne razumeš
+kako ovaj svet funkcioniše.
+Iskoristiću ovu tablu
+da ti sve objasnim.
+Hoćeš li da čuješ?
+
+// Quest 5 (What is your version?)
+Čekaj,
+zar te nisam sreo u najskorijoj verziji?
+Ili sam možda umislio.
+
+Pa, moguće je.
+Ja sam iz verzije 1.5.
+Jesi li bio u toj verziji?
+
+Jesam.
+Tu sam se i stvorio
+kada sam došao na ovaj svet!
+
+Ou!
+Ali kako...?
+Koji je bio indeks broj kuće u kojoj si bio?
+Postoji još jedna "ja" koja se non-stop žali,
+"ja" koja se samo glupira,
+"ja" sa lošim sećanjem i koja voli da maltretira druge...
+I ko zna šta još...
+Reci mi ćega se sećaš.
+
+Bilo je mračno.
+Na zidu je pisalo
+nešto tipa...
+"Igraj se sa mnom."
+
+Ah,
+pa da...
+To je bila "ja"
+koja maltretira i zaboravlja sve.
+
+// Mita wants to tell you [No]
+Hvala, ali ne hvala.
+Ići će mi bolje ako ne budem znao.
+
+U redu, kako ti želiš.
+
+// Mita wants to tell you [Yes].
+U redu, može.
+Samo se nadam da neće biti kao u školi,
+gde bih zaspao koliko mi bude dosadno.
+
+Možeš da izađeš u bilo kom trenutku,
+ili ostani i slušaj
+ako te interesuje.
+Igrač skine MiSide
+i igra koliko god želi.
+Onda, igrač napravi novu kuću
+i novu Mitu.
+Ovo je 2D prikaz.
+Ovo su verzije,
+prikazane kao linije.
+Kuće se postave na ovim linijama.
+Na primer, kada bi skinuo verziju 1.14,
+što bi značilo novi život,
+nova Mita i nova kuća.
+
+Čoveče...
+
+Možeš da pitaš za detalje
+u ovom crtežu,
+a ja ću se potruditi da ti objasnim.
+
+// He asks about the only circle
+Zašto ima samo jedan krug?
+
+Ta verzija je izbačena samo jednom,
+i nikada više.
+To je jedina verzija koja je zapravo jedinstvena.
+Plus, ove verzije su posebne
+i nemaju nijedan put do drugih verzija.
+Pospana Mita boravi u ovoj verziji, 1.1.
+
+Pospana Mita?
+Zato što nikad ne uspe da spava
+sa svima koji prolaze kroz njenu verziju?
+
+Ne, nije to.
+Možeš da prolaziš pored nje i praviš buku,
+ali nemoguće ju je probuditi.
+
+// He asks about the shaded circle
+Zašto je ovaj krug ovakav?
+
+Ah, takva je
+zbog Lepe Mite.
+Ona ga je tako nacrtala.
+Raspravljali smo
+ko će najbrže stići do verzije 1.11.
+
+I, ko je pobedio?
+
+JA, naravno!
+Vidi, mi smo ovde,
+u verziji 1.15,
+indeks kuće je 809.
+Moramo da stignemo do verzije 1.11,
+kuće sa indeksom 805.
+Ona je išla ovim putem.
+Pokušavali smo da pronađemo kraću rutu,
+pa je Lepa Mita predložila ovu.
+A onda sam ja nacrtala najjednostavniju ovde.
+Prosto, zar ne?
+Vidi.
+Odavde možeš direktno doći do odgovarajuće verzije.
+Iako možda deluje da je ova kuća prepreka na putu,
+da ti blokira put...
+U svakom slučaju, tvoj prsten funkcioniše prema istom principu.
+Gde si se uputio?
+
+Ka Jezgru.
+
+Jezgru?
+Hm...
+Ako želiš najkraću rutu,
+moraćeš da prođeš i kroz verziju 1.11.
+Tu ćeš sigurno naleteti na Pospanu Mitu.
+Mislim da je Mita koja te je poslala
+išla istim putem.
+Ili možda nije shvatila da ćeš ti ići drugim putem.
+Ili je možda genije
+i pronašla još kraću rutu!
+
+Mislim da razumem.
+
+// He asks about the inscription
+Šta je ovo?
+
+To je za Kul Mitu.
+Biće ovde za nekoliko sati.
+Pomeriće ove kutije
+i postaviće sofu tu.
+Zadnjica me boli!
+
+Uh...
+Možda mogu da pomognem?
+
+Ne, to je posao Kul Mite.
+Jaka je ona.
+
+// He asks about the drawings
+Je l' ovo samo običan crtež
+ili
+ima neko značenje?
+
+Da,
+to je obična škrabotina.

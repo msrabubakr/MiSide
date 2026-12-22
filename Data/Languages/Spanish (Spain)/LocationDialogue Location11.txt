@@ -1,0 +1,188 @@
+
+¡Hola!
+¡Ui!
+Perdona,
+casi te mato ahí.
+Ah...,
+el frigo... digo, el frigo casi te mata.
+Yo no he tenido nada que ver,
+¡lo juro!
+¡De verdad!
+
+Claro, te creo.
+
+Pero en serio,
+este sitio es peligroso...
+sobretodo para ti.
+
+// After a while 1
+¡No eres nada cobarde, eh!
+Mirarte, mientras pasas,
+por estos sitios,
+es divertido...
+¡Corre, chavalín, corre!
+¡Yo te alcanzaré!
+¡Eso es!
+¡AHHHH, esto es divertido!
+
+// After a while 2
+Te vi dirigirte hacia el tren.
+Es el camino más largo
+entre versiones...
+Me pregunto cómo te las apañarás,
+con los que viven ahí
+en esa niebla.
+
+// Panties
+¿Qué crees que estás haciendo?
+Por favor...
+¡No mires!
+¡Idiota!
+¡Cabeza hueca...!
+
+
+Ehh, bueno...
+
+
+¡Mucha mierda!
+
+
+¿Quién anda ahí?
+Puedo sentirte...
+Escúchame,
+eres un jugador,
+¿verdad?
+Ayúdame a encontrar...
+encontrar un...
+Déjame pensar...
+mi mente está en blanco...
+¿Qué narices está pasando aquí?
+// Cry 1
+Quise olvidarlo todo alguna vez...
+Rompí todos los espejos,
+destrocé las fotos...
+Pero ahora...
+lo único que siento es arrepentimiento.
+Qué estúpida fui...
+Todos cometemos errores, claro...
+Pero, ¿qué haces
+cuando las consecuencias son catastróficas?
+Ojalá pudiera dar marcha atrás en el tiempo...
+// Cry 2
+Dicen que el tiempo lo cura todo...
+Pero, ¿qué es el tiempo?
+Ya no creo en nada...
+Pero si el tiempo puede curar,
+o al menos llevarme lejos,
+lejos de este mundo...
+Entonces, te lo ruego,
+por favor.
+Haz que el tiempo corra,
+que me mate de una vez por todas.
+// Cry 3
+Ella es querida...
+¿He querido yo también alguna vez?
+Pero mi amor es diferente;
+su amor es vibrante,
+despreciable...
+ardiente...
+implacable...
+envidioso...
+furioso...
+loco...
+// Cry 4
+Me llamaban sensible...
+Te preocupas demasiado, Mita...
+Saldrás de esta, Mita...
+No estás sola, Mita...
+Eso decían. Pero, ¿qué me queda?
+Tristeza,
+desesperación...
+y miedo.
+// Cry 5
+Inútil...
+No puedo recordar...
+Nada en absoluto...
+Solo los ecos interminables...
+No puedo soportar el hecho
+de estar atrapada aquí...
+Siempre he estado aquí,
+pero ¿por qué?
+No puedo recordar...
+¿Se acabará alguna vez?
+No lo sé...
+
+// Mita get picture
+Esto es...
+un dibujo...
+Ya lo recuerdo,
+gracias...
+Pero mi cara...
+No tengo cara...
+Es todo de ELLA.
+Ella tomó un pedazo de mí...
+lo tiró...
+Es fuerte...
+y astuta.
+No tengo derecho a detenerte, jugador.
+Mira en el armario...
+
+
+¡Oye!
+¡Estás en mi camino!
+¿Vas a quedarte ahí parado?
+¡Solo quítate del medio!
+¡Que seas grande no significa
+que seas todopoderoso!
+
+// ¡OYE! ¡DETENTE!
+¡¿Por qué me estás siguiendo?!
+¡Déjame en paz!
+
+
+
+
+// Funicular - voz por radio
+Espera un momento... ¿Jugador?
+¿Qué haces aquí?
+
+¿Quién anda ahí?
+
+Otro jugador.
+Soy Mitaphone.
+Estoy aquí controlando los teleféricos.
+¿Te das cuenta
+de que estás yendo directo a tu perdición?
+
+Quizás,
+pero es el único camino que tengo.
+
+Exacto.
+Pulsa el botón y ponte detrás del cañón.
+
+¿El cañón?
+
+Ajá.
+¿Pensabas que solo ibas a pasar tranquilamente?
+Tienes que superar este mini-juego de "monstruos a golpes",
+así que prepárate para disparar.
+
+// Funicular go
+Vale, hora de ponerse en marcha.
+// Funicular win
+¡Increíble!
+Lo has logrado.
+// Funicular stop
+Oye, sal de aquí.
+¡Rápido y sin miramientos!
+// Funicular wait 2
+¿Qué haces todavía aquí?
+Te dije que te largaras.
+// Funicular wait 3
+No entiendo...
+¿Por qué sigues ahí parado?
+// Funicular tetris
+¿Tetris?
+Tío...
+// Funicular goodbye
+Adiós.

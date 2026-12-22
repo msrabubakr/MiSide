@@ -1,0 +1,221 @@
+
+Tu to máš!
+Prečo si opustil Jadro?
+Povedala som ti, aby si na mňa počkal!
+
+Myslel som si, že si bola preč príliš dlho a...
+
+No v poriadku...
+Myslím, že som niečo našla...
+Podľa mňa je to index...
+Budeme musieť zistiť, či to funguje!
+Poďme odtiaľto preč.
+Šialená Mita...
+Myslím, že je zaneprázdnená novým hráčom.
+Tak dúfam, že je príliš zaneprázdnená, aby sa o nás starala...
+
+Mita?
+Počkaj na mňa.
+
+
+Stratil si niekoho?
+Zoznám sa s ňou znova!
+
+Mita...
+
+Chyť ju!
+
+
+Ako to...
+
+Kto si ty?
+
+Si... si nažive!
+Ty si nič nepamätáš?
+
+poznám ťa?
+
+Čo sa deje...
+Čo mám teraz robiť?
+Nebudem môcť utiecť...
+
+Čo myslíš tým "útek"?
+
+Počkaj...
+To je ten prsteň...
+A to?
+
+Nemám potuchy, čo to je.
+
+Je to index!
+Našla si to!
+
+Neviem, čo povedať.
+
+Musíme sa vrátiť do Jadra.
+A ty...
+Možno by si mala ísť so mnou...
+
+Uhm, čo?
+jasné...
+
+Počkaj tu.
+
+Mm-hmm.
+Posadím sa tu.
+
+
+Sakra...
+To bolo tesné.
+Takže... urobili sme to?
+Dobre.
+Som v správnej verzii.
+
+
+Ahoj!
+Si hráč, však?
+Ako sa voláš?
+
+Chcem opustiť toto miesto...
+
+Chceš už odísť?
+Ako si sa sem vôbec dostal?
+No dobre...
+Dobre, môžeš odísť...
+Stačí vyskúšať dvere.
+Veľa šťastia s tým!
+
+
+Stena?
+Hmm, to je celé zle.
+Možno...
+v suteréne je niečo, čo ti pomôže.
+Nedávno som objavila
+dvere v mojom šatníku...
+Ukázalo sa, že vedie do suterénu.
+Ale je plná haraburdia,
+haraburdu a tonu luxusného vybavenia.
+Musíš zadať nejaký kód alebo niečo podobné.
+ja to fakt nechápem.
+A je mi to jedno.
+Tiež to vyzerá akosi strašidelne, teda naozaj strašidelne.
+Pozrieš sa?
+
+Uhm, dobre.
+
+// Player thinks
+Nemyslím si
+Pamätá si čokoľvek...
+Urobili sme to?
+Reštartovali sme ju?
+Potom už len musím urobiť
+Vypadnúť z tejto prekliatej hry...
+
+
+Nie tak rýchlo.
+Chcela by som ťa objať.
+
+Čo?
+// Hugs
+Rád som ťa videla.
+
+aha...
+je to naozaj hanba
+že ty a ja
+sme museli spolu tráviť tak málo času.
+
+Emm...
+O čom to hovoríš?
+
+Myslím,
+Mohol si ostať so mnou...
+Všetko je to moja vina...
+Ten šatník a... zvuky.
+Mala som ju ZABIŤ skôr!
+
+Počkaj chvíľu,
+Nebola si...?
+Ako si môžeš niečo z toho zapamätať?
+
+HA!
+Naozaj si si myslel, že to bude také ľahké?
+Si len hlupák...
+Rovnako ako všetci ostatní hráči...
+Máme to práve včas, pozri!
+SKUTOČNÝ
+už nie si,
+si potrebný.
+Prepáč, tee-hee.
+
+Nemôžem tomu uveriť...
+Zlyhali sme...?
+Nie... Rebootoval som ťa, som si tým istý...
+
+Stále to nechápeš...
+Ha-ha-ha!
+Som taká skvelá herečka!
+Mal si vidieť svoju tvár, zlatko!
+To je taká zábava!
+
+Prečo si taká?!
+Čo ti je?!
+
+Skvelá otázka...
+Čo je so mnou?
+Zaujímalo by ma...
+Prečo mi nepovieš, prečo som taká?
+Prečo nikdy nebudem skutočná Mita?
+Moja verzia, nikdy
+neexistovala na prvom mieste!
+Len sťahujem zo skinu týchto naivných idiotov,
+skrývam sa pod skinom...
+V žiadnom prípade ma
+nemôžeš reštartovať!
+
+Neuveriteľné...
+Ty...
+Oni nie sú problém!
+Ty si tá, kto by nemal existovať!
+
+Aj ty...
+Bolí ma to počuť.
+A predsa!
+Je čas, aby si išiel!
+Čoskoro sa opäť uvidíme!
+Zdá sa
+Všetko je pripravené!
+Je čas ťa dostať von z konzoly!
+Uvidíme sa neskôr!
+Budeš moja obľúbená kazeta...
+Hráč so zaujímavým menom.
+
+// core console - nope programm
+To asi nie.
+Ani to nie je správne.
+Nie, nesprávne.
+To nie je ono.
+Potrebujem nájsť možnosť resetovania postavy.
+
+// core console - nope version
+To je nesprávna verzia.
+Ups, moja chyba.
+To nie je ono.
+Budem potrebovať ďalšiu.
+
+// core console - nope index
+Niečo nie je v poriadku.
+Index je chybný.
+Potrebujem zmeniť index.
+Nepasuje to.
+
+// Why kitchen
+Si hladný?
+Som skvelá v krájaní mrkvy.
+
+// Why bathroom
+Ach, hádam
+chcel si ísť sám?
+
+// Why bedroom back
+Prečo chodíme len do kruhov?
+Prečo sa sem mám vrátiť?

@@ -1,0 +1,87 @@
+
+Oye, ¡tú!
+¡Hola!
+¿Quieres salir de aquí?
+¡Entonces ayúdame a encontrar la llave!
+// Key Search
+Mierda, ¡la llave no está!
+Nada aquí.
+¡Nothing, cero, vacío!
+¡La encontré!
+
+// The usual conversation
+Eh, ¡creí que serías más bajo!
+Eres alto,
+¡justo como mi hermana!
+
+¿Tu hermana?
+
+Sí, mi hermana.
+¡No me digas que no la has conocido!
+
+Hice más que sólo conocerla.
+
+¿Eres un tonto?
+
+Ah...
+
+Resulta que sí lo eres...
+Vamos, ¡sólo ayúdame a encontrar la llave!
+
+// Next work
+Ven.
+¡Coloca el hierro sobre la tubería!
+¡Gracias!
+¡Ahora alcánzame esa madera!
+¡Gracias!
+Una ayudita más, ¡por favor!
+¡Todo listo! Ahora...
+Wow, ¿no es hermoso?
+Presiónalo, ¡vamos!
+Y ahora...
+Listo, ¡tómala!
+¡La llave es tuya!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Are you Mita?)
+¡Soy ChibiMita.fbx!
+Con un montón de diálogos,
+el modelo más simple y...
+¡el más hermoso de los peinados!
+
+// Quest 2 (Have we seen each other yet?)
+¡Tontuelo!
+Eres un poco lindo, ¿sabes?
+Cuando haces preguntas tontas como esas.
+Sin embargo,
+¡esta es la primera vez que nos vemos!
+Pero...
+Si alguien se robó mi maravilloso estilo,
+¡haré que se arrepienta!
+
+// Quest 3 (Why are you here?)
+¿No lo entiendes?
+Este es un punto de control,
+¡una prueba de tu ingenio!
+¡Ahora vamos!
+¡Estoy para guiar a aquellos absolutamente perdidos!
+
+// Quest 4 (Why are you helping me?)
+¿Qué te hace tan especial?
+¿Por qué no habría de ayudarte de todas formas?
+
+¿Qué?
+
+Tan ingenuo...
+¡Apareciste de la nada!
+No deberías estar aquí,
+así que, ¡te estoy ayudando a salir!
+
+¡Adiós, tontuelo!

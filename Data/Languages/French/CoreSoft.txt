@@ -1,0 +1,58 @@
+Démarrage de l'application
+
+Confirmer l'authentification
+Authentification incorrecte
+Programmes
+Retour
+
+Gestionnaires de périphériques virtuels
+Gestion des ressources serveur [Choisir la version]
+Contrôle du Processeur Principal [Choisir la version]
+Contrôle du Processeur Graphique [Choisir la version]
+Quadrangle
+Terminer le jeu
+
+
+Administration système avancée
+Réinitialiser un personnage [Choisir la version]
+Réinitialiser une entité [Choisir la version]
+Mettre à jour la version [Choisir la version]
+Recalcule de la géométrie [Général]
+
+
+
+
+Restaurer le système
+Dépannage [Général]
+Antivirus [Général]
+Console de commandes [Général]
+
+
+
+
+Fonctions de haut niveau
+Supprimer un objet [Choisir la version]
+Afficher les caméras [Choisir la version]
+Afficher les déclencheurs [Choisir la version]
+Options du moteur physique [Choisir la version]
+Éjecter la clé USB
+
+
+
+Fonctions de bas niveau
+Éditeur de code binaire [Accès spécial]
+Éditeur de matrice d'entité [Accès spécial]
+
+
+
+
+
+Indiquez la version du personnage
+Indiquez l'index du personnage
+Confirmer le redémarrage
+Utiliser le levier
+Exécuter un sous-programme
+Le processus de réinitialisation est en cours !
+Préparation du redémarrage
+Redémarrage...
+Confirmer

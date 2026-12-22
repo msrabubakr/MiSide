@@ -1,0 +1,165 @@
+Nueva partida
+Continuar
+Menú principal
+Salir
+Configuración
+Logros
+Créditos
+Atrás
+Cargar
+Idioma
+Cargando...
+Gráficos
+Sonido
+Teclado y ratón
+Controlador
+Resolución
+Modo ventana
+Efectos gráficos
+Efectos de color
+Sombras suaves
+Desenfoque
+Destello
+Anti-aliasing
+Sombras
+Calidad de visualización del mundo
+Programación
+Animación
+Efectos de sonido
+Música
+Partículas
+Texturas
+Modelos 3D (98%)
+Guion
+Restablecer
+Adelante
+Atrás
+Izquierda
+Derecha
+Interacción
+Sensibilidad del ratón
+¿Salir del juego?
+Sí
+No
+Volver al menú principal
+Giros suaves
+Configuracion del juego
+Estilo de sombras
+Ropa
+Interfaz
+Modelos 3D (2%)
+Volumen de voces
+Pausa
+Menú
+¡Felicidades! ¡Completaste el juego!
+Tu tiempo:
+Subtítulos
+Brillo
+Sincronización vertical
+Guardado
+Personajes
+Personajes - Mitas
+Personajes - Cartuchos
+Cartuchos
+Mitas
+Comenzar de cero
+¿Estás seguro de que quieres borrar todo tu progreso y comenzar desde cero?
+Compilando sombras, tiempo estimado: 2 horas.
+¿¡2 horas de compilación?! ¡Eso es una locura! Saltamos la fila para ti.
+Creando trazado de sombras realistas: tiempo estimado: 10 minutos.
+Es broma, no usamos esas cosas elegantes aquí.
+Umm...
+Oh, ¡estamos listos!
+Balanceo al caminar
+Mostrar pistas
+Voz del jugador
+Discord
+Perfil de personaje añadido
+Campo de visión
+Voz
+Desactivado
+La mano se extiende hacia la puerta
+Animación
+Habilitar voz del jugador
+Mita
+Mita de pelo corto
+Mita Amable
+Mita Con Gorra
+Mita Pequeña
+Mita Dormilona
+Mita 2D
+Mila
+Mita Espeluznante
+Mita Núcleo
+Mita Fantasmal
+Mita Chibi
+Mita Maniquí
+
+
+
+// Ubicación de carga de nombre
+¿Estoy dentro del juego?
+Juntos al fin
+Las cosas se ponen raras
+El sótano
+Más allá del mundo
+El bucle
+Mini Mita
+Maniquíes y rompecabezas olvidados
+Ella solo quiere dormir
+Novelas
+Leyendo libros, destruyendo fallos
+¡Corre y escóndete!
+¿Versión antigua?
+Charla sincera
+Reiniciar
+Gorrita
+Fantasmas
+¿El mundo real?
+¡Fuera del núcleo!
+Jugador 1
+Jugador 2
+Jugador 3
+Jugador 4
+Jugador 5
+Jugador 6
+Jugador 7
+Jugador 8
+Jugador 9
+Jugador 10
+
+Modo Pacífico
+¡Este modo todavía está en desarrollo! Es tan extenso que los desarrolladores aún no han logrado terminarlo. Pero no te preocupes, han prometido que se incluirá en una actualización mayor próximamente. ¡Y mírate, ya tienes la ventaja de haber desbloqueado el acceso! Ahora solo queda esperar...
+Y bien, ¿qué es el Modo Pacífico? Es tu oportunidad de reconectar con Mita de una manera completamente diferente. ¡Ella estará encantada de pasar más tiempo contigo, desde la mañana hasta la noche, en un mundo rebosante de diversión y sorpresas! Puedes esperar conversaciones sinceras uno a uno, compartir galletas, jugar juegos y vivir momentos divertidos juntos.
+
+
+Censura
+Agradecimientos especiales:
+Iconos de logros: Iceсloud
+Fotografías: Nineko Hori
+Traductores
+Aquellos que convirtieron el texto del juego a otro idioma.
+Socios de publicación
+Marketing del juego
+Testers
+Aquellos que jugaron y encontraron todo tipo de errores.
+Esta traducción fue hecha por miembros apasionados de la comunidad y fue agregada al juego bajo su petición.
+El juego contiene "screamers" con sonidos y efectos visuales intermitentes, que pueden ser peligrosos para personas con problemas cardíacos o epilepsia. Se recomienda precaución.
+¡Ya puedes acceder al modo pacífico!
+
+Modo foto
+Modo Foto: Se eliminan todas las restricciones de movimiento, permitiéndote explorar áreas normalmente inaccesibles.
+Salir del modo foto
+Ocultar interfaz
+Mantener pulsado para mover la cámara
+Acelerar Movimiento
+Movimiento suave
+Velocidad
+Efectos
+Control de Tiempo
+Brillo
+Contraste
+Viñeta
+¡Tomar captura!
+Ver capturas de pantalla
+Ángulo de la cámara

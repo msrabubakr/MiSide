@@ -1,0 +1,161 @@
+// Player
+On dirait que je ne peux pas faire ça seul.
+J'espère que la Mita d'ici ne mord pas...
+// Coffee - Player
+Pourquoi je perds mon temps à faire ça...
+
+
+
+
+// Tries to wake up Mita - Player
+Mita ?
+Mita, réveille-toi !
+Mita.
+
+Mita, réveille-toi !
+J'ai besoin de ton aide.
+// MitaDream
+Qui es-tuuu ?
+// Player
+Aide-moi avec les leviers.
+// MitaDream
+Quels leviers ?
+Laisse-moi dormir...
+Ou va me faire un café.
+// Player
+C'est à deux pas d'ici.
+Mita ?
+Mi-ita !
+
+
+
+// Player gives away the coffee - Player
+Mita,
+voilà ton café.
+
+
+
+// MitaDream exercise - MitaDream
+Donc tu parlais
+de leviers ?
+// Player
+Oui
+// MitaDream
+Comment tu sais pour les leviers ?
+Enfin, pourquoi je demande ça...
+Si tu es là,
+tu dois déjà savoir beaucoup de choses...
+
+Un instant,
+il faut que je m'assoie.
+
+Et donc ?
+// Player
+Je ne sais pas quoi te dire...
+Mais je dois continuer d'avancer.
+Je dois suivre la route tracée par l'anneau.
+// MitaDream
+Tu as son anneau ?
+Ça explique
+comment tu es arrivé là.
+// Player
+C'est ça.
+Donc est-ce que tu peux m'aider ?
+Avec les leviers ?
+// MitaDream
+D'accord.
+Je vais t'aider...
+Avec les leviers...
+
+// Player
+Mita, encore ?
+Allons-y maintenant.
+// MitaDream
+Ah ?
+Très bien.
+Allons-y.
+
+
+// fall mitadream - Player
+Debout.
+Tu as vraiment si sommeil que ça ?
+
+// again sleep mitadream - Player
+Réveille-toi.
+On est déjà arrivé.
+
+// Switches
+// MitaDream
+Ok,
+je suis prête.
+// Player
+Moi aussi.
+// MitaDream
+Bien.
+Je vais lancer
+le décompte.
+Après quoi on tirera ensemble les leviers vers le bas.
+Ok ?
+// Player
+Essaie juste de ne pas t'endormir.
+Lance le décompte.
+
+// MitaDream
+3
+2
+1
+
+// Player lose 1 - MitaDream
+Qu'est-ce que tu fais ?
+Bon,
+recommençons...
+
+// Player lose 2 - MitaDream
+Encore ?
+Juste encore une fois.
+Je
+Je vais m'endormir...
+
+// Player lose 3 - MitaDream
+Je vais finir par m'endormir...
+
+
+// Win - Player
+C'est bon,
+merci, Mita.
+// MitaDream
+Mm-hmm.
+
+// MitaDream
+Quelle...
+lenteur...
+cette porte...
+
+// MitaDream
+Je vais me recoucher...
+
+// Why kitchen? - MitaDream
+Pourquoi on est venu ici ?
+Si je m'endors sur le sol froid de la cuisine,
+ça sera de ta faute.
+
+// Why bathroom? - MitaDream
+Je ne comprend pas...
+C'est quels leviers que tu voulais tirer ?
+
+// Put button - Player
+Rien ne s'est passé ?
+Alors pourquoi ce bouton est ici ?
+
+// Cofee - Player
+Pourquoi ne pas reprendre du café ?
+Tu vas encore t'endormir.
+// MitaDream
+Hein ?
+Nooon
+Ce café est dégoutant...
+Ça ira...
+
+// Button - Player
+Mita ? Est-ce que tu m'entends ? Le bouton ne fonctionne pas.
+Toujours là ?

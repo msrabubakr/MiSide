@@ -1,0 +1,16 @@
+// Quest none
+Nieważne.
+// Quest "Pierwsza Mita"
+Jesteś... Mita?
+A co jeśli chciałbym wrócić do domu?
+Jak znalazłem się w grze?
+// Quest "Kitchen eat"
+Jest tutaj bardzo przytulnie.
+Kiedy mogę wrócić do domu?
+Czuję się tutaj jak w jakimś śnie...
+Czemu za oknem jest tak biało?
+Po co ci nożyczki, skoro mogłaś użyć noża?
+Smacznego!
+// Telewizor
+Silny w smaku!
+SILNY w działaniu!

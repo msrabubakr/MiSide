@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Scheint, als könnte ich das nicht alleine bewerkstelligen.
+Ich hoffe ja mal, diese Mita hier beißt nicht…
+
+Womit verschwende ich bloß meine Zeit…?
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, wach auf!
+Mi-ta!
+
+Mita, wach auf!
+Ich brauche deine Hilfe!
+
+...Wer bist duuu?
+
+Hilf mir mit den Schaltern.
+
+Was für Schalter?
+Uff... Lass mich schlafen…
+Oder... koch Kaffee.
+
+Sie sind gerade mal zwei Schritte entfernt…
+Mita?
+Mi-ta!
+
+
+
+// Player gives away the coffee
+Mita...
+Hier ist der Kaffee.
+
+
+
+// MitaDreamer exercise
+Also, wie war das?
+Schalter?
+
+Jap.
+
+Wie weißt du davon?
+Na, wobei... Weshalb frage ich überhaupt?
+Wenn du hier bist,
+weißt du schon über einen Haufen Dinge Bescheid.
+
+...Warte,
+ich muss mich hinsetzen.
+
+Und?
+
+Ich weiß nicht, was ich dir noch sagen soll,
+aber ich muss weitergehen.
+Entlang der Route, die der Ring vorgibt…
+
+Du hast ihren Ring?
+Das erklärt wohl,
+wie du hierhergelangt bist.
+
+Das stimmt.
+Also, kannst du mir helfen?
+Mit den Schaltern?
+
+Klar.
+Werde ich machen…
+Mit den Schaltern…
+
+
+Mita, schon wieder?
+Gehen wir.
+
+Huh?
+Alles klar,
+lass uns gehen.
+
+
+// MitaDreamer fall
+Steh auf.
+Bist du ernsthaft so müde?
+
+// MitaDreamer again sleep
+Wach auf...
+Wir sind da.
+
+
+// Switches
+Okay,
+ich bin bereit.
+
+Ich auch.
+
+Nun…
+Ich werde
+bis drei zählen.
+Und dann ziehen wir gemeinsam an den Schaltern.
+Okay?
+
+Schlaf bloß nicht ein;
+fang an, zu zählen.
+
+
+3
+2
+1
+
+// Player lose 1
+Was machst du?
+Nun,
+lass es uns erneut probieren…
+
+// Player lose 2
+Schon wieder?
+Noch ein kleines bisschen
+und ich
+werde einschlafen…
+
+// Player lose 3
+Uff... Ich schlafe bald ein...
+
+
+
+Großartig.
+Danke dir, Mita.
+
+Mhm.
+
+
+So ein
+langsames
+Toor…
+
+
+Ich gehe schlafen...
+
+// Why kitchen?
+Warum sind wir hierhergekommen?
+Wenn ich auf einem eisigen Küchenboden einschlafe,
+ist das deine Schuld...
+
+// Why bathroom?
+Ich verstehe es nicht…
+An welchen Schaltern wolltest du nochmal ziehen?
+
+// Put button
+Es passiert nichts?
+Warum ist dann der Knopf hier?
+
+// Cofee
+Warum trinkst du nicht etwas mehr Kaffee?
+Du wirst sonst wieder einschlafen.
+
+Was?
+Neeein.
+Dieser Kaffee schmeckt grauenvoll…
+Ich komme schon klar.
+
+// Button
+Mita? Der Knopf funktioniert nicht; kannst du mich hören?
+Hallo?

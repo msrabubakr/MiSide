@@ -1,0 +1,19 @@
+// Track names
+Cracker
+Bubble drink
+Balloon
+// Quest none
+Boş ver.
+// Quest "Meeting Kind Mita"
+Sana güvenmeli miyim?
+Buraya nasıl geldim?
+Burası neresi?
+Buraya nasıl geldin?
+Yüzüğe ne yaptın?
+Geçitler tehlikeli mi?
+Kaçmamda yardımcı olacak mısın?
+Bir plandan bahsetmiştin.
+// Quest MitaCap
+Herhangi bir şey hatırlıyor musun?
+Diğer Mita hakkında ne düşünüyorsun?
+Sen o şapkayı her zaman takıyor musun?

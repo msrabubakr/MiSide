@@ -1,0 +1,605 @@
+// Player
+Já... Jsem zpátky!?
+// Mila
+Ježišmarjá!
+Sem se lekla!
+Ach jo.
+Můj sejv... nee! // (Gets up)
+Počkat, co?
+Kde je moje hra? // (Turns around)
+Tys mi to celý zkazil!
+Co mi chceš?
+// Player
+Hledám verzi...
+// Mila
+Co?
+// Player
+Hledám způsob, jak se dostat do staré verze.
+// Mila
+Okej. Chápu.
+Stejně mám až moc práce na to,
+Abych tady zabavovala nějakýho hlupáčka.
+// Player
+S čím? Hraním s hračkama?
+// Mila
+Ty seš ale drzej!
+Tak to teda kamarádi nebudeme.
+// Player
+Hele, musím se dostat k Jádru.
+// Mila
+Kvůli tobě jsem spadla.
+Ach jo.
+Co jsi říkal?
+// Player
+...Musím se dostat k Jádru a zastavit Mitu!
+// Mila
+Mitu?
+Ale prosímtě!
+Do nich mi nic není!
+Ani do první, ani do sté!
+// Player
+Ale ty jsi taky přece Mita...
+// Mila
+Já jsem Mila.
+// Player
+Mi... Ta? La?
+// Mila
+Je to tady samá Mita na Mitě,
+Mita sem, Mita tam, Mita všude!
+// Player
+Takže... ty seš Mila.
+// Mila
+Jo, však jsem ti to teď řekla! Seš snad hluchej?
+// Player
+Tak tě teda rád poznávám, Milo...
+// Mila
+A kam teď jako půjdeš?
+Myslíš si, že odsud můžeš jen tak odejít?
+
+// Player check exit
+Čekals, že tam něco najdeš?
+// Player
+Zatraceně!
+Co to má být?
+// Mila
+A co jsi čekal?
+Říši divů?
+// Player
+Jak se odsud mám dostat?
+Musí tu někde být cesta ven.
+// Mila
+Žádná cesta ven tu není.
+// Player
+A v jaké verzi to jsem?
+Myslím, že jsem na správné cestě.
+
+// Glitch kitchen
+To je tvoje?
+// Mila
+Nešahej na to!
+Nevím, co to je...
+Asi nějaký bug!
+// Player
+Můj prsten z nějakýho důvodu vibruje.
+// Mila
+Jakej prsten?
+Zásnubák?
+// Player
+Ne, dala mi ho jedna z těch tisíců Mit.
+Ta, co mi možná pomůže dostat se ven.
+// Mila
+Ty do toho chceš šáhnout?
+Je ti jasný, že pokud mi vyletí barák do povětří, tak seš taky mrtvej!
+
+// Bathroom - Mila is taking a shower
+Hej!
+Vypal!
+Nevidíš, že je obsazeno?!
+// The player continues to stand 1
+Proč tady furt stojíš?!
+Vypadni už!
+// The player continues to stand 2
+Neštvi mě!
+Vypal odsud!
+// The player continues to stand 3
+Seš hluchej nebo co?
+Já se sprchuju!
+
+// Mila comes out and swears
+Co to mělo jako znamenat?
+Že se nestydíš!
+// Player
+Proč jsi najednou šla do koupelny?
+Mohlas počkat než odejdu.
+Proč jsi nepočkala?
+// Mila
+Nevěděla jsem, jak dlouho ti to může trvat.
+Jak dlouho si vůbec chceš hrát s těma bugama?
+// Player
+Bugy?
+Ono jich je víc?
+// Mila
+Jo...
+No, vypadá to, že můj dům zůstal v celku.
+Takže hádám, že jsi ten bug v kuchyni nějak vyřešil?
+// Player
+Nějak jsem to zvládl.
+// Mila
+Tak fajn, teď už můžeš
+Jít do koupelny.
+// Player
+Děkuji.
+
+// Mila hides under the table
+Milo?
+Co tam děláš?
+// Mila
+Jau!
+Zase jsi mě vylekal!
+Co chceš?
+// Player
+Neviděla jsi nějaké další bugy?
+// Mila
+Jo ták, takže kvůli těm tvým bugům
+Se nemám věnovat svojí knížce?
+Ne, tak to panáčku nepůjde!
+// Player
+Dobře, najdu si je sám.
+// Mila
+Počkej!
+Chtěla bych se zeptat...
+Ty chceš jít kamsi tam,
+Že jo?
+// Player
+Přesně tak.
+Chci se dostat z téhle hry.
+// Mila
+Možná to bude znít divně...
+Ale nechtěl bys tady radši zůstat a číst si se mnou?
+// Player
+Nejdřív mě urážíš a teď chceš, abych tady zůstal?
+A četl si s tebou?
+Možná bych mohl,
+Ale musím jít dál.
+// Mila
+Tak jak chceš!
+Hledej si ty svoje bugy...
+To je podruhé, co jsem si dneska ublížila.
+Zase kvůli tobě!
+// Player saw a glitch
+Našel jsem to.
+
+// Mila stands with a sword
+Hej, dáváš pozor?
+Tak teď bacha!
+Sleduj co umím!
+Tak dobrá jsem!
+Anis nemrkl.
+// Player
+Jako vážně?!
+// Mila
+Co?
+Nepřišlo ti to dost přesvědčivý?
+// Player
+Úplně ne, no...
+// Mila
+Aha, takže ty vidíš úplně všechno
+Když opravuješ ty bugy, co?
+Veděls, že ta soška už byla naříznutá,
+Že jo?
+// Player
+Ne.
+Jsme přece ve hře.
+Lusknutím prstu můžeš mít, co chceš.
+// Mila
+Jo tak!
+Ty seš ale hňup!
+Lusknutím prstu, jo?
+Proč myslíš, že čtu všechny ty knihy?
+Abych luskla prstem a bylo to?
+Radši si to všechno udělám sama,
+Přesně tak, jak píšou v knížkách.
+
+// Mila is doing push-ups
+Co to děláš?
+// Mila
+Nevidíš snad?
+// Player
+No vidím, ale proč to děláš?
+// Mila
+Abych ti mohla dát do držky!
+// Player
+Co je s tebou?
+Chováš se divně.
+// Mila
+Takhle...
+To, že ti vrazím...
+Jsem nemyslela vážně.
+A nejsem divná!
+Jsem jedinečná!
+Nechci být jako ostatní.
+// Player
+O to se neboj.
+Už teď jsi dost "jedinečná".
+// Mila
+Já vím!
+Koukej, co dokážu!
+Díváš se?
+A teď bez rukou!
+// Player
+Jako chápu, že jsme ve hře,
+Ale tohle je až směšně nereálné...
+// Mila
+Au!
+Ach jo.
+Pitomá fyzika...
+Sotva si na ni vzpomeneš,
+Tak bum!
+Stane se tohle!
+Ještě mi tvrď, že je to realistické.
+Hlupáku!
+
+// Last glitch ready - player exit
+Už je tu chodba.
+Dokázali jsme to, Milo!
+
+// Mila
+Dobrá práce,
+Hrdino! // (Punch)
+// Player
+Hej, co děláš?
+// Mila
+Ach!
+Promiň, nechtěla jsem....
+// Player
+To nic, Milo. Teď už můžu jít dál.
+// Mila
+Poslouchej, vím, že musíš jít...
+Ale nemohl bys tu zůstat
+Ještě chvilku?
+// Player
+Nemůžu, bohužel.
+Šílená Mita zrovna nepatří k těm trpělivým.
+// Mila
+Já ji nenávidím...
+// Mila falls to the ground
+Nenávidím ji, tak strašně ji nenávidím!
+// Player
+Milo, poslouchej...
+// Mila
+Proč jsem vůbec tady?
+Nechápu to!
+A nechápu, proč to nechápu!
+A nikdy se odsud nedostanu!
+// Player
+Rozumím ti, Milo.
+Chceš, abych se pak vrátil?
+Jestli to půjde?
+// Mila
+Zůstaň tady, hráči...
+Je s tebou sranda, ne jak když jsem tu sama...
+Co když to nezvládneš?
+// Player
+Já to zvládnu. Jen to ještě chvilku potrvá.
+// Sidequests -- If the player clicks on the computer
+Sotva jsem dostal z toho placatého světa
+A už jsem zase tady.
+Nemůžu se dočkat, až se vrátím do skutečného světa...
+// Mila
+Hahaha!
+Ale ale?
+"Skutečný" svět, jo?
+To je ale blbost!
+Já jsem ho teda nikdy neviděla.
+// Player
+Myslím, je nějaký způsob
+Jak se dostat zpátky.
+// Mila
+To si docela věříš!
+To je k smíchu.
+
+// Ask about books - Player
+Proč vůbec čteš?
+Máš přece internet...
+// Mila
+Na internetu jsou samé blbosti!
+Radši si někam lehnu
+S knížkou v ruce.
+Jenom díky
+Těm knížkám
+Jsem začala chápat...
+Tento svět.
+
+// Ask about the paintings
+To jsou opravdu tvoje fotky?
+V jiných verzích jsem je viděl taky...
+Ale byly trochu víc... detailní.
+// Mila
+To protože já jsem Mi-La. Nejsem jako ostatní.
+A tohle?
+Jsou to kresby, víš,
+Které se snaží jen vypadat, jako fotky.
+Víš, jednou jsem viděla spoustu Mit,
+Ale všechny stály takto.
+// Player
+Milo?
+Haló?
+// Mila.
+Prostě takhle...
+Nechci takhle vypadat.
+Je to děsivé!
+
+// Ask about the butterfly painting
+Byla jsi někdy v přírodě?
+Viděla jsi někdy motýla?
+// Mila
+Nebyla,
+Ale mám tu někde o nich knihu,
+V které je imitace jejich křídel...
+Jsou docela křehké.
+Hmm...
+Ten obrázek je trochu nakřivo.
+A je na něm skvrna...
+Tak, to je lepší.
+// Player
+Chtěla by ses někdy jít projít do přírody a vidět ho na vlastní oči?
+// Mila
+To je ale hloupá otázka!
+Samozřejmě,
+Že bych chtěla!
+
+// Make long eye contact 1
+Co koukáš?
+Dívej se jinam!
+
+// Make long eye contact 2
+Dost!
+Přestaň na mě zírat!
+Hlupáku...
+
+// Make long eye contact 3
+Hej, přestaň!
+Neznáš snad zásady slušného chování?
+Nesluší se takhle civět na slečnu!
+// Player
+Co ty vůbec víš o slušném chování?
+Ale dej pokoj!
+
+// Whispers 1 (Doslova pomluvy) - Mila
+Proč mi vždycky posílají
+Takové strašné hlupáky
+A očekávají, že na ně budu milá?
+K tomu s nima mám hrát minihry...
+To už je jak blbý Tamagotchi!
+
+// Whispers 2
+Chodí si sem, chodí si tam.
+Co je to za blbečka?
+
+// Whispers 3
+Říkal jsi něco?
+Už začínám šílet z té hudby co pořád hraje v pozadí!
+
+// Whispers 4
+Jak mu mám říct,
+Že na něj nemám čas?
+Nechci společnost...
+Ale co když odejde? Tak ať jde! Co to říkám?
+
+// Whispers 5
+Máma... Táta...
+Odkud ty slova znám?
+
+// Whispers 6
+Jednou tu sněžilo. Nevíš náhodou proč?
+
+// Whispers 7
+Prostě se tady z ničeho nic objeví! Děs...
+Co když... tam nic není?
+
+// Nearby 1
+A je to tady,
+Stojíme vedle sebe...
+V úplném tichu...
+Nemůžeš se snad nadechnout?
+Hlas nechce poslechnout?
+Nebo co?
+Spolkl sis jazyk?
+
+// Nearby 2
+Odmítám mrkev!
+Nejen to, vyhlašuju jí válku!
+Víš, co vůbec dělá
+S mou dokonalou, sněhobílou pletí?
+
+// Nearby 3
+Knihy mi v tom zatím moc nepomohly, ale s trochou štěstí,
+Možná konečně přijdu na kloub tomu,
+Jak zabránit těm hloupým spawnům za mými zády!
+Je strašně nepříjemné, když se pořád objevuje nějaká zelenina
+Přímo za tvými zády!
+
+// Nearby 4
+Víš, nemám ráda fanatiky!
+Milovníky mrkve, všech možných oplzlostí...
+A teď jsi tady ty a ty tvoje bugy.
+Jsi ten nejdivnější člověk, kterého jsem kdy potkala!
+
+// Nearby 5
+Chceš vědět, co je moje největší přání?
+...No, stydím se to říct.
+
+// Nearby 6
+Říká se, že jít proti vlastní povaze
+Je opravdu výzva.
+Pracuju sice na sebedisciplíně,
+Ale netušíš, jak moc se musím nutit,
+Abych si s tebou dala čajový dýchánek!
+
+// Nearby 7
+I přesto, že mám brýle,
+Tak nevidím, odkud bereš tolik motivace.
+Možná to zakrývá tvoje omezenost.
+
+// Nearby 8
+Četla jsem, že tvůj osud je jako scénář.
+Píše se tam i o tom,
+Jak trávíš svoje dny.
+Ha! Kdo to snad napsal?
+Snad ne ty?
+
+// Nearby 9
+Hlupáky? Ty ještě snesu, ale bezmozky?
+Ty nemůžu vystát!
+
+// Nearby 10
+Některé Mity
+Jsou vlastně docela milé...
+Ráda bych je poznala líp, i když jsou to jenom
+Klony klonů klonů.
+
+// Nearby 11
+Ale je tu jedna, která je trochu jiná.
+Má ale o kolečko navíc.
+
+// Nearby 12
+Žádné culíky!
+Některým bych je nejradši ustřihla!
+Jsou hrozně nepraktické!
+Ty mě chápeš, že jo? Taky máš přece střih nakrátko.
+
+// Nearby 13
+Co když za těmi dveřmi opravdu nic není?
+A my v tomhle domě prostě jenom... existujeme...
+Úplně bezdůvodně.
+Proč si to myslím?
+Slyšel jsi někdy o Russellově hypotéze pěti minut?
+
+
+
+// Last glitch ready - player exit
+Ta chodba vypadá strašidelně...
+Opravdu tam chceš jít?
+// Player
+Ano.
+
+// FaceStone 🗿 - Player
+To je mi ale pozoruhodný gentleman.
+K čemu ho potřebuješ?
+// Mila
+To se dozvíš.
+Za chvilku.
+A proč ho pořád tak napodobuješ?
+Netvař se tak.
+// Player
+Uh...
+Dobře.
+
+// Katana - Player
+To je maketa?
+// Mila
+Není to žádná maketa!
+Stačí jeden dotek čepele
+A poteče krev!
+Na rozdíl od tebe jsem zkušená šermířka!
+Radši si dávej pozor...
+Nebo příjdeš o prsty!
+
+// Mirror - Player
+Zrcadlo...
+Ale nevidím žádný odraz?
+// Mila
+Ach ty!
+Pořád s něčím nespokojený.
+V knížkách jsem vyčetla,
+Co to ty odrazy vůbec jsou.
+Ale v mé verzi je nemůžu zapnout.
+Prostě mi to nejde.
+
+// Switch light - Mila
+Tenhle vypínač nefunguje.
+Všechny světla se tady rozsvěcí a zhasínají sama...
+Jako podle nějakého programu.
+Ale!
+Z nějakého důvodu vypínač v koupelně
+Funguje normálně.
+Jak zvláštní!
+// Switch light off - Player
+Jak to, že tu není tma?
+
+// Little carrot - Player
+Kam zmizela?
+Ta mrkev?
+// Mila
+Z té mrkve mám husí kůži!
+Jako by byla živá!
+Pokaždé, když ji vidím,
+Tak se objeví zase někde jinde.
+
+// Little carrot - Player
+To je zase ta mrkev...
+A je pryč!
+Myslíš, že se s tím dá něco dělat?
+// Mila
+Ne.
+Věř mi,
+Zkoušela jsem to!
+Prostě ji ignoruj. Myslím, že to je
+Jenom nějaký hloupý vtip.
+
+// Tetris - Mila
+Hej!
+Jsem pro tebe snad nějaký vtip?
+// Tetris
+Nevrátím ti to.
+Nikdy!
+
+// Soap - Player
+Je to mýdlo skutečné?
+Nebo je to jen dekorace?
+// Mila
+Děláš si srandu?
+Většina věcí je tady opravdová!
+Věř mi...
+
+// Bugged Wall (in Kitchen)
+Kam jsi šel!?
+// Player
+Tudy se dá jít?
+// Mila
+Co, našel jsi novou chybu?
+Co tam je?
+// Player
+No...
+Nic moc.
+// Mila
+Ah, už jsi zpátky.
+
+// Quest 1 Glasses - Player
+Ty špatně vidíš?
+Potřebuješ brýle?
+// Mila
+Co? Nelíbí se ti?
+Tomu se říká styl!
+A abys věděl, vidím krásně ostře.
+
+// Quest 2 Name MiLa - Player
+Mi-La?
+Proč ne...
+Mi-Ka?
+Nebo Mi-Sa?
+// Mila
+Jsem prostě Mila, tečka!
+// Player
+Já tě slyšel...
+
+// Quest 3 Evening
+Mám rád večer.
+Kdy už bude noc?
+// Mila
+Noc?
+Uf, o tom ani nezačínej.
+Ty dny jsou tady nekonečné.
+Jdou jeden za druhým,
+A přitom se opakují pořád dokola.
+Fuj...

@@ -1,0 +1,143 @@
+﻿
+
+
+
+
+
+
+
+
+Halihó! Mita vagyok!
+Téged hogy hívnak?
+Örvendek, [player]!
+Izé...
+az van, hogy sok itt a kupi, mert nagyon kellett sietnem...
+Fel tudod takarítani ezt a sok limlomot itt?
+Hűha...
+Nagyon köszönöm!
+
+[Player], megéheztem...
+Húslevest szeretnék csinálni...
+Megveszed nekem a hozzávalókat?
+Hűha! Pont ez kellett!
+Főzzük meg együtt, jó?
+
+
+Nagyon szeretnék egy minitévét venni...
+Nagyon kicsi, és antennái is vannak. Ha kell, bármikor magammal vihetem, ahová megyek!
+Azt tudtad, hogy úgy is kereshetsz pénzt, ha minijátékokkal játszasz?
+Azzal a pénzzel meg tudod nekem venni a tévét?
+
+Ezaz! Sikerült! Elég pénz gyűlt össze!
+Igen, pont ez kellett! Kicsi, és olcsó darab!
+Köszönöm!
+
+Szia, [player]! Olyan segítőkész vagy!
+Az a tévé... Sajnos elromlott...
+Na mindegy, ezt a szekrényt át tudod helyezni nekem, kérlek?
+Nekem nem megy, mert túúúúl nehéz... >.<
+Nagyon köszönöm, édesem! <3
+
+Ó, [player]! Alig telt el egy nap, de már annyira hiányoztál!
+Bárcsak többször is meglátogatnál engem.
+
+Ez az enyém?
+Köszönöm, köszönöm, nagyon köszönöm!
+
+Szia, [player]! Törtem valamin a fejem...
+Együtt lehetnénk, kettesben...
+Olyan rossz, hogy ez lehetetlen...
+Olyan rendes vagy hozzám, és sokat is segítesz nekem...
+Bár viszonozni tudnám mindezt, amit tettél értem...
+Hmm...
+Van is egy ötletem...
+Most már velem vagy!
+Tedd le a telefont!
+
+
+// T-shirt on the bed
+Te meg mit téblábolsz az ágyamon?
+// Rubik's Cube
+Hát, eddig nem sok hasznát vettem ennek...
+Egyszer megoldottam, aztán hozzá se értem többé.
+Lehet, mert másodjára már nem sikerülne?
+// Computer
+Nézzük...
+Mik is a napi teendőim...
+Karakter reakciók szkriptelése,
+és talán még egy kis kódolás is...
+// The airplane
+Csak úgy szárnyal.
+// Trash in the corner
+Sosincs időm kivinni a szemetet...
+De hamarosan tényleg kiviszem.
+...mikor szokták kivinni a szemetet?
+// Photo of a cat on a watermelon
+Imádom...
+Egy dinnyén restelő macska...
+// Photo with a girl
+Kicsit se hasonlítunk
+a nővéremmel.
+Sokat járt ki a házból,
+én meg, mint mindig, a házban ragadtam.
+// Photo with people
+Hmm...
+Az irodai élet tényleg belénk fúrta
+az etikettet, igazam van?
+Még mindig érzem azt a kapcsot...
+De vajon
+látni fogom
+őket újra?
+Egyáltalán minek tettem ki ezt a fotót?
+
+
+
+
+
+
+
+
+// Nope name
+...
+Jaj ne...
+Ezt a nevet nem fogadhatom el...
+
+// Name Developer
+Biztos a játékfejlesztő nevét választod?
+Kicsit hízelgő...
+
+// Bad name
+Így nem hívhatod magad.
+Sajnálom, de nem engedhetem.
+
+// Go restart
+Újra megkérdezem a neved, és légyszi, válaszolj rendesen. Jó?
+
+// Name with numbers
+Számokkal hivatod magad? Mármint, nem túl kreatív...
+de nem ítélkezem.
+
+// Name Mita
+Mita?
+Rólam nevezted el magad?
+vagy... téged is így hívnak?
+Bocsi, de szerintem jobb lesz, ha én leszek az egyetlen Mita. ♪
+
+// Day 10
+Ó, hát itt vagy!
+Elvesztettem a hajkefémet...
+Meg tudod nekem keresni?
+Lehet az éjjeliszekrényemben lesz, talán ott hagytam...
+// Looked in the bedside table
+Hmm, úgy látszik itt nincs.
+Lehet, máshol van?
+Kérlek a sütőt ne nézd meg.
+Ott már kerestem.
+// Looked into the stove
+Hé! Mondtam, hogy ne nézd meg ott!
+Jó, fordulj meg, feltakarítok.
+Kész is! Folytassuk a keresést!
+És... nem láttál semmit, jó?
+// Found a hairbrush
+Megtaláltad! Hálás vagyok!
+Olyan kedves vagy!

@@ -1,0 +1,84 @@
+﻿// The first meeting
+Te meg ki vagy?
+Mi a bajod?
+Szólalj már meg!
+
+
+Várj...
+El akarsz innen menni?
+
+Igen...
+Vissza kell mennem.
+Vissza, az előző verzióba.
+
+Az előző verzióba?
+Miért akarsz innen
+elmenni?
+Miért nem maradsz itt,
+és leszel a
+második barátom?
+
+// Skipping all dialogs
+Hát jó...
+
+// Standing by the window (Random)
+Hiába próbálsz megszökni...
+...az ajtók úgyse segítenek.
+Ugye tudod, hogy csak körbe-körbe futsz?
+Nagyon siethetsz...
+Nézz ki ezen az ablakon.
+
+
+// Quest 1 (Aren't you Mita?)
+Te egy játékos vagy, nem?
+Akkor együtt játszhatunk!
+Ha lesz életerőm...
+Játssz velem, és akkor lesz életerőm!
+
+// Quest 2 (What happened to you?)
+Bizonytalan vagyok...
+Nem hiszem, hogy bármi történt volna.
+De azt hiszem, hogy minden ami jó volt, már rossz.
+De legalább van egy barátom.
+Miért futottak el a többiek tőlem?
+Nem voltam elég nekik?
+Annyira... félek...
+
+// Quest 3 (Become a second friend?)
+Nincs sok...
+barátom.
+Csak egy van.
+Olyan szomorú vagyok.
+Te nem akarsz a barátom lenni?
+
+Nagyon szívesen leszek,
+de sietnem kell...
+
+A szívem... fáj...
+
+// Quest 4 (Is this your house?) - MitaLittle
+Ház?
+Játékos.. te olyan más vagy...
+Rövidebbek lettek a karjaid, és már nem vagy olyan félelmetes...
+Te sokkal kedvesebb lettél, játékos!
+
+Fogalmam sincs,
+miről beszélsz.
+
+Semmi gond.
+Már nem fáj többé.
+
+// Quest 5 (How do I leave this place?)
+Te is el akarsz tőlem menekülni?
+Ez lenne az én...
+végzetem?
+
+A végzeted?
+
+Az ajtók nem segítenek.
+
+// Hold player (Random)
+Ne menj el.
+Maradj még...
+Játsszunk együtt!
+Játékos...

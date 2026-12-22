@@ -1,0 +1,19 @@
+// Track names
+Krekr
+Bublinkový nápoj
+Balónek
+// Quest none
+Už nic
+// Quest "Meeting Kind Mita"
+Můžu ti věřit?
+Jak jsem se sem dostal?
+Co je tohle za místo?
+Jak ses sem dostala ty?
+Co jsi udělala s tím prstenem?
+Jsou ty chodby nebezpečné?
+Pomůžeš mi dostat se pryč?
+Zmínila jsi plán...
+// Quest MitaCap
+Pamatuješ si něco?
+Co si myslíš o Mitě s prstenem?
+Tu čepici nosíš pořád?

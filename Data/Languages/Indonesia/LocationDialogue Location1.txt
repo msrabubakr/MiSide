@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Hai, aku Mita!
+Siapa namamu?
+Senang bertemu denganmu, [player]!
+Um... [player],
+aku tadi agak terburu-buru, jadi sekarang kamarnya berantakan, nih...
+Bisa tolong bantu aku bereskan sedikit?
+Wahhh..
+Makasih banyak!
+
+[player], aku lapar nih...
+Aku ingin makan...
+Bisa tolong belikan aku bahan-bahan untuk sup ayam?
+Yay! Kamu sudah dapat semuanya!
+Sekarang, kita masak sama-sama, yuk?
+
+
+Aku mau beli TV murah hari ini—
+Tv-nya mudah dibawa dan ada antenanya, aku ingin membawanya saat berpergian.
+Ngomong-ngomong, kamu bisa main game untuk mendapatkan uang.
+Kamu mau enggak main, menghasilkan uang, lalu belikan aku TV kecil?
+
+Yay! Kamu berhasil! Kamu punya cukup uang untuk beliin aku TV portabel itu!
+Ini dia! Kecil, portabel, dan murah seperti yang aku mau.
+Terima kasih!
+
+Hai, [player]! Kamu benar-benar sangat membantu, jujur aja.
+Tapi, uh... TV itu? Memang keren, tapi sudah rusak.
+Ngomong-ngomong, bisakah kamu membantuku memindahkan lemari ini?
+Lemari ini berat banget... >.<
+Terima kasih banyak, sayang! <3
+
+Oh, [player]! Baru sehari, tapi aku sudah kangen banget!
+Aku harap kamu bisa lebih sering ngunjungin aku.
+
+Apakah ini buatku?
+Makasih, makasih, makasih!
+
+Hai, [player]! Aku tadi berpikir...
+Aku berharap kita bisa ketemu langsung.
+Menyebalkan banget karena aku enggak bisa.
+Kamu selalu membantuku, begitu baik setiap hari...
+Aku berharap bisa melakukan sesuatu untukmu juga.
+...
+Oh, aku punya ide!
+Sekarang kita bersama.
+Coba letakkan dulu ponselmu.
+
+
+// T-shirt on the bed
+Kenapa nih kaos ada di kasur?
+// Rubik's Cube
+Aku jarang banget main ini, sih...
+Pernah kuselesaikan sekali, tapi habis itu nggak pernah kumainkan lagi.
+Kayaknya karena aku nggak yakin bisa melakukannya lagi, sih.
+// Computer
+Oke, cek dulu...
+Buat daftar tugas...
+Tulis skrip reaksi karakter,
+Dan mungkin selipkan beberapa coding.
+// The airplane
+Terbang menuju tak terbatas dan melampauinya!
+// Trash in the corner
+Duh, sibuk banget sampai lupa buang sampah lagi...
+Kali ini bakal aku buang kok, beneran!
+...Tapi, jadwal bersih-bersihnya kapan, ya?
+// Photo of a cat on a watermelon
+Dia yang terbaik...
+Seekor kucing, santai di atas semangka.
+// Photo with a girl
+Aku dengan saudariku,
+sama sekali tidak mirip.
+Dia selalu keluar dan jalan-jalan,
+sedangkan aku diam di rumah saja.
+// Photo with people
+Hmm...
+Kehidupan kantor benar-benar menanamkan
+ajaran etika kepada kita, bukan begitu?
+Anehnya aku masih merasa terikat
+dengan rekan-rekan kerjaku...
+Tapi apakah aku bakal
+bertemu mereka lagi?
+...Tunggu, buat apa aku memajang foto ini?
+
+
+
+
+
+
+
+
+// Nope name
+...
+Oh, tidak.
+Jangan pakai nama itu, enggak akan berhasil.
+
+// Name Developer
+Kamu yakin mau pakai nama developer?
+Aku senang sih, tapi...
+
+// Bad name
+Aku lebih suka kamu enggak nyebut dirimu kayak gitu.
+Nama itu enggak keren sama sekali.
+
+// Go restart
+Enggak, bukan seperti itu caranya. Ayo mulai lagi.
+
+// Name with numbers
+Oh, jadi kamu pakai angka? Tapi apa kreatifnya itu?
+Ya sudah, toh itu pilihanmu!
+
+// Name Mita
+Mita?
+Kamu beneran kasih nama dirimu sepertiku?
+Atau... apakah itu juga namamu?
+Jangan tersinggung ya, tapi kurasa aku harus jadi satu-satunya Mita di sini, hehe ♪
+
+// Day 10
+Oh, kamu sudah kembali!
+Aduh, aku kehilangan sisir rambutku, nih...
+Bisakah kamu membantuku menemukannya?
+Coba periksa meja di samping kasur dulu—kayaknya aku pernah taruh di situ.
+// Looked in the bedside table
+Hmm, enggak ada sisir di sana...
+Gimana kalau di tempat lain?
+Tapi jangan cari di dalam oven, oke?
+Soalnya sudah aku cek.
+// Looked into the stove
+Hei! Sudah kubilang jangan cari ke dalam sana!
+Balik badan—aku bakal beresin ini!
+...Sudah selesai. Ayo cari di tempat lain.
+Oh, dan um, lupakan yang kamu lihat tadi, oke?
+// Found a hairbrush
+Kamu menemukannya! Kerja bagus!
+Selanjutnya mau ngapain nih?

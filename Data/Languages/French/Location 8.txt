@@ -1,0 +1,11 @@
+// Quest none
+Rien.
+// Quest
+Tu es Mita, n'est-ce pas ?
+Que t'est-il arrivé ?
+Devenir ton deuxième ami ?
+C'est ta maison ici ?
+Comment quitter cet endroit ?
+
+// TV
+LIBÉRÉ !

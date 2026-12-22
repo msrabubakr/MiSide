@@ -1,0 +1,87 @@
+
+Hej, ty!
+Cześć!
+Chcesz się stąd wydostać?
+To nie stój tak i pomóż mi znaleźć klucz!
+// Key Search
+Cholera! Nie ma go!
+Nic tu nie ma—
+Nic a nic!
+Mam cię!
+
+// The usual conversation
+Huh, myślałam, że będziesz niższy!
+A jesteś ogromniasty!
+Tak jak moja siostrzyczka!
+
+Twoja... siostrzyczka?
+
+Tak, moja siostrzyczka.
+Nie gadaj, że jej nie spotkałeś!
+
+Em... Spotkałem... Chyba...
+
+Nie rób z siebie idioty!
+
+Emm...
+
+Eh, chyba już na to za późno...
+No dalej, po prostu pomóż mi znaleźć ten klucz!
+
+// Next work
+Chodź.
+Włóż to żelastwo do rury!
+Dzięki, kochanieńki!
+Teraz drewno...
+Dziękuję!
+Pomożesz, proszę?
+Gotowe. I teraz...
+Whoa... Ale śliczne.
+No dawaj! Wciskaj!
+Teraz uważaj...
+proszę, weź go!
+Klucz jest twój.
+
+
+
+
+
+
+
+
+
+// Quest 1 (Jesteś Mita?)
+Jestem MiniMita.fbx!
+Masa linii,
+najprostszy model, i—
+co najważniejsze - piękne włoski!
+
+// Quest 2 (Czy myśmy się gdzieś nie widzieli?)
+Głuptas!
+To trochę urocze, wiesz?
+Pytasz o takie bzdury...
+Ale nie,
+to nasze pierwsze spotkanie!
+Ale poczekaj...
+Ostrzegam, jeśli ktoś skradł moją stylówę,
+to nawet Szalona Mita mnie nie powstrzyma!
+
+// Quest 3 (Dlaczego tu jesteś?)
+Nie rozumiesz?
+To punkt kontrolny—
+test bystrości!
+No dawaj!
+Jestem tu po to, żeby wskazać drogę zaginionym duszyczkom!
+
+// Quest 4 (Dlaczego mi pomagasz?)
+A kim ty jesteś?
+Żeby ci NIE pomagać?
+
+Co?
+
+Taki niemądry...
+Pojawiłeś się znikąd.
+Nie powinno cię tu być,
+więc ci pomagam!
+
+Pa-Pa, głuptasku!

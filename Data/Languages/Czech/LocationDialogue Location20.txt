@@ -1,0 +1,92 @@
+
+Milo! Ne! Ty jsi šílená!
+
+Ha ha! CO TO VIDÍM?
+Máš na tváři nový výraz?
+No tak, ukaž mi další!
+Dívat se na ten samý obličej je nuda!
+
+// Mita arena "Hello"
+Jak to jde, můj neposedný poutníčku?
+Pořád ještě běháš? Ještě nemáš dost?
+// Player
+Co jsi Mile udělala?
+// Mita
+Aha, takže ještě nejsi unavený!
+Výborně! Zahrajeme si další hru!
+// Player
+Ty...
+// Mita
+Začneme malou zkouškou!
+Vyzkoušíme tvojí koordinaci!
+Otestujeme tvé chovaní!
+Co když s tebou něco není v pořádku?
+Co když si ani nezasloužíš tu KŮŽI
+Kterou tak hrdě nosíš!?
+
+// Show knifes
+Podívej se...
+Který ti padnul do oka?
+Ten pravý?
+Nebo
+Levý?
+
+// Throw knifes
+Vážně?
+Záleží na tom vůbec?
+Jen si z tebe utahuju!
+Pobodání nejsou žádná novinka.
+Ale nevadí.
+Mám mnohem zajímavější nápady,
+Jako třeba...
+// Show recorder
+Podívej, com mám!
+Potřebujeme nějakou muziku!
+Jak se ti líbí tahle melodie?
+Rozproudila mi krev v žilách!
+Začnu
+S pravidly!
+// Show rules
+Když melodie hraje,
+Můžeš se hýbat.
+Když melodie přestane,
+NEHÝBEJ SE!
+Jinak zemřeš, chápeš?
+Je to jednoduché: dostaň se až na konec
+Než píseň skončí.
+Jdme na to!
+Na co čekáš?
+Utíkej, zlato, utíkej!
+
+// Ready recorder - Mita
+Aha!
+Podívej se na sebe! Tak poslušný!
+Úžasný exemplář.
+Chci tě mít pro sebe!
+To bylo moc jednoduché, že jo?
+// Player
+Nech mě jít!
+// Mita
+Nezvykej si tu!
+Máme před sebou ještě spoustu her!
+Tady je další:
+Zavřu oči...
+A až je otevřu,
+Ať už jsi pryč!
+Rozumíš?
+Jestli tě uvidím, potrestám tě!
+Dobře! Začneme!
+// Player
+Tohle je zbytečné...
+
+// Ready hide - Mita
+Dokázal jsi to!
+Vedeš si skvěle! Začíná to být vzrušující!
+Teď to ale bude těžší.
+Mhonem, mnohem těžší.
+Schovej se, utíkej, otáčej se...
+// Player
+Jdi k čertu!
+
+// Player falls - Player
+Myslím, že je po všem...

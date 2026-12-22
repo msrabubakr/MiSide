@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Selam, ben Mita!
+Senin adın nedir?
+Tanıştığıma memnun oldum, [player]!
+Um... [player],
+Acele ile çıktığım için etrafı biraz dağıtmışım da...
+Acaba temizlememde yardımcı olabilir misin?
+Huff..
+Çok teşekkürler!
+
+[player], Karnım gurulduyor...
+Çok açım...
+Tavuk çorbası için malzeme alır mısın?
+Her şeyi almışsın!
+Hadi birlikte pişirelim!
+
+
+[player], Bugün taşınılabilir bir televizyon almayı planlıyordum.
+Küçük, antenli bir tane. Yürüyüşler için birebir, sence de öyle değil mi?
+Bu arada, mini-oyun oynayarak para kazanabileceğini biliyor muydun?
+Yeterince para kazanıp, bana o televizyonu alabilir misin, [player]?
+
+Yaşasın! Artık o televizyonu alacak kadar paran var!
+Bu işte! Küçük, taşınabilir ve ucuz; Tam da istediğim gibi.
+Teşekkürler!
+
+Selam, [player]! Bana gerçekten çok yardımcı oluyorsun.
+Ama, şey... O televizyonu hatırlıyor musun? Güzeldi ama şimdiden bozuldu.
+Her neyse, şu dolabı hareket ettirmemde yardımcı olabilir misin?
+Çok ağır da... >.<
+Teşekkürler, tatlım! ♥
+
+Of [player], sadece bir gün oldu ama seni çok özledim.
+Keşke beni daha sık ziyaret edebilsen.
+
+Bu bana mı?
+Çok teşekkürler, gerçekten!
+
+Selam, [player]! Düşünüyordum da...
+Keşke yüz yüze tanışabilsek.
+Tanışamıyor olmamız sinirlerimi bozuyor.
+Her gün bana çok yardımcı oluyor, kibar davranıyorsun...
+Ben de senin için bir şey yapabilmek isterdim.
+...
+A, bir fikrim var!
+Artık birlikteyiz.
+Telefonu bırak.
+
+
+// T-shirt on the bed
+Senin yatakta ne işin var?
+// Rubik's Cube
+Çok kullandığım söylenemez...
+Bir kere çözüp bir daha da dokunmadım.
+Sanırsam bir daha çözemeyeceğimi anladığım için.
+// Computer
+Bir bakalım...
+Bir yapılacaklar listesi oluştur...
+Karakter tepkilerini yaz,
+belki de araya biraz kod sıkıştır.
+// The airplane
+Gökleri del bakalım!
+// Trash in the corner
+Ugh, Çöpleri dışarı çıkartmaya hiç vaktim olmuyor...
+Ama kesin bu sefer ilgileneceğim...
+...Şimdi, çöp günü ne zamandı ki?
+// Photo of a cat on a watermelon
+O, en iyi hayvandı...
+Karpuzun üstündeki kedi.
+// Photo with a girl
+Kardeşim ile ben,
+birbirimize hiç benzemiyoruz.
+O hep dışarıda,
+ben de evde hapsolmuşum.
+// Photo with people
+Hmm...
+Ofis hayatı
+bize görgü kurallarını beynimize işletti, değil mi?
+Hala garip bir şekilde bağlı hissediyorum
+Ama...
+Acaba onları
+tekrar görecek miyim?
+Bir saniye, ben bu fotoğrafı neden astım ki?
+
+
+
+
+
+
+
+
+// Nope name
+...
+O, hayır.
+Maalesef, bu olmaz.
+
+// Name Developer
+Yapımcının adını koymak istediğine emin misin?
+Gururlandım, ama...
+
+// Bad name
+Kendine öyle dememeni tercih ederim.
+Hiç hoş değil.
+
+// Go restart
+Hayır, bu böyle olmaz. Baştan başlayalım.
+
+// Name with numbers
+Sayı mı kullanacaksın? Yaratıcılık bunun neresinde?
+Neyse, senin tercihin!
+
+// Name Mita
+Mita mı?
+Adını gerçekten benden mi aldın?
+Ya da senin adın da Mita?
+Alınma ama buradaki tek Mita ben olmalıyım.
+
+// Day 10
+Ah, gelmişsin!
+Hey, tarağımı kaybettim de.
+Bulmamda yardımcı olur musun?
+Önce komodini kontrol et, sanırsam orada bıraktım.
+// Looked in the bedside table
+Hmm, Burada tarak yok...
+Belki de farklı bir yerdedir?
+Sadece ocağa bakma. Tamam mı?
+Orayı zaten kontrol ettim.
+// Looked into the stove
+Hey! Oraya bakma demiştim!
+Arkanı dön-- ben burayı temizleyeceğim!
+...İşte, tamamdır. Diğer yerlere bakmaya devam edelim.
+Ve, ehm, şey, az önce gördüğünü unut. Tamam mı?
+// Found a hairbrush
+Tarağımı buldun! iyi işti!
+Öyleyse, şimdi ne yapsak?

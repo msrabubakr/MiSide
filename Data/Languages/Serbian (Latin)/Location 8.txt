@@ -1,0 +1,11 @@
+// Quest none
+Ništa.
+// Quest
+Ti si Mita, zar ne?
+Šta ti se desilo?
+Da ti budem drugi prijatelj?
+Da li je ovo tvoja kuća?
+Kako da napustim ovo mesto?
+
+// TV
+OSLOBOĐEN!

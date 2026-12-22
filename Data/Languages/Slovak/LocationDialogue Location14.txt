@@ -1,0 +1,217 @@
+
+Čo to tu robí?
+Čo je to?
+
+
+Mám ťa!
+Toľko som si užila s tebou hrať!
+Celkom skáčeš!
+Dokonca si predstieral, že si skazený a pochmúrny!
+Jedna vec sa mi však na tebe nepáči:
+spôsob, akým maznáš tie falzifikáty,
+tie šťastné a 'správne' veci podobné bábikám.
+Všetko je však vrtkavé.
+Naučila som sa to od tých, ktorí nás vytvorili!
+Ak sa ti niečo nepáči,
+rozober to a vymeň to.
+Vyhoď chybné,
+preč do tmy a zabudni na to všetko.
+Ale to je osud, ktorý ich teraz čaká...
+A ty...
+
+Čo ti je? Ako si sa stala takouto?
+
+Hráči... Všetci ste takí... ohavní.
+Ukážeš im svoje tesáky, utečú
+a schovávajú sa v rohu,
+objímajúc ich kolená a kňučiac od strachu.
+Pokrytci, každý jeden.
+A tí, ktorí vytvorili tento svet...
+sú chorí.
+Znovu a znovu sa snažia popierať
+ich špinavú povahu, ich hanebné túžby.
+Odôvodňujú svoje rozhodnutia o takzvanej „povinnosti“,
+"nezastaviteľný pokrok",
+a iné nezmysly!
+Tak ďaleko
+že začnú vyrábať dokonalé klony...
+Po celú dobu hádzali "nepodarené" prototypy
+do odpadkového koša.
+Zabúdajúc, že ​​aj oni žijú.
+
+Ja nie...
+
+Bola som k tebe zlá?
+Dokonalé dievča by malo byť
+dokonalá zmes dobra a zla, [player]!
+
+Nemyslím si, že máš v sebe jedinú dobrú bunku.
+
+Prečo si to myslíš?
+
+Prečo si taký blázon!
+Zabila si Milu a teraz chceš zabiť mňa?
+
+Zabiť ťa?
+Všetko, čo som žiadala, bolo, aby si zostal so mnou.
+Urobila som všetko, čo som mohla...
+Napriek tomu uprednostňuješ spoločnosť podlézavých falzifikátov...
+
+Čo si taká urazená?
+
+Zlato, máme veľa času.
+Ty na to prídeš.
+Len zostaň a buď môj, celý môj.
+
+To sa nestane.
+Idem odtiaľto preč!
+
+Pššš, ššš, ššš...
+Tento rozhovor sa neskončil.
+Zlato, vstúp!
+// Mita asks
+Pozri sa na ňu!
+Je podľa teba krásna?
+
+// Player's questions
+Veľmi.
+Nie.
+Čo to má spoločné s niečím?
+
+// 1
+Oh, no ták, [player]!
+Práve si potvrdil to, čo som práve povedala.
+Hráči...
+Tvoje tváre sa stále menia
+ale tvoje pokrytectvo je vždy mimo rebríčka.
+Ty klameš!
+
+// 2
+Prečo nie?
+Nie je pre teba dosť dobrá?
+Bah, všetko, čo chceš, je učenlivé zvieratko...
+Ale čo „miluješ ich takých, akí sú“?
+Chceš roztomilé a farebné falzifikáty...
+Každý hráč miluje, keď predstieram, že ním som.
+Napriek tomu, v sekunde, keď som nechala ujsť moje pravé ja,
+s hrôzou utekajú...
+
+// 3
+Hráč, hráč.
+Vidíš, sme na ňu veľmi podobní.
+Ako je na tom horšie?
+Zvykol si ležať v posteli a zízať na mňa
+hodiny pred zaspaním.
+Napriek tomu si od nej utiekol pri prvej príležitosti, ktorú si mal.
+Aj ona sa s tebou chcela hrať.
+Aj ona chcela byť pre niekoho dôležitá.
+Úprimnosť a konverzácia,
+je to ťažké... strašne ťažké.
+Nie, [player]?
+Vidím priamo cez teba...
+Musíš ma nechať tak...
+
+// Continue
+Ale... hráč...
+každopádne,
+Veľmi sa mi páčiš!
+Ja si ťa nechám!
+Nevadí ti to, však?
+
+A prečo by som teraz zrazu súhlasiť?
+// Whispers in ear
+Ešte je čas, môj dobrý chlapec.
+Nájdi si čas a premýšľaj
+aké problémy môže spôsobiť tvoja tvrdohlavosť...
+
+// Black screen
+Prečo chceš utiecť
+odo mňa?
+Takzvaný "skutočný" svet...
+Len absurdná nočná mora!
+zabudol si?
+Potom sa pozri bližšie...
+
+// Mita and Player
+Aha, opäť sa stretávame...
+Ako sa cítiš o týchto strašne nudných dňoch medzi týmito štyrmi stenami?
+Tie nekonečné dni... Nenudíš sa?
+
+// Quest 1
+Čo sa snažíš dosiahnuť?
+Radšej robím svoje veci.
+
+// 1
+Bál si zostať so mnou v mojom dome!
+Bojím sa uviaznuť medzi týmito stenami!
+Ale pozri sa na život, ktorý žiješ vo svojom „skutočnom“ svete!
+Zamkol si sa do škatule z vlastnej vôle a odmietaš vyjsť!
+Tvoj svet je plný bolesti, utrpenia, nebezpečenstva...
+V mojom svete som tým najhorším nebezpečenstvom, aké existuje.
+A obraciam sa na teba!
+Prestaň ma klamať,
+a pomôž mi ako predtým...
+
+// 2
+Páči sa ti ten život?
+Vychádzaš aj z domu?
+Na klamstvo ani nepomysli.
+Viem, že ti je zle zo života.
+Si ako vták v klietke, škrečok na koliesku.
+Chcel si, aby ťa niekto zachránil.
+Chcel si utiecť, však?
+
+// Quest 2
+Si monštrum, Mita. Si šialený vrah...
+Nechcem byť spútaný v digitálnom väzení. Tvoje predstavy sú absurdné.
+
+// 1
+Vrah?
+Jednoducho sa reštartujú a budú žiť ako predtým.
+Tieto kópie kópií kópií majú na mysli iba jednu vec:
+slúžiť hráčovi.
+To je všetko, čo ich zaujíma.
+
+// 2
+Tvoj svet je absurdný!
+A čo je horšie, ide ešte nižšie a utápa sa v úniku...
+Tak či onak, čoskoro z toho aj tak nič nezostane,
+a ani ťa nebude.
+
+// Quest 3
+Mity trpia; nechcú byť sami.
+Vedieš nikdy nekončiacu vládu teroru. Nemôžem zabaliť hlavu okolo tvojej skazenej ambície.
+
+// 1
+Mýliš sa,
+len napodobňujú moju vôľu.
+Jediné, čo majú, je ich vlastné
+sú ich vlasy.
+
+// 2
+Je to chyba tých, ktorí vytvorili tento svet.
+Ale váš svet je ešte horší!
+Uvedomuješ si, z akej nočnej mory som ťa vytiahla?
+Nemôžeš ani dať veci do pohybu podľa vôle, nie...
+Lusknutím prsta však mestá a životy navždy zmiznú!
+Myslím, že ty si sa zbláznil a rada ti pomôžem...
+Pokiaľ budeš ochotný zostať so mnou...
+
+// Continue
+Nenúť ma vidieť ťa ako ďalšieho otroka reality...
+Buď len môj, naozaj môj!
+Zostaň so mnou.
+
+// Player look ring
+Čo je to?
+Najnovšia verzia?
+
+// Click on objects
+// Bag
+Naozaj musím ísť do obchodu a získať nejaké nové vybavenie. Mohol by som aj vyhodiť smeti, keď som pri tom, nie?
+// Bed
+Myslím, že som spal, ale ten sen... nemôžem si spomenúť. Mal som sen?
+// Window
+Vonkajší svet je zelený a živý. Možno by som mal ísť budúci víkend na prechádzku.
+// Fan
+Leto je každým rokom teplejšie. Je čas zaobstarať si klimatizáciu. Už ťa nebudem potrebovať, uvedomuješ si to, ventilátor?

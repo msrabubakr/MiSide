@@ -1,0 +1,16 @@
+// Quest none
+Non importa.
+// Quest "First Mita"
+Sei Mita?
+E se volessi tornare indietro?
+Come sono entrato nel gioco?
+// Quest "Kitchen eat"
+La tua casa è accogliente.
+Quando posso tornare a casa?
+Sembra tutto un sogno...
+Perché le finestre sono tutte illuminate di bianco?
+Perché usare le forbici quando avremmo potuto usare un coltello?
+Bon appétit!
+// TV
+Succo fresco!
+Succo FORTE!!!

@@ -1,0 +1,437 @@
+
+Merhaba, [player]!
+Sonunda tanıştık!
+Çok heyecanlandım!
+Soruların var biliyorum...
+Şey, görebildiğin üzere,
+seni yanıma getirebilmek için
+bu özel cihazı yaptım.
+Ama oyunun daha başka bir sürümüne ışınlandın.
+bu da benim...
+ama bu uzun hikaye!
+her neyse, Sadece seni gördüğüme sevindim!
+
+// Answer 1 - Mita
+Evet, ben Mita'yım.
+Sen de [player]'sın, değil mi?
+
+// Answer 2 - Mita
+Şimdiden gidiyor musun?
+Sanırım sana yardım edebilirim... ama ben ne olacağım?
+Lütfen benimle biraz daha kal...
+
+// Answer 3 - Mita
+Şöyle anlatayım...
+Ve buraya geldin!
+Anladın mı?
+Ehm... pek anlamadım.
+Sorun değil!
+Önemli olan şey, şu anda birlikte olmamız.
+
+
+Aç mısın?
+Yemek yapmaya ne dersin?
+İşte,
+Havuçları doğramamda yardım et.
+
+Bu sebzeler nereden geldi?
+Az önce burası boştu.
+
+[player] oyundayız, unuttun mu?
+Hadi, yardımcı ol.
+
+Teşekkürler!
+Şimdi makası getirir misin?
+Makas banyoda.
+
+Şimdi, lütfen sandalyeye otur.
+
+// Kitchen
+
+Biraz sos ister misin?
+
+Hayır, teşekkürler.
+
+Yazık oldu.
+Sos tadı gerçekten güzelleştiriyor!
+
+
+Teşekkürler.
+
+Şimdiden hepsini yedin mi?
+Benim tabağım
+bitmiyor...
+
+// Help
+
+Ne oldu?
+Nasıl hissettiğini söyle.
+
+Kalbim çarpıyor,
+Ve gözüm bulanıyor.
+
+Tamam.
+Sanırım sorunun ne olduğunu biliyorum.
+Kalkabiliyor musun?
+
+
+
+Bunlar ne?
+
+Hap.
+Sana iyi hissettirecekler.
+Aynanın önüne git.
+
+Hapı yut.
+Hadi.
+
+
+
+Nasıl hissediyorsun?
+Daha iyi misin?
+
+Evet.
+Bu biraz hızlı oldu...
+
+[player], bir oyundayız.
+Burada her şey çok daha basit.
+En küçük çaba bile
+büyük sonuçlar verir.
+Hepsi oyunun bir konseptinin parçası:
+Basitlik.
+
+Bir örnek, lütfen?
+
+Havuçlar mesela.
+Bir tane doğradın,
+ama 3 tane doğramışsın gibi kullandık.
+
+Bak, bunların hepsi çok ani.
+Korkuyorum, hem de az buz değil.
+
+
+Bir sorun mu var?
+
+Havalandırmada birkaç tane kartuş buldum.
+Üstünde isimler vardı.
+Onların olayı ne?
+
+Kartuş mu?
+Ne kartuşu?
+Bunu sonra birlikte çözelim.
+Ama sonra.
+Şimdi, bir şeyler yememiz lazım.
+Lütfen bana makası uzat.
+
+// Ring
+Yüzük?
+// Mirror
+Aynada neden yansıma yok?
+
+A, doğru!
+Yansımayı açmayı unutmuşum.
+İşte.
+Artık var!
+Bu arada,
+Önceden yansımanın ne olduğu hakkında hiç fikrim yoktu.
+Bir güncellemeye kadar
+benim dünyamda bu özellik yoktu.
+Senin dünyanda
+çok fazla yansıma var mı?
+
+E, evet.
+
+
+Bulduğun 3 objeyi 
+hatırladın mı?
+Tarayıcıya koyduğun?
+Şey, ee...
+O objeler
+bu sürüme bağlılar.
+O yüzden buradasın.
+
+// Movbile TV
+Sana aldığım
+televizyon bu.
+
+Evet!
+
+Bana bozulduğunu
+söylemiştin.
+
+Yani... Sadece...
+Sana sürpriz yapmak istedim!
+Dünyama getirebilmek için
+küçük beyaz bir yalan söyledim.
+Artık işe yarıyor, bilgi gösteriyor!
+Ve, şey...
+Biraz mühendis gibiyimdir.
+
+// School cloth
+Bu nedir?
+Okul üniforması mı?
+Ne yapıyorsun ki bunu?
+Okula mı gidiyorsun?
+
+Okula mı gidiyorum?
+kesinlikle hayır.
+Ama üniformayı seviyorum.
+Sence de üniformada
+tatlı durmuyor muyum?
+
+// PC
+Bilgisayar çalışıyor mu?
+Yoksa sadece masa süsü mü?
+
+Tabii ki de çalışıyor.
+Buradaki her şey
+senin dünyan ile aynı şekilde çalışıyor.
+
+Benim dünyamda,
+Çok işim olduğu için...
+Bilgisayar başında çok oturuyorum.
+
+Biliyorum.
+İşin yüzünden
+benimle daha az 
+ilgileniyordun.
+
+Bilirsin, benim de para kazanmam lazım.
+Ayrıca sen böyle bir şeyi nereden biliyorsun ki?
+
+Telefonunun kamerası... Bazen açık oluyor.
+Çok özür dilerim.
+Seni gizlice izliyordum >A<
+
+Ehm... bu çok da uygun değil.
+Neyse.
+
+// Umbrella
+Oyunu o kadar oynadım
+ama hiç yağmur yağdığını görmedim.
+Niye şemsiyen var ki?
+
+Yağmur yağıyor, sadece çok nadir.
+Sen henüz görmedin.
+Belki bir gün görürsün.
+O zaman da şemsiye lazım olur.
+Değil mi?
+
+// Electrical panel
+Burada elektrik panosu ne yapıyor.
+Eğer biz bir oyundaysak,
+bu niye var ki?
+
+Öncelikle,
+oyundayız.
+Yani "Niye" diye sormanın...
+pek de bir anlamı yok.
+Ancak,
+elektriği yeniden başlatıyor.
+Buradaki her şey
+senin dünyandan örnek alınarak yapıldı.
+
+// Exit door
+Dışarı çıkabilir miyiz?
+
+Şey...
+Henüz değil.
+Belki sonra.
+Şimdilik burada kalalım.
+Evde.
+
+// Books
+Çok fazla kitabın var.
+Hepsini okudun mu?
+
+Evet, Hepsini okudum.
+Burada yalnız olmak
+çok, çok sıkıcı.
+
+// TV in room kitchen
+İkinci bir televizyonu ne yapıyorsun?
+Eski bir de.
+
+Sevmedin mi?
+Atabilirim...
+Ama cevap verecek olursak...
+Dekorasyon için.
+Mutfağa hava katsın diye.
+Ve çalışıyor da!
+Tüm klasik programları
+buradan izleyebiliyorum!
+
+// Smartphone
+Telefonum.
+Cebimde değil.
+Peki, Buraya nasıl geldi?
+
+Bu önemli değil.
+Hey, bir fikrim var!
+Hadi fotoğraf çekelim!
+Baksana!
+Güzel bir fotoğraf oldu!
+Senin için bir hatıra olsun.
+
+Bir sorum var.
+Telefonda
+oyunu açsam,
+oyunda seni görür müyüm?
+
+Hayır, o şekilde çalışmıyor.
+
+
+
+// TV
+Televizyonda
+kaç tane kanal var?
+
+Bu televizyon öyle çalışmıyor.
+İnternete bağlı.
+Yani her şeyi izleyebiliyorsun,
+En azından internette olanları.
+Bir saniye.
+Ehh, pardon...
+Bu ne?
+bir daire etrafındaki kediler?
+A, bak.
+Bak ne yapacağım.
+Durdur!
+İçecek bir şey ister misin?
+
+Tuhaf reklammış...
+Ölü içecek mi?
+
+Evet, ve bu da
+direkt reklamdan çıkan içecek.
+
+
+Tadı...
+Sevdim,
+ama tam olarak tarif edemiyorum.
+Çok karışık.
+
+Tabii.
+
+// Mita shy
+N'apıyorsun?
+Dik dik bakma lütfen.
+Beni utandırıyorsun.
+
+// The statuette
+Şu korkunç figür.
+Bu tarz şeyleri mi
+seviyorsun?
+
+Sana korkunç mu geldi?
+
+Evet.
+Sanki lanetli gibi duruyor...
+
+Kesinlikle lanetli değil.
+Korkunç da değil.
+Bence daha çok, sevimli!
+
+Belki de haklısındır...
+
+Mita?
+Ne oluyor?
+// Mita kitchen
+Yemeye başlamadan önce,
+sohbet etmek ister misin?
+
+// Start Eat
+Afiyet olsun.
+
+// Quest 1
+Öyle değil mi?
+Kalabilirsin.
+Sorun etmem.
+Aslında,
+kalmanı İSTİYORUM ZATEN!
+
+// Quest 2
+Geri mi gitmek istiyorsun?
+Ama neden?
+Burası çok güzel...
+Ve rahat da.
+Ayrıca, ben varım.
+
+Yanlış anladın.
+Kalmak isterim.
+Sadece... endişeleniyorum.
+Evde bir şey unuttuysam diye.
+Bir anda buraya geldim
+ve hazırlanmak için
+hiç vaktim olmadı.
+
+Pardon... o kadar düşünemedim.
+// Quest 3
+Rüya mı? Kaçmak mı istiyorsun yani?
+Olan her şeyi unutmak?
+
+Hayır, öyle değil.
+Burası çok...
+garip ve gerçek dışı hissettiriyor.
+Ama sen...
+Sen gerçek duruyorsun.
+
+gerçek duruyor muyum?
+Ben GAYET DE gerçeğim,
+seni şapşal!
+
+// Quest 4
+Sadece işler
+burada böyle.
+Uzaktaki şeyleri 
+göremiyor olmanı
+garip bulabilirsin.
+
+O kadar da garip gelmedi aslında.
+Dürüst olayım, zarif duruyor.
+
+Ben de öyle düşünüyorum.
+Takılmaları da engelliyor.
+
+Takılmaları mı engelliyor?
+
+Evet! Halen çözülmemiş hatalar da var.
+Umalım da karşımıza çıkmasın.
+
+// Quest 5
+Makas ya da bıçak mı?
+Sosu açarken bıçak da kullanabilirdim, evet.
+Ama sen geldiğinde
+her şeyin
+hazır olmasını istedim.
+Sana sürpriz yapmayı seviyorum.
+Hem uzun da sürmedi!
+Tee hee.
+
+// Glasses
+Gözlük mü kullanıyorsun?
+
+Sayılmaz.
+İstersen takarım ama.
+Yakıştı mı?
+// Yes
+Tamamdır o zaman!
+Böyle kalsın.
+// No
+Şey...
+Her neyse...
+
+// Use the sauce
+Pekala,
+ne tür bir sos bu?
+
+Bu bir aşk sosu!
+Aşk dolu!
+Ve... dünyaya farklı bir bakış açısı katıyor.
+Alışılmadık değil mi?
+
+Öyle...
+
+// Tetris - Mita
+Oyun konsolun mu var?
+Havalıymış.

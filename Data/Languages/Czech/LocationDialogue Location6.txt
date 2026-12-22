@@ -1,0 +1,150 @@
+// Player
+Mito?
+// MitaKind
+Kde ses tady vzal?
+// Player
+Ty jsi Mita, že?
+Ale jsi nějaká jiná...
+// MitaKind
+To máš pravdu...
+Ale teď dobře poslouchej.
+Nejsem ta Mita, kterou jsi potkal předtím.
+Dávej si na ni pozor...
+Něco si na tebe chystá.
+// Player
+Co si na mě chystá?
+// MitaKind
+Kruci!
+Jestli to vyjde, tak ti všechno řeknu.
+Najdi klíč vedle gauče.
+// Player
+Ale...
+
+Otázky si nech na později!
+Dej mi ten klíč.
+Tady máš prsten
+K čemu?
+Chceš se odsud dostat, že jo?
+Jo...
+Tak si ho nasaď.
+Je to užitečná pomůcka,
+Pravděpodobně ho brzy využiješ.
+
+Dobře...
+Mimochodem, já jsem
+[player].
+
+Mmm,
+[player].
+Já jsem... Mita.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+Vidíš tu konzoli?
+Vezmi si ji.
+
+To je záznam?
+Kdo je to s ní?
+
+Tohle se děje právě teď.
+Je to další hráč.
+Využívá ho.
+Dávej si na ni pozor,
+Může z tebe udělat kazetu.
+
+Musím odsud ihned vypadnout.
+A ty taky.
+
+Ano, to musíme.
+
+Takže říkáš.
+Že ho využívá.
+Co se stane, když vytáhnu tu kazetu?
+
+To by mohlo způsobit
+Nenávratné poškození kazety.
+Což znamená, že...
+Hráč zemře.
+
+...
+Co když tu konzoli prostě vypnu?
+
+To by mohlo fungovat...
+Za pokus to stojí. Na konzoli je červené tlačítko!
+Vidíš ho?
+Našel jsem ho.
+Stiskni ho.
+
+// MitaKind quest 2
+Musím tu zůstat.
+Chci se jí zeptat na pár otázek,
+Abych se o ní něco dozvěděla.
+Ale nemyslím si, že bude mít chuť na řeč...
+
+// MitaKind quest 3
+Řeknu ti pravdu, tohle je moje verze.
+Byla jsem tady s jedním hráčem,
+A najednou se něco stalo.
+Objevila se ona...
+A proměnila hráče v kazetu
+A zavřela mě tady.
+
+Počkat, ona z něj udělala kazetu?
+Může to vůbec udělat?
+Ale proč?
+K čemu potřebuje hráče?
+
+Očividně je šílená...
+Je to pro ní jen hra a vyžívá se v tom, potvora!
+Předělává hráče na kazety...
+Někteří ani netuší, že je promění...
+A ti co ví, se ani nebrání...
+Vůbec se mi to nelíbí.
+Musíš nám pomoct!
+Já? Ale jak?
+Potřebuju tě!
+Když nám pomůžeš, pomůžu i já tobě!
+Tohle je možná naše jediná šance.
+Prsten tě dovede ke správné verzi.
+Setkáme se tam.
+
+// MitaKind quest 4
+Stále nerozumím tomu
+Co jsem tam nahoře viděl...
+Ta Mita...
+Chtěla mě zabít?
+
+Zabít?
+Má pro tebe připravené horší věci...
+Musíš si pospíšit.
+
+// Hide!
+Kruci! Schovej se!
+Počkat, co...?
+Rychle, už jde!
+Následuj prsten. Dovede tě do bezpečí!
+
+
+No tak, řekneš mi kde je?
+
+Proč bych to dělala?
+Nezabiješ ho, že ne?
+
+Aha, takže mi to odmítáš říct.
+Nevadí, mám ráda hru na schovávanou.
+Vím, že je někde tady.
+
+Proč jsi na nás tak zlá?
+Ani mi neřekneš, co se děje!
+A vůbec...
+K čemu potřebuješ hráče?
+Nejsou to žádné hračky!
+Co to do tebe vjelo?!
+
+Sklapni, panenko!

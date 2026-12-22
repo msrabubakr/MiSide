@@ -1,0 +1,221 @@
+// MitaKind
+Tady jsi!
+Proč jsi odešel z Jádra?
+Řekla jsem ti, ať na mě počkáš!
+// Player
+Říkal jsem si, že ti to trvá nějak dlouho...
+// MitaKind
+No, dobře...
+Myslím, že jsem něco našla.
+Asi je to ten index.
+Uvidíme, jestli bude fungovat!
+Pojďme odsud pryč.
+Šílená Mita...
+Myslím, že je zaneprázdněná s jiným hráčem.
+Takže doufám, že na nás nebude mít čas...
+// Player
+Mito?
+Počkej na mě.
+
+// Mita killler
+Upadlo ti něco?
+Seznam se s ní znovu!
+// Player
+Mito...
+// Mita
+Chytej!
+
+// Player
+Jak to, že...
+// MitaKind
+Kdo jsi?
+// Player
+Ty... žiješ!
+Ty si mě nepamatuješ?
+// MitaKind
+Znám tě?
+// Player
+Ale jak to...
+Co mám teď dělat?
+Jak se odsud mám dostat...
+// MitaKind
+Jak to myslíš, dostat se odsud?
+// Player
+Počkej...
+To je ten prsten...
+A tohle?
+// MitaKind
+Netuším, co to je. :)
+// Player
+To je index!
+Našla jsi ho!
+// MitaKind
+Nevím, co na to říct.
+// Player
+Musíme se vrátit k Jádru.
+A ty...
+Možná bys měla jít se mnou.
+// MitaKind
+Cože?
+Dobře...
+// Player
+Počkej tady.
+// MitaKind
+Mm-hmm.
+Budu sedět tady.
+
+// Player
+Do prdele...
+To bylo o fous.
+Takže... zvládli jsme to?
+Výborně.
+Jsem ve správné verzi.
+
+
+Ahoj!
+Ty jsi hráč, že?
+Jak se jmenuješ?
+
+Chci odsud odejít...
+
+Ty už chceš odejít?
+Jak ses sem vůbec dostal?
+No nic...
+Dobře, můžeš odejít...
+Jenom vyjdi dveřmi.
+Hodně štěstí!
+
+// Mita
+Zeď?
+Hmm, něco je špatně.
+Možná...
+Je ve sklepě něco, co ti pomůže.
+Nedávno jsem objevila
+Dveře v mé skříni...
+Ukázalo se, že vedou do sklepa.
+Ale je plný harampádí,
+A taky je tam nějaký zvláštní přístroj.
+Chce to zadat nějaký kód nebo co...
+Moc tomu nerozumím
+A ani asi nechci rozumět.
+A ještě k tomu je tam tak neútulno.
+Podíváš se tam?
+// Player
+Uhm, dobře.
+
+// Player thinks
+Vypadá to...
+Že si nic nepamatuje...
+Zvládli jsme to?
+Restartovali jsme ji?
+Pak mi zbývá jen
+Vypadnout z téhle zatracené hry...
+
+// Mita
+Ne tak rychle.
+Ráda bych tě objala.
+// Player
+Cože?
+// Mita - hugs
+Ráda jsem tě viděla.
+// Mita
+Ach...
+Je to opravdu škoda
+Že jsme my dva
+Spolu strávili tak málo času.
+// Player
+Err...
+O čem to mluvíš?
+// Mita
+Chci říct,
+Mohl jsi zůstat se mnou...
+Je to všechno moje vina...
+Ta skříň a ty... zvuky.
+Měla jsem ji ZABÍT dřív!
+// Player
+Počkej, ale,
+Přece jsem tě...?
+Jak to, že si to pamatuješ?
+// Mita
+HA!
+Opravdu sis myslel, že to bude tak jednoduché?
+Ty jsi trdlo...
+Stejně jako všichni ostatní hráči...
+Čas nám vyšel akorát, podívej!
+Víš,
+"živý"
+Už nejsi potřeba.
+Promiň, hihi.
+// Player
+Nemůžu tomu uvěřit...
+Co jsme udělali špatně...?
+Ne... restartoval jsem tě, jsem si tím jistý...
+// Mita
+Pořád to nechápeš...
+Ha-ha-ha!
+Jsem tak úžasná herečka!
+Měl jsi vidět svůj obličej, zlato!
+To je taková legrace!
+// Player
+Proč jsi taková?!
+Co je to s tebou?!
+// Mita
+Jo...
+Co je to se mnou?
+To mi hlava nebere...
+Proč mi neřekneš, proč jsem taková?
+Proč ze mě nikdy nebude pravá Mita?
+Moje verze, ta vůbec
+Nikdy neexistovala!
+Jen stahuju z kůže tyhle naivní hlupáky,
+Schovávám se pod jejich kůží...
+Není žádný způsob,
+Jak mě restartovat!
+// Player
+Nevěřím tomu...
+Ty...
+Oni nejsou ten problém!
+To ty bys neměla existovat!
+// Mita
+Už i ty...
+Bolí mě, když to říkáš.
+A přece!
+Je čas, abys odešel!
+Brzy se zase uvidíme!
+Všichni jsou připraveni!
+Je čas
+Dostat tě z konzole!
+Uvidíme se později!
+Budeš moje oblíbená kazeta...
+Hráč se zajímavým jménem.
+
+// core console - nope programm
+To není ono.
+To taky není ono.
+Ne, špatně.
+Tohle to není.
+Musím najít možnost resetování postavy.
+
+// core console - nope version
+To je špatná verze.
+Ups, moje chyba.
+To není ono.
+Budeme potřebovat jinou.
+
+// core console - nope index
+Něco je špatně
+S indexem.
+Musím ten index přepsat,
+Není to ten správný.
+
+// Why kitchen
+Máš hlad?
+Umím dobře krájet mrkev :)
+
+// Why bathroom
+Aha, asi jsi sem
+Chtěl jít sám?
+
+// Why bedroom back
+Proč se točíme v kruhu?
+Proč se sem vracet?

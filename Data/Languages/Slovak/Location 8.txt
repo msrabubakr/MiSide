@@ -1,0 +1,11 @@
+// Quest none
+Zabudni na to
+// Quest
+Ty si Mita, však?
+Čo sa ti stalo?
+Stanem sa tvojim druhým priateľom?
+Je to tvoj domov?
+Ako opustím toto miesto?
+
+// TV
+UVOĽNENÉ!

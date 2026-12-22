@@ -1,0 +1,221 @@
+
+Ternyata kamu di situ!
+Kenapa kamu meninggalkan Ruang Core?
+Aku kan sudah bilang tunggu aku!
+
+Kukira kamu bakal memakan waktu lama...
+
+Aduh, ya sudahlah...
+Sepertinya aku menemukan sesuatu...
+Menurutku ini suatu indeks...
+Kita harus coba ini berhasil atau tidak!
+Ayo keluar dari sini.
+Si Mita Cegil...
+Kayaknya dia lagi sibuk dengan pemain baru.
+Semoga saja dia sibuk banget biar enggak sempat menganggu kita...
+
+Mita?
+Tunggu aku.
+
+
+Apa kamu kehilangan seseorang?
+Nih, temui dia lagi!
+
+Mita...
+
+Tangkap!
+
+
+Bagaimana mungkin...
+
+Siapa kamu?
+
+Kamu... kamu masih hidup!
+Tidakkah kamu ingat?
+
+Apa aku kenal kamu?
+
+Apa yang terjadi ini...
+Aku harus bagaimana sekarang?
+Aku saja nggak bisa keluar...
+
+Maksud kamu "keluar" apa?
+
+Tunggu...
+Itu cincinnya...
+Lalu itu?
+
+Entah itu apaan.
+
+Ini indeksnya!
+Kamu menemukannya!
+
+Aku enggak tahu harus komentar apa.
+
+Kita harus kembali ke Core-nya.
+Dan kamu...
+Mungkin sebaiknya kamu ikut denganku...
+
+Eh, apa?
+Baiklah...
+
+Tunggu di sini.
+
+Mm-hmm.
+Aku akan duduk di sini.
+
+
+Gawat...
+Hampir saja.
+Jadi... apa kita berhasil?
+Bagus.
+Aku ada di versi yang benar.
+
+
+Halo!
+Kamu seorang pemain, kan?
+Siapa namamu?
+
+Maaf, aku mau tinggalkan tempat ini...
+
+Pergi secepat itu?
+Tapi bagaimana caranya kamu tiba di sini?
+Ah, masa bodoh...
+Oke deh, kamu boleh pergi...
+Cobain saja pintunya.
+Semoga berhasil, ya!
+
+
+Dinding?
+Hmm, harusnya enggak begini.
+Ah, mungkin saja...
+ada sesuatu di basemen yang dapat membantumu.
+Baru-baru ini aku menemukan
+sebuah pintu di dalam lemari...
+Rupanya pintu itu mengarah ke basemen.
+Tapi ruangannya penuh dengan sampah,
+dan berbagai peralatan mewah.
+Kamu harus memasukkan semacam kode atau apalah.
+Aku enggak terlalu paham.
+Dan aku enggak peduli.
+Juga rasanya kurang nyaman, maksudku, benar-benar enggak nyaman.
+Mau coba lihat?
+
+Uhm, oke.
+
+// Player thinks
+Sepertinya
+dia tidak ingat apa-apa...
+Apa kami berhasil?
+Kami sudah menyalakan ulang dia?
+Kalau begitu sisanya aku tinggal
+keluar saja dari game terkutuk ini...
+
+
+Tunggu sebentar.
+Aku ingin memelukmu.
+
+Huh?
+// Hugs
+Senang bertemu denganmu.
+
+Ahh...
+tapi sayang sekali,
+kamu dan aku
+hanya menghabiskan waktu sebentar saja.
+
+Err...
+Kamu ngomong apa, sih?
+
+Yang aku maksud,
+kamu kan bisa saja tinggal bersamaku...
+Ini semua salahku...
+Lemari dan... suara itu.
+Harusnya aku BUNUH saja dia lebih cepat!
+
+Tunggu sebentar,
+Bukannya kamu sudah...?
+Kenapa kamu bisa ingat semua itu?
+
+HA!
+Kamu kira bakal semudah itu?
+Tolol banget...
+Pada akhirnya, kamu sama saja seperti pemain lainnya...
+Kebetulan nih mereka baru saja selesai. Lihat!
+Kamu
+yang ASLI
+tidak diperlukan lagi.
+Hehe, maaf ya.
+
+Yang benar saja...
+Jadi kami gagal...?
+Tidak... aku sudah me-reboot dirimu kok, aku yakin itu...
+
+Rupanya kamu masih belum paham juga...
+Ha-ha-ha!
+Kalau begitu aku pandai banget aktingnya!
+Duh, ayang, harusnya kamu lihat mukamu sendiri tuh!
+Lucu banget!
+
+Kenapa kamu begini?!
+Apa masalahmu?!
+
+Iya, ya...
+Apa masalahku, ya?
+Aku enggak tahu, tuh...
+Makanya coba kamu kasih tahu kenapa aku begini?
+Kenapa aku enggak akan pernah bisa menjadi Mita yang asli?
+Versi diriku, sejak awal
+itu enggak pernah ada!
+Aku cuma menguliti orang-orang idiot itu,
+dan menyamar jadi mereka...
+Jadi, tidak mungkin kamu bisa 
+me-reboot diriku!
+
+Yang benar saja...
+Kamu...
+Yang salah itu bukan mereka!
+Harusnya kamu yang enggak ada di dunia ini!
+
+Kamu pun begitu, ya...
+Sakit tahu, dikatain begitu.
+Akan tetapi!
+Sudah saatnya kamu pergi!
+Kita akan segera berjumpa lagi!
+Sepertinya semua sudah siap!
+Kini
+saatnya mengeluarkanmu dari konsol!
+Sampai jumpa!
+Kamu akan jadi cartridge favoritku...
+Wahai pemain dengan nama unik.
+
+// core console - nope programm
+Kayaknya bukan ini.
+Ini juga bukan.
+Bukan, ini salah.
+Bukan yang itu.
+Aku harus temukan opsi reset karakter.
+
+// core console - nope version
+Versinya salah tuh.
+Ups, maaf.
+Bukan itu.
+Cari yang lain.
+
+// core console - nope index
+Ada yang salah
+dengan indeksnya.
+Aku perlu mengubah indeksnya,
+itu tidak cocok.
+
+// Why kitchen
+Kamu lapar?
+Aku jago potong wortel, lho. :)
+
+// Why bathroom
+Ah, sepertinya
+kamu ingin masuk sendiri, ya?
+
+// Why bedroom back
+Kenapa kita cuma bolak-balik?
+Kenapa kembali ke sini?

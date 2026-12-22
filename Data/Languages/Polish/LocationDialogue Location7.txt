@@ -1,0 +1,837 @@
+
+Udało ci się!
+
+Co to za miejsce?
+
+Pokaż mi pierścień.
+Dobra...
+Gotowe!
+Chyba czas na wyjaśnienia, nie sądzisz?
+// If the player did not approach the good Mitya and decided to play a race - Mita Kind
+Czekam tu na ciebie tyle czasu,
+a ty sobie beztrosko grasz?!
+Chodź tu, szybko...
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Brawo, wygrałeś!
+Też w to grałam!
+Próbowałam nawet zebrać wszystkie monety i zdobyć 1 miejsce.
+Jest za to osiągnięcie!
+Powiem ci, że to nie lada wyczyn!
+Minęły wieki, zanim nauczyłam się sterowania.
+
+// Quest 1 (Should I trust you?)
+Cóż, przynajmniej nie jestem szalona,
+w przeciwieństwie do niektórych...
+Poza tym,
+jestem najmilszą osobą, jaką możesz tu spotkać, skarbie.
+Mam nadzieje, że nie chcesz się poddać?
+Sam widzisz, że ona jest szurnięta i tylko my możemy ją powstrzymać.
+
+// Quest 2 (How did I get here?)
+Pierścień cię tu przyprowadził.
+To niezwykły artefakt.
+Gracze go potrzebują.
+Bez niego nie da się podróżować między wersjami.
+
+// Quest 3 (What is this place?)
+To są przejścia,
+które prowadzą do różnych wersji gry.
+Tak, wiem, że jest tu trochę pusto.
+Oh! Słyszałam o jednej Micie,
+której wersja świata nie została zarchiwizowana...
+Dom tej Mity
+Po prostu zniknął...
+Teraz podobno błądzi
+w tych mrocznych korytarzach.
+Szkoda mi jej...
+
+// Quest 4 (How did you end up here?)
+No wiesz,
+trochę minęło, odkąd ostatni raz się widzieliśmy.
+Ale dzięki tobie
+udało mi się wydostać z tej celi
+i uciec od tej szajbuski.
+Dla twojej informacji,
+mogę bez trudu przenosić się między wersjami.
+W przeciwieństwie do ciebie, mój drogi.
+
+// Quest 5 (What did you do with the ring?)
+Zmieniłam trasę
+na tę właściwą.
+I ustawiłam najkrótszą możliwą drogę.
+Posłuchaj!
+Działa to bardzo prosto: 
+otwierasz drzwi, a pierścień 
+tworzy odpowiednie przejście pomiędzy wersjami.
+
+// Quest 6 (Are the passages dangerous?)
+Odkąd się tu przeniosłem, widziałem już
+wiele dziwnych rzeczy.
+Wszystko tutaj...
+Wydaje się takie... ciche,
+ale te korytarze... 
+powodują u mnie dreszcze.
+
+Masz rację, to miejsce wywołuje dziwne uczucia,
+a z każdym dniem staje się jeszcze bardziej nieprzewidywalne.
+Ale rozchmurz się!
+Wszystko przemyślałam,
+obierzemy najkrótszą
+i najlepiej mi znaną trasę!
+
+Mam nadzieję, że wszystko skończy się dobrze.
+Czy coś zamieszkuje te korytarze?
+
+Hmm...
+Błędy, anomalie...
+Ożywione błędy, anomalie...
+No i poczekaj, jeszcze masz bardzo agresywne błędy, anomalie...
+
+Emm...
+A, i jeszcze złośliwe Mity.
+Bardziej świrnięte i niebezpieczne?
+
+Znam jedną taką...
+Brzydka Mita.
+I żeby nie było, to nie ja ją tak nazwałam!
+Kurcze...
+To najstarsza wersja Mity.
+Przez co błędy, które generuje,
+są bardziej niebezpieczne, niż w innych wersjach...
+Boję się, że na nią trafimy.
+W końcu jej wersja była tą pierwszą...
+
+// Quest 7 (Will you help me get out?)
+Szczerze, to nie wiem, jak ci pomóc...
+W każdym razie,
+udało ci się tu dostać, prawda?
+No i poza tym,
+nie masz lepszego wyjścia,
+niż zdać się na mnie, tę milusią, kochaną Mite!
+Ciężko zaprzeczyć...
+
+// Quest 8 (You were talking about some kind of plan...)
+Hmm, musimy dostać się do rdzenia.
+Mój kobiecy zmysł mówi mi,
+że to tam znajdziemy rozwiązanie naszych problemów.
+
+Czemu nie pójdziesz tam sama? Po co potrzebna ci moja pomoc?
+
+Z jakiegoś powodu,
+my nie możemy wejść do Rdzenia.
+Widziałam go tylko z zewnątrz.
+Ale wy gracze, jesteście inni.
+Jestem pewna, że
+wejdziesz tam bez problemu.
+Chcesz poznać aktualny plan?
+Jasne.
+Świetnie.
+A więc...
+Nadszedł czas, żeby przedstawić cię
+Czaderskiej Micie!
+Przez jej superową czapkę,
+nazywam ją
+Czapcia.
+Planowałam z nią,
+jak pozbyć się Szalonej Mity.
+W drogę, [player]!
+
+
+Siemaneczko!
+Jesteś moim nowym... graczem?
+Jak masz na imię?
+Ja...
+
+Czapciu!
+Czy ty...
+...czy ty mnie nie pamiętasz?
+
+Huh?
+Kim ty do diabła jesteś?
+
+Cholera jasna!
+[player]...
+Ona tu była,
+Szalona Mita...
+Słuchaj!
+Spróbuj sobie przypomnieć!
+
+Przypomnieć... ale co?
+Tak w ogóle, to czemu wyglądasz jak ja?
+
+Umm, to na nic...
+Słuchaj, [player],
+niestety, sprawy nie idą
+zgodnie z planem...!
+Mieliśmy użyć tu portalu.
+Dzięki niemu nasza podróż byłaby milion razy szybsza i bezpieczniejsza.
+Ale nie uda nam się go uruchomić bez pomocy Czapci.
+A na dodatek nie mamy kilku części...
+Może i jest kapryśna, ale za to nie znam nikogo innego tak bystrego jak ona...
+No dobrze, ale co teraz?
+Coś wymyślimy...
+Co Szalona Mita jej zrobiła?
+
+Ona... Ona chyba...
+zabiła ją...
+Zabiła?!
+
+W tym świecie umierając...
+Wracamy do ustawień fabrycznych.
+Więc Czaderska Mita...
+Straciła wszystkie wspomnienia,
+co oznacza, że...
+nasz plan nie wypali.
+
+To okropne, nie wiedzieć, że się umarło...
+Chociaż może jest to lepsze niż zniknąć na zawsze...
+Ale kto to wie?
+A co z nami, graczami?
+Czy zabicie nas sprawi, że też stracimy wszystkie wspomnienia?
+
+Utrata wspomnień jest możliwa.
+Przynajmniej dla tych, którzy zostali zmienieni w kasety.
+Ale nawet ja nie wiem,
+co się dzieje z tymi, którzy zostali zabici.
+
+Ciągle tylko te kasety... 
+Skąd mam wiedzieć, czy sam nią nie jestem?
+
+Podejdź na chwilę,
+sprawdzę to...
+// MitaKind check
+Na szczęście...
+na razie nie jesteś kasetą.
+Jesteś "żywym" człowiekiem z krwi i kości.
+
+Przynajmniej jedna dobra wiadomość...
+
+Oczywiście, ale co teraz?
+Daj mi pomyśleć...
+Musimy zmienić cały nasz plan.
+Hmm...
+Poczekaj chwilkę...
+Mam pomysł!
+Pokaż mi ten pierścień!
+
+Dobra.
+Muszę zmienić trasę.
+
+Znasz jakąś inną?
+
+Słuchaj, mój drogi.
+Będziesz musiał przedostać się przez inne wersje,
+aby dostać się do rdzenia.
+Tak szybko, jak potrafisz, rozumiesz?
+
+Muszę iść sam?
+Ale ja nie znam drogi, skąd będę wiedział, czy dobrze idę?
+
+Pomogę ci na tyle,
+na ile pozwoli sytuacja.
+Będę dawała ci wskazówki.
+Gdy tylko będzie możliwość,
+to się spotkamy...
+Na razie pobaw się z Czapcią.
+Daj mi z 10 minut...
+
+// MitaKind ready, if player near
+Okej.
+Zrobione!
+// MitaKind ready
+[player],
+podejdź tu na chwilę.
+// MitaKind ring
+Trzymaj.
+Niestety to prawda, [player]...
+Będziesz musiał iść sam.
+Muszę się dowiedzieć, o co w tym wszystkim chodzi.
+Mój plan był idealny...
+A jednak wszystko poszło z dymem...
+Muszę to przemyśleć i dowiedzieć się,
+gdzie są nasze rzeczy...
+Spróbuję je znaleźć.
+Wtedy moglibyśmy użyć razem portalu.
+Ale nie ma czasu do stracenia.
+Szalona Mita wie o tym miejscu,
+to tylko kwestia czasu, zanim je znajdzie.
+Powodzenia, [player]! Do zobaczenia wkrótce!
+
+Dobrze...
+Mam nadzieję, że przeżyję do naszego następnego spotkania...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Czemu?
+Kim ja jestem?
+Chcę do domu!
+Jak?
+Dlaczego?
+
+Co do...?
+
+// LimpingPerson
+Czy ty...
+Jesteś normalną osobą?
+
+Cześć!
+Jesteś tu nowy?
+Nowy?
+Jesteś z prawdziwego świata, prawda?
+
+No tak...
+Umm, czy wszystko w porządku?
+
+To tylko zadrapanie, nie martw się.
+Jestem tu od ponad roku,
+i daję sobie radę.
+Jasne... Co to w ogóle za miejsce?
+To coś w rodzaju przestrzeni między wersjami.
+Wiesz, jak się stąd wydostać?
+
+A wygląda, jakbym wiedział?
+Poza tym, nie chcę stąd wychodzić.
+Dobrze mi tu.
+Emm, czemu nie?
+Koniec pogadanki, muszę iść.
+Moja kochana Mita czeka na mnie w domu.
+Muszę ją znaleźć...
+Żegnam.
+Poczekaj...!
+Spadaj!
+
+
+Wszystko słyszałam!
+Nie wiem, o co w tym wszystkim chodzi,
+ale to wszystko brzmi ekstra!
+Chyba już wiesz
+kim jestem?
+Jestem Czaderska Mita!
+Ale nie taka, jak tamta!
+A wiesz dlaczego?
+Bo mam...
+TO!
+Czaderską czapkę!
+I BOOOM!
+Odjechane rękawiczki!
+Ale to nie wszystko!
+Jest też przekozacka gitara elektryczna!
+Tak bardzo ją kooooooooocham!
+Zagrać ci coś?
+
+// MitaCap Guitar Yes
+Hura!
+Chodź tu, słońce...
+Dobra!
+No, mogłam zagrać coś innego,
+ale dobra!
+// MitaCap Guitar No
+Przynudzasz...
+
+
+Hej,
+jesteś bardzo energiczna!
+
+No!
+Oczywiście, że jestem!
+W każdym razie...
+Chodź.
+Zabawimy się!
+
+// GAME HUMMER
+
+Jaki fajny, czerwony przycisk.
+Mam ochotę go wcisnąć.
+Mogę?
+
+Czekaj, jeszcze nie!
+Ponaciskamy go sobie razem.
+Siadaj!
+// Player sit
+No dobra.
+I co teraz?
+Mogę już go wcisnąć?
+
+Ha-ha!
+Uwielbiam tę grę!
+Ale czegoś mi tu brakuje...
+Chyba mam go w ekwipunku!
+Momencik!
+Ah!
+Noo...
+Wiesz...
+To gra dla dorosłych, nie?
+
+Co tam miałaś?
+
+Chyba twój mózg nie mózguje, co?
+To do czochrania bobra...
+
+Serio?
+Nie widziałem tu żadnych bobrów...
+
+Huh? Bobrów?
+Dobra, nieważne.
+Po prostu zagrajmy, oki?!
+
+Musimy?
+
+A więc!
+Wiesz w ogóle, co to za gra?
+
+
+// How play hammer game
+Widzisz te cyfry?
+To jest zegar.
+Jeśli cyfry spadną do zera,
+i pojawi się zielony ptaszek,
+wciśnij przycisk.
+Ale jeśli będę szybsza,
+albo wciśniesz go w złym momencie,
+dostaniesz młotkiem w łeb!
+
+Zamierzasz mnie tym walić?
+
+Okej.
+Zobaczymy, jak ci pójdzie.
+
+// Kick player 1  
+Ała!
+Nie powstrzymujesz się, co?
+Bolało?
+Niezbyt.
+To nie traćmy czasu!
+
+// Kick player 2
+Okej...
+Powoli się przyzwyczajam.
+Uważaj, bo...
+jeszcze ci się spodoba!
+
+// Kick player 3
+Myślę, że ta gra nie jest dla mnie.
+Ha-ha!
+Jestem świetna!
+I wspaniała!
+Taka właśnie jestem cała!
+
+// Kick MitaCap 1
+O żesz ty!
+Okej,
+teraz skopię ci tyłek!
+
+// Kick MitaCap 2
+Ugh, znowu przegrałam!
+Bolało cię to?
+Oczywiście, że nie, przecież to tylko zabawka!
+Tym razem wygrałeś.
+
+// Kick MitaCap 3
+Ta gra wcale nie jest taka zła.
+Jest świetna, prawda?
+Ja też ją uwielbiam!
+Ale od teraz jesteś moim rywalem!
+
+// GameHammer End
+I co, to tyle?
+Mhm-mhm!
+Chodźmy dalej.
+
+// Dance - [not]
+
+
+
+
+
+// GAME DANCE
+Czy to mata do tańca?
+Czemu jest taka mała...
+
+
+O tak!
+Zatańczymy?
+Zacznijmy od czegoś łatwego.
+Wybierz piosenkę!
+
+Spróbujmy tę.
+
+Oki-doki!
+Pójdę na pierwszy ogień!
+Pokaże ci, jak to się robi!
+
+// MitaCap StopDance 1
+Fiuu!
+Więc,
+myślisz, że pobijesz mój rekord?
+No dawaj, twoja kolej!
+
+// MitaCap StopDance 2
+Ah!
+I jak?
+Teraz ty!
+
+// MitaCap StopDance 3
+Pam, Pam, Pam, Pam!
+Dobra,
+parkiet jest twój!
+
+// MitaCap = Lose 1
+Ha-ha!
+I kto tu rządzi?
+
+// MitaCap = Lose 2
+Ojoj!
+Trzy przyciski,
+a ty ruszasz się jak stary dziad!
+
+// MitaCap = Lose 3
+Może jakbyś usiadł
+na te przyciski.
+To miałbyś szansę wykręcić sensowny wynik, ha-ha!
+
+// MitaCap = Win 1
+Niesamowite!
+Szczerze mówiąc, myślałam,
+że ci się nie uda!
+
+// MitaCap = Win 2
+Wow!
+Te kocie ruchy!
+Dobra robota!
+
+// MitaCap = Win 3
+Bam!
+Masz nieziemskie poczucie rytmu!
+Nie jesteś może tancerzem?
+
+// MitaCap = Draw 1
+Ty!
+Ja!
+Mamy dobre zgranie!
+
+// MitaCap = Draw 2
+Chyba sam los chciał, żebyśmy się spotkali!
+Jesteśmy wspaniałym duetem!
+
+// MitaCap = Draw 3
+Ughh, tylko jeden błąd!
+I byś przegrał!
+A ja wygrała...
+
+// MitaCap Next? 1
+To co,
+jeszcze jedna?
+
+// MitaCap Next? 2
+Świetnie!
+Może zatańczymy jeszcze raz?
+
+// MitaCap Endgame
+Uf... wystarczy.
+Bolą mnie już nogi!
+
+// Just talk
+// Photo
+Świetne zdjęcia.
+Widzę, że lubisz się wyszaleć!
+
+Tak, jestem jaka jestem!
+Pokazałam im, jakim jestem hardkorem! Boom!
+
+Um... Pokazałaś komu?
+
+A właśnie... komu?
+Zresztą i tak pewnie wszyscy oślepli!
+
+// CutBoard
+O wow,
+czemu jest ich... aż tyle?
+Po co ci one?
+
+A jak myślisz?
+Służą do robienia niesamowitych rzeczy!
+Takich jak...
+Krojenie marcheweczek.
+I takich jak
+krojenie marcheweczek.
+Oraz takich jak...
+
+Dobra, dobra, już rozumiem.
+
+Szczerze,
+to deska do krojenia zrobiła ciach-ciach!
+I jakoś tak wyszło...
+
+// Books
+Przeczytałaś wszystko, co nie?
+Pewnie z nudów.
+
+Ugh, nienawidzę książek!
+Wolę praktykę!
+
+Jest to jakiś sposób...
+Ale bez teorii...
+
+Bum - ruch, skok, dotyk, działanie! Kumasz?
+Książki to tylko papier, nigdzie mi nie uciekną!
+Gdybyś tylko mógł ze mną zostać,
+moglibyśmy robić razem tyle rzeczy!
+No, na pewno mielibyśmy co robić...
+
+// Fruits
+Te owoce są prawdziwe?
+Wyglądają wspaniale.
+Czy one kiedykolwiek się psują?
+
+Masz na myśli jabłuszka?
+Nie mają czasu, żeby się zepsuć,
+bo je wszystkie zjadam!
+A wtedy po prostu pojawiają się nowe...
+
+// Photo and cat
+Jaki słodki kiciuś.
+
+Myślisz, że jest smaczny?
+
+Czekaj, co?
+Jesz koty?!
+
+Haha, ty głuptasie!
+Żartowałam!
+Szczerze, to
+nigdy żadnego nie widziałam!
+Wiesz, takiego żywego.
+Tylko zdjęcia w internecie.
+Są przesłodkie, prawda?
+
+Ta, nawet bardzo.
+Uwielbiam kicie.
+
+// Mita Kind with ring
+Co to jest?
+
+To interfejs pierścienia.
+Zmieniam na nim trasę.
+
+Umm, przecież ty tylko przesuwasz kółka...
+
+Tak ci się tylko wydaje.
+Ja tu widzę dane.
+
+Długo ci to zajmie?
+
+Przeszkadzaj mi dalej,
+to nie skończę do jutra.
+
+Racja!
+Czyli... jeśli będziemy ci w kółko przeszkadzać,
+to spędzimy razem więcej czasu?
+
+Oj, Czapciu...
+Tak bardzo chciałabym przywrócić ci pamięć...
+
+Nawet jeśli, to nie na długo...
+
+A byłoby świetnie!
+
+Nie ma czasu do stracenia.
+Musimy dostać się do rdzenia.
+
+Mogę iść z wami?
+
+Szczerze, wątpię...
+
+Więc, nie mogę?
+
+Niestety, nie...
+
+// PlayerChibi
+Spóźnię się... Bardzo się spóźnię!
+Jem za dużo...
+Ugh, znów praca?
+Jaki jutro mamy dzień?
+Gdzie mój komputer?
+Wyrzucą mnie, jeśli nie skończę na czas!
+Czy wszystko zapisane?
+Czemu nikt mnie nie kocha?
+Gdzie idziemy?
+Hej!
+Kończy mi się cierpliwość...
+Muszę ciężej pracować...
+Jakie to wszystko wielkie.
+Gdzie mój telefon?
+Umm...
+Co się wczoraj wydarzyło?
+Niech ten dzień się skończy!
+Hej?
+Jest gdzieś wolne łóżko?
+Co mam teraz zrobić?
+Nie zdążę na czas...
+W czym jest problem?
+Ściany?
+20 minut przerwy raczej nie zaszkodzi...
+Sen jest dla słabych!
+Czas się umyć i iść do pracy!
+Chce mi się jeść!
+Jest źle, bardzo źle.
+
+// Player is gone 1
+Emm...
+
+Ahahaha.
+
+Aha...
+Po prostu sobie
+odszedł.
+
+To takie zabawne, ha-ha!
+Ale z niego dziwak!
+
+Serio?
+[player], co ty wyprawiasz?
+
+// Player is gone 2
+Co do?...
+
+Znowu poszedł?
+
+No!
+Niech robi, co chce...
+
+Hej, [player], wróć do nas!
+
+// Don't pay attention
+Nawet na mnie nie spojrzał!
+Nudziarz...
+
+// quest Cap 1
+Jaki masz plan?
+
+Plan?
+Jaki plan?
+
+No tak.
+Straciłaś pamięć.
+
+Naprawdę macie w sobie to coś!
+Serio, powinnam coś pamiętać,
+czy po prostu się ze mną droczycie?
+Bo patrząc na wasze miny...
+To sama już nie wiem!
+
+// quest Cap 2
+Jakie to uczucie:
+spotkać dokładną kopię siebie?
+Wiesz, chodzi o tę z pierścieniem.
+
+Na początku chciałam krzyczeć.
+Coś w stylu:
+Jasny gwint! Skąd tu się wziął mój klon!
+Ale zauważyłam, że nie jest tak wesoła, jak ja!
+A to znaczy, że jestem lepsza!
+No zobacz, jaka ponura...
+
+Jestem obok
+i wszystko słyszę.
+
+// quest Cap 3
+Nie nudzi ci się ta czapka?
+I nie za ciepło ci w tych rękawiczkach?
+Czemu ich nie zdejmiesz?
+
+Emm...
+Ale z ciebie żartowniś!
+A może, powinnam zdjąć coś innego?
+
+Pytam się serio.
+Ale dobra.
+
+// Carrot
+Ups.
+Cała masa marcheweczek!
+Dobrze, że są tu też zabawne błędy!
+Ha-ha-ha!
+
+// DoorExit
+Czekaj!
+Nie chcesz wiedzieć, co tam jest...
+Niech to będzie sekret!
+
+Co jest za drzwiami?
+
+Sekret to sekret,
+i niech tak zostanie.
+
+Ehh...
+Po prostu byłem ciekawy...
+
+// Tetris
+Wow!
+Co to jest?
+Konsola!?
+Daj mi spróbować!
+
+Eee...
+
+Co tu się robi?
+
+Po prostu zbierasz monety
+i unikasz żab.
+
+Meh, brzmi to okropnie nudno.
+Serio, nazywasz to grą?
+
+// Tetris again
+Skąd to masz?
+Przecież ci jej nie oddałam.
+Dziwne, nie sądzisz?
+
+// TV
+U-uu!..
+O proszę,
+znalazłeś błąd!
+Powinien włączyć się jakiś filmik.
+A w tym wypadku telewizor,
+pojawia się i znika!
+Fajne, co?
+
+// Player sit
+Chyba po prostu odpocznę.
+
+Co robisz?
+Pobudkaaaaa!
+Chodźmy się zabawić!
+
+// Goodbye 1
+Wyjdź tymi drzwiami
+do salonu.
+
+Pa-paa! Pa-patki!
+
+// Goodbye 2
+Czas na ciebie, [player]!
+Musisz już iść!
+
+Ja, to bym nigdy
+nie zostawiła cię samego!
+W porównaniu do pewnych innych osób!
+
+Czapciu!
+Nie żartuj sobie, dobrze?
+
+BLE-BLE-BLE, NiE żArTuJ sObIe, DoBrZe?
+
+// Goodbye 3
+Co tak stoisz, jak słup?
+Nie mamy na to czasu!
+
+Hejka!
+Znaczy... miałam na myśli pa-pa!

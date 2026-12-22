@@ -1,0 +1,58 @@
+Starting the application
+
+Confirm login
+Incorrect login
+Programs
+Back
+
+Virtual Device Manager
+Server Unit Accounting [Select Version]
+Main Processor Monitoring [Select Version]
+Graphical Process Monitoring [Select Version]
+Quadrangle
+Quit game
+
+
+Advanced System Administration
+Restart Character [Select Version]
+Restart Unit [Select Version]
+Update Version [Select Version]
+Recalculate Geometry [General]
+
+
+
+
+System Recovery
+Troubleshooting [General]
+Antivirus [General]
+Command Line Interface [General]
+
+
+
+
+Top-Level Functions
+Delete Object [Select Version]
+Display Cameras [Select Version]
+Display Triggers [Select Version]
+Physics Engine Settings [Select Version]
+Get Flash Drive
+
+
+
+Low-Level Functions
+Binary Code Editor [Special Access]
+Unit Matrix Editor [Special Access]
+
+
+
+
+
+Specify Character Version
+Specify Character Index
+Confirm Restart
+Use Lever
+Launching Subprogram
+Restart in progress!
+Initializing Restart
+Restarting...
+Confirm

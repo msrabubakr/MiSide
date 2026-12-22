@@ -1,0 +1,14 @@
+// Quest none
+Gak Jadi.
+// Quest "First"
+Loh, kamu darimana saja?
+Kok kamu bisa di sini?
+Mita yang tadi itu siapa?
+Gimana cara kerja cincinnya?
+Kenapa Mita Cegil membutuhkanku?
+Apakah itu Core nya?
+// Quest "Second"
+Ada apa?
+Apakah ada cara untuk mengetahuinya?
+Gimana kalau kita menyerang Mita Cegil?
+Orang-orang mini

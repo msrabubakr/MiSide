@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Necesito la ayuda de alguien más.
+Espero que la Mita de aquí... no muerda...
+
+Qué perdida de tiempo...
+
+
+
+
+// Player tries to wake up MitaDreamer
+¿Mita?
+Mita, ¡despierta!
+¡Mita!
+
+Mita, ¡despierta!
+¡Necesito tu ayuda!
+
+¿Quién ereees?
+
+Necesito ayuda con las palancas.
+
+¿Palancas?
+Por favor... déjame dormir...
+O al menos... tráeme un café.
+
+¿Un café?
+¿Mita?
+¡Miitaaaa!
+
+
+
+// Player gives away the coffee
+Mita,
+aquí tienes tu café.
+
+
+
+// MitaDreamer exercise
+Dijiste algo sobre,
+¿unas palancas?
+
+Sí.
+
+¿Cómo sabes de ellas?
+Aunque... para qué pregunto...
+Considerando que estás aquí,
+ya debes saber bastante...
+
+Un momento,
+debo sentarme.
+
+¿Y bien...?
+
+No sé qué decir...
+pero debo seguir avanzando,
+a donde quiera que me guíe el anillo.
+
+Tienes su anillo ¿verdad?
+Ahora entiendo...
+cómo encontraste este lugar.
+
+Así es.
+Entonces, ¿puedes ayudarme
+con las palancas?
+
+Está bien.
+Te ayudaré.
+Con esas... paaalaancaaaas...
+
+
+Mita, vamos...
+vamos de una vez.
+
+¿Qué?
+Bueno...
+vamos...
+
+
+// MitaDreamer fall
+Levántate.
+¿Tienes tanto sueño?
+
+// MitaDreamer again sleep
+Despierta.
+Ya llegamos.
+
+
+// Switches
+Muy bien,
+estoy lista.
+
+Yo también.
+
+Bueno.
+Voy a 
+empezar a contar
+y jalamos las palancas juntos.
+¿entiendes?
+
+Sólo no te duermas.
+Adelante.
+
+
+3
+2
+1
+
+// Player lose 1
+¿Qué estás haciendo?
+Vamos,
+de nuevo...
+
+// Player lose 2
+¿Otra vez?
+Ah...
+me estoy...
+durmiendo...
+
+// Player lose 3
+Me duermo...
+
+
+
+Funcionó.
+Gracias, Mita.
+
+Mm-hmm.
+
+
+La puerta...
+es muy...
+lenta...
+
+
+Buenas noches...
+
+// Why kitchen?
+¿Por qué vamos a la cocina?
+Si me termino durmiendo en el piso frío,
+...será tu culpa.
+
+// Why bathroom?
+Oye...
+¿qué palanca necesitas bajar?
+
+// Put button
+¿No pasó nada?
+Entonces ¿qué hace este botón aquí?
+
+// Cofee
+Toma un poco más
+o te dormirás de vuelta.
+
+¿Qué?
+Noooooo...
+este café sabe horriiibleee...
+tranquilo... estoooy muuuy bien...
+
+// Button
+¿Mita? El botón no funciona... ¿puedes escucharme?
+¿Hola?

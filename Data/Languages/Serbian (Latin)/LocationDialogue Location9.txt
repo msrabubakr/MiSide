@@ -1,0 +1,87 @@
+
+Hej, ti!
+Zdravo!
+Želiš da odeš odavde?
+Onda mi pomogni da pronađem ključ!
+// Key Search
+Pih! Nije tu!
+Nije ni ovde—
+Nije ni tu!
+Eto ga!
+
+// The usual conversation
+Mislila sam da si niži!
+Visok si—
+baš kao i moja sestra!
+
+Tvoja sestra? Šta sa njom?
+
+Da, moja sestra.
+Nemoj mi reći da je ne znaš!
+
+Uh... upoznao sam je... valjda?
+
+Jesi ti budala?
+
+...
+
+Izgleda da jesi...
+Hajde, pomogni mi da nađem ključ već jednom!
+
+// Next work
+Dođi.
+Istovari gvožđe u cev!
+Hvala!
+Dodaj mi ovo drvo!
+Hvala!
+Još malo pomoći, molim!
+Gotovo! Sad...
+Vau, prelepo.
+Pritisni dugme, hajde!
+Pripremi se...
+Eto ga, uzmi ga!
+Ključ je tvoj!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Are you Mita?)
+Ja sam ChibiMita.fbx!
+Gomila linija kodova,
+najjednostavniji model i—
+nešto najbolje—prelepa kosa!
+
+// Quest 2 (Have we seen each other yet?)
+Blesavko!
+Sladak si, znaš,
+pitaš me tako blesava pitanja.
+Doduše,
+prvi put te vidim!
+Ali slušaj...
+Ako ukradeš moj prelepi izgled,
+zažalićeš!
+
+// Quest 3 (Why are you here?)
+I dalje ne kapiraš?
+Ovo je čekpoint—
+test tvoje pameti!
+Hajde sada!
+Ovde sam da navodim beznadežno izgubljene!
+
+// Quest 4 (Why are you helping me?)
+Šta te čini posebnim?
+Zašto ti ne bih pomogla?
+
+Šta?
+
+Budalo...
+Došao si niotkuda!
+Ne bi trebalo da budeš ovde,
+zato ti i pomažem!
+
+Ćao, blesavko!

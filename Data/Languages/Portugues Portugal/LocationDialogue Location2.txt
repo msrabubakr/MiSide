@@ -1,0 +1,9 @@
+// Início do jogador
+Onde é que eu estou?
+Este lugar parece-me familiar.
+Espera... Estou dentro do jogo?
+// Jogador tenta abrir a porta
+Está trancada?
+// Jogador no escuro
+Está escuro aqui.
+Não consigo ver nada.

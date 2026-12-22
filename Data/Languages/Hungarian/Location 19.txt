@@ -1,0 +1,9 @@
+﻿Művészelő
+Kártyázó
+Ajtónyitó
+2D-Mita
+// Quest
+Mindegy.
+Rosszul látsz?
+A neved Mila?
+Mikor lesz este?

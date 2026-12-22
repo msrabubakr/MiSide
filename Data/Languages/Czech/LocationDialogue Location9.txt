@@ -1,0 +1,87 @@
+// Mita Chibi
+Hej, ty!
+Čau!
+Chceš vypadnout?
+Tak mi pomoz najít klíč!
+// Key Search
+Kurňa! Tady klíč není!
+Samá voda...
+Nula, nic, prdlajz!
+Mám ho!
+
+// The usual conversation
+Myslela jsem, že budeš nižší!
+Seš celkem vysokej...
+Jak moje ségra!
+
+Tvoje sestra?
+
+Jo, moje ségra.
+Neříkej, že jsi ji ještě neviděl!
+// Player
+Uh... Myslím, že jsem se s ní potkal?
+// MitaChibi
+Tak seš blbej?
+// Player
+Ehmm...
+// MitaChibi
+Vypadá to, že jsi...
+To je fuk, pomoz mi už najít ten klíč!
+
+// Next work
+Pojď sem.
+Hoď to železo do pece!
+Díkec!
+A teď mi podej to dřevo!
+Supr!
+Dej tomu páru!
+Hotovo! Tak...
+Tyjo, to je nádhera.
+Zmáčkni ten knoflík!
+Ještě chviličku...
+Tak a vem si ho!
+Klíč je tvůj!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Are you Mita?)
+Jsem ChibiMita.fbx!
+Mám tunu řádků,
+Nejjednodušší model,
+Ale supr vlasy!
+
+// Quest 2 (Have we seen each other yet?)
+Jsi mi to ale hlupáček!
+Jsi docela roztomilý,
+Hlavně když se takhle blbě ptáš.
+Zrovna když...
+Se teď vidíme poprvé!
+Ale poslouchej...
+Pokud si na mě někdo hraje,
+Tak toho bude sakra litovat!
+
+// Quest 3 (Why are you here?)
+Copak to nechápeš?
+Tohle je kontrolní bod.
+Zkouška tvého důvtipu!
+No tak!
+Jsem tu, abych vedla beznadějné a ztracené duše jako jsi ty!
+
+// Quest 4 (Why are you helping me?)
+A proč ne?
+Čím seš tak speciální, abych ti nepomohla?
+// Player
+Co?
+// MitaChibi
+Ty hlupáčku...
+Z ničeho nic ses tu objevil!
+Nemáš tu co dělat,
+Tak ti pomáhám!
+
+Sbohem, hlupáčku!

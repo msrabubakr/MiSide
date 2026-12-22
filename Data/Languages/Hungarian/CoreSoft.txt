@@ -1,0 +1,58 @@
+﻿Parancssor indítása...
+
+Belépési kód megadása
+Sikertelen belépés
+Alkalmazások
+Vissza
+
+Virtuális rendszerkezelő
+Kiszolgálóegység-számvitel [Verzió kiválasztása]
+Főprocesszor-felügyelet [Verzió kiválasztása]
+Grafikus folyamatfelügyelet [Verzió kiválasztása]
+Négyzetes kockázat
+Befejezés
+
+
+Haladó rendszeradminisztráció
+Karakter-visszaállítás [Verzió kiválasztása]
+Eszköz újraindítása [Verzió kiválasztása]
+Verzió frissítése [Verzió kiválasztása]
+Geometria újraszámítása [Általános]
+
+
+
+
+Rendszer visszaállítása
+Hibaelhárítás [Általános]
+Vírusirtó [Általános]
+Parancssor megnyitása [Általános]
+
+
+
+
+Haladóbeállítások
+Objektum törlése [Verzió kiválasztása]
+Kamera megjelenítése [Verzió kiválasztása]
+Ravasz-területek megjelenítése [Verzió kiválasztása]
+Fizikajátékmotor-beállítások [Verzió kiválasztása]
+Cserélhetőlemez kiadása
+
+
+
+Apróbb beállítások
+Bináris kódszerkesztő [Rendszergazda]
+Egységmátrix-szerkesztő [Rendszergazda]
+
+
+
+
+
+Karakter-verziószám megadása
+Karakterindexszámának megadása
+Visszaállítás megerősítése
+Kar meghúzásra vár
+Alprogram indítása
+A visszaállítás folyamatban van
+Felkészülés a visszaállításra
+Visszaállítás...
+Megerősítés

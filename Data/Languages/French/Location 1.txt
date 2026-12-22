@@ -1,0 +1,53 @@
+Magasin
+Catégories
+Nourriture
+Mobilier
+Chambre
+Vêtements
+Jouets
+Améliorations
+Soupe
+Salade
+En-cas
+Boissons
+Table
+Lit
+Télévision
+Chaise
+
+Jour
+
+Retour
+Vous avez acheté
+Ingrédients pour soupe au poulet
+
+
+
+
+// AIHASTO
+Présente
+// Interface
+Mini-jeux
+Énergie
+Électronique
+Traitement
+Plateformes
+Jeux
+// Smartphone
+Nouveau message (1)
+Regarde cette version du jeu ! Tu vas l'adorer.
+Fichier joint
+
+Ami : M.K.
+// Days
+JOUR [0]
+
+
+
+
+
+// Tutorial
+Tutoriel : Voulez-vous apprendre comment jouer ?
+Regarder autour de soi
+Se déplacer
+Interagir

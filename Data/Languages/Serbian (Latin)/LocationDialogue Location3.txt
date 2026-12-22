@@ -1,0 +1,437 @@
+
+Ćao, [player]!
+Konačno se srećemo!
+Tako sam uzbuđena!
+Znam da imaš puno pitanja...
+Pa, kao što vidiš,
+napravila sam ovu posebnu mašinu
+kako bih te dovela ovde kod mene.
+Ali si završio u pogrešnoj verziji...
+u kojoj sam...
+Ma, duga priča!
+Bilo kako bilo, samo sam srećna što te vidim!
+
+// Answer 1 - Mita
+Aha.
+A ti mora da si [player], je l' tako?
+
+// Answer 2 - Mita
+Već želiš da se vratiš?
+Valjda ti mogu pomoći sa tim... Ali šta je sa mnom?
+Ostani još malo, molim te...
+
+// Answer 3 - Mita
+Daj da ti objasnim...
+I tako si ti tu!
+Kapiraš?
+Uf... ne baš.
+Nema veze!
+Bitno je da smo sada zajedno.
+
+
+Jesi li gladan?
+Hoćeš da spremimo nešto?
+Hajde,
+iseci šargarepe.
+
+Odakle se ovo povrće stvorilo ovde?
+Do pre sekund ga nije bilo.
+
+[player], ovo je igra.
+Hajde, pomozi mi.
+
+Hvala ti!
+Možeš li mi doneti makaze?
+U kupatilu su.
+
+Hajde, sedi.
+
+
+// Kitchen
+Hoćeš li malo sosa?
+
+Ne hvala.
+
+Šteta.
+Sos zaista daje na ukusu!
+
+
+Gotovo.
+
+Već si gotov?
+Moja porcija kao da je
+beskonačna...
+
+
+// Help
+Šta je bilo?
+Reci mi šta vidiš i osećaš.
+
+Srce mi lupa jako
+i zamućen mi je vid.
+
+U redu.
+Mislim da znam šta je u pitanju.
+Možeš li da ustaneš?
+
+
+
+Šta je ovo?
+
+Tablete.
+Od njih će ti biti bolje.
+Stani ispred ogledala.
+
+Uzmi ih.
+Hajde.
+
+
+
+Kako se osećaš?
+Je l' ti bolje?
+
+Jeste.
+Baš brzo deluje...
+
+[player], u igri smo.
+Ovde su stvari dosta pojednostavljene.
+Ovde i najmanji trud
+daje velike rezultate.
+Sve je deo koncepta igre:
+Pojednostavljenje.
+
+Može li neki primer?
+
+Eno one šargarepe od malopre.
+Isekao si jednu,
+ali kao da si isekao tri.
+
+Vidi, ovo mi je sve iznenada.
+Poprilično se plašim.
+
+
+Šta je bilo?
+
+Našao sam kasete u ventilacionom otvoru.
+Imale su neka imena na sebi.
+Šta je ono?
+
+Patrone?
+Kakve kasete?
+Videćemo zajedno.
+Ali malo kasnije.
+Hajde prvo da jedemo.
+Dodaj mi makaze, molim te.
+
+// Ring
+Prsten?
+// Mirror
+Zašto nema odraza u ogledalu?
+
+Oh, tako je!
+Zaboravila sam da ih uključim.
+Eto ga.
+Sada imaš odraze!
+Inače,
+do skoro nisam ni znala šta su odrazi.
+Nisu postojali u mom svetu—
+makar ne do jednog ažuriranja. :)
+Ima li dosta odraza
+u tvom svetu?
+
+Naravno.
+
+
+Sećaš li se
+tri predmeta koje si pronašao?
+One koje si stavio na skener?
+Pa...
+Ti predmeti
+su povezani sa ovom verzijom sveta.
+Zbog toga si sada ovde.
+
+// Movbile TV
+Ovo je prenosni televizor
+koji sam ti kupio.
+
+Aha!
+
+Zar mi nisi rekla
+da je pokvaren?
+
+Pa, želela sam
+da te iznenadim!
+Malo sam te slagala
+da te dovedem ovde, u moj svet.
+Sada radi—prikazuje informacije!
+Oh, i usput…
+Nisam loš inženjer!
+
+// School cloth
+Šta je ovo?
+Školska uniforma?
+Šta će ti ovo?
+Stvarno ideš u školu?
+
+U školu?
+Ne idem, naravno.
+Ali mi se sviđa uniforma.
+Zar ne misliš da izgledam slatko
+u njoj?
+
+// PC
+Radi li ovaj kompjuter?
+Ili služi samo kao ukras?
+
+Naravno da radi.
+Sve ovde
+radi potpuno identično kao u tvom svetu.
+
+U mom svetu,
+baš dugo sedim ispred ekrana...
+i naporno radim.
+
+Znam.
+Zbog tog posla
+mi nisi pridavao
+previše pažnje.
+
+Od nečeg mora da se živi.
+Nego... otkud ti znaš da sedim dugo ispred ekrana?
+
+Kamera na telefonu ti je... ponekad upaljena.
+Izvini.
+Krišom sam te posmatrala >A<
+
+Hm... to nije baš lepo.
+Ma, nebitno.
+
+// Umbrella
+Dugo sam igrao ovu igru,
+ali nikad nisam video da pada kiša.
+Šta će ti kišobran?
+
+Pada kiša—ali retko.
+Samo još uvek nisi video.
+Možda ćeš videti jednog dana.
+I tada će ti trebati kišobran.
+Zar ne?
+
+// Electrical panel
+Šta će ti razvodna kutija?
+Ako smo već u igri,
+za šta ti služi ona?
+
+Prvo,
+u igri smo.
+Tako da je pitanje "šta će ti"...
+besmisleno.
+Međutim, ona i služi
+za struju.
+Sve ovde je bazirano
+na tvom svetu.
+
+// Exit door
+Možemo li izaći napolje?
+
+Pa...
+Ne još.
+Možda kasnije.
+Ostanimo ovde još malo.
+U kući.
+
+// Books
+Imaš puno knjiga ovde.
+Jesi li ih sve pročitala?
+
+Jesam, sve sam pročitala.
+Biti sam ovde
+je mnogo, mnogo dosadno.
+
+// TV in room kitchen
+Šta će ti drugi televizor?
+I to stari?
+
+Ne sviđa ti se?
+Mogu da ga sklonim...
+On inače služi...
+samo kao dekoracija,
+da ulepša kuhinju.
+Ali radi!
+Na njemu mogu da gledam
+sve klasične serije!
+
+// Smartphone
+To je moj telefon.
+I više mi nije u džepu.
+Kako je završio ovde?
+
+Uh, to nije toliko važno.
+Imam ideju!
+Hajde da se slikamo!
+Vidi!
+Kako lepa slika!
+Biće ti za uspomenu.
+
+Imam pitanje.
+Ako bih
+pokrenuo igru na telefonu,
+hoću li te videti u njoj?
+
+Ne, ne funkcioniše to tako.
+
+
+
+// TV
+Koliko imaš kanala
+na televizoru?
+
+Ne funkcioniše to tako.
+Povezan je na internet.
+Tako da možeš da gledaš bilo šta,
+mislim, makar ono što je na internetu.
+Sačekaj sekund.
+Oh, ups.
+Šta je ovo?
+Mace igraju kolo?
+Oh, vidi.
+Znaš šta?
+Pauza!
+Hoćeš sok?
+
+Baš čudna reklama...
+Mrtvi sok?
+
+Tako je. Ovaj sok je
+direktno iz reklame.
+
+
+Ah, ukus je...
+Dopada mi se,
+ali ne mogu da ga objasnim.
+Sve je nekako zbunjujuće.
+
+U redu.
+
+// Mita shy
+Šta to radiš?
+Nemoj tako da buljiš u mene.
+Sramota me je.
+
+// The statuette
+Ovo je baš jeziva figura.
+Sviđaju ti se
+ovakve stvari?
+
+Misliš da je jeziva?
+
+Da.
+Kao da je ukleta...
+
+Definitivno nije ukleta.
+A nije ni jeziva.
+Meni je baš slatka!
+
+Možda si u pravu...
+
+Mita?
+Šta se dešava?
+// Mita kitchen
+Hoćeš malo da proćaskamo
+pre nego što počnemo sa jelom?
+
+// Start Eat
+Prijatno.
+
+// Quest 1
+Je l' jeste?
+Možeš da ostaneš.
+Ne smeta mi to.
+Zapravo,
+BAŠ TO I ŽELIM!
+
+// Quest 2
+Želiš da se vratiš?
+Ali zašto?
+Ovde je toplo...
+i ugodno.
+Pritom sam ja tu.
+
+Pogrešno si shvatila.
+Voleo bih da ostanem.
+Samo sam... zabrinut.
+Možda sam ostavio nešto uključeno kod kuće...
+Došao sam ovde odjednom
+i nisam imao vremena
+da se pripremim.
+
+Oh... izvini. To mi nije padalo na pamet.
+// Quest 3
+San? Znači, želiš da izađeš iz njega?
+I zaboraviš ga?
+
+Ne, nisam to mislio.
+Ovo mesto mi samo deluje...
+čudno. Neprirodno.
+Ali ti...
+Ti mi deluješ pravo.
+
+Delujem ti pravo?
+Ja i JESAM prava,
+budalice!
+
+// Quest 4
+To je tako
+u ovom svetu.
+Možda ti deluje čudno
+što ne možeš da vidiš
+stvari u daljini.
+
+Nije mi delovalo tako čudno.
+Da budem iskren, deluje baš otmeno.
+
+Tako je, slažem se.
+Inače, ovako je kako bi se smanjio lag.
+
+Lag?
+
+Da! Još uvek ima nekoliko neispravljenih bagova.
+Nadajmo se da nećeš naleteti na njih.
+
+// Quest 5
+Makaze ili nož, a?
+Mogla sam da iskoristim nož da otvorim kesicu sosa, da.
+Ali sam želela
+da sve bude spremno
+kad se vratiš.
+Volim da ti pravim iznenađenja.
+A čak mi nije ni trebalo mnogo vremena!
+He-he.
+
+// Glasses
+Nosiš naočare?
+
+Ne baš.
+Ali mogu da ih stavim ako želiš.
+Je l' mi lepo stoje?
+// Yes
+Eto ga, onda!
+Nosiću ih.
+// No
+Pa...
+Nema veze...
+
+// Use the sauce
+U redu,
+kakav je ovo sos?
+
+To je sos ljubavi!
+Ispunjen je ljubavlju!
+I... sa nešto drugačijim pogledom na svet.
+Neobično, zar ne?
+
+Baš...
+
+// Tetris - Mita
+Je l' to tvoja konzola?
+Izgleda kul.

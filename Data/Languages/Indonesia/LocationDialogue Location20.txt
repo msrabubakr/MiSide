@@ -1,0 +1,92 @@
+
+Mila! Tidak! Kamu gila, ya!
+
+Kya-ha-ha! WAH, APAAN NIH?
+Ini kali pertama kamu membuat ekspresi itu, ya kan?
+Teruslah begitu! Aku mau lihat lagi!
+Aku sudah bosan dengan ekspresimu yang itu-itu melulu!
+
+// Mita arena "Hello"
+Hai, apa kabarmu?
+Kamu masih lari-lari? Belum cukup juga?
+
+Apa yang kamu lakukan pada Mila?!
+
+Oh, jadi kamu masih belum capek, ya!
+Bagus! Ayo kita bermain game lain!
+
+Kamu...!
+
+Ayo lakukan tes kecil!
+Kita akan menguji koordinasi dirimu!
+Lalu tunjukkan kemampuanmu dalam bertindak!
+Soalnya bagaimana jika ada sesuatu yang salah denganmu!?
+Bagaimana jika kamu bahkan tidak berhak menggunakan
+"SKIN" yang sangat kamu banggakan itu!?
+
+// Show knifes
+Lihatlah ini...
+Manakah yang menarik perhatianmu?
+Yang kanan?
+Atau
+yang kiri?
+
+// Throw knifes
+Eh, kamu serius?
+Memangnya itu penting?
+Aku cuma bercanda, kok!
+Lagipula, penikaman itu udah enggak zaman.
+Sudahlah!
+Aku punya permainan yang jauh lebih baik,
+seperti...
+// Show recorder
+Lihat ini!
+Kita butuh sedikit musik!
+Bagaimana dengan lagu ini?
+Darahku jadi terpompa saking semangatnya!
+Aku akan mulai
+dengan menjelaskan peraturannya!
+// Show rules
+Saat lagu diputar,
+kamu boleh bergerak.
+Tapi saat lagu berhenti,
+JANGAN BERGERAK!
+Atau kamu mati. Paham?
+Golnya simpel saja: pergilah hingga ke ujung
+sebelum lagunya habis.
+Mari kita mulai!
+Masih terdiam, ya?
+Lari dong, ayang, ayo lari!
+
+// Ready recorder
+Wow!
+Lihatlah dirimu! Sangat patuh sekali!
+Bisa jadi contoh yang sempurna untuk orang lain.
+Aku jadi semakin menginginkanmu untuk diriku sendiri!
+Tapi, tadi itu terlalu gampang, iya kan?
+
+Biarkan aku pergi!
+
+Jangan lengah!
+Masih ada banyak permainan yang harus dimainkan!
+Selanjutnya adalah ini:
+Aku akan menutup mata...
+Dan saat aku membukanya,
+pastikan kamu sudah sembunyi!
+Mengerti?
+Kalau aku melihatmu, aku akan menghukummu!
+Kalau begitu, mari kita mulai!
+
+Melakukan ini enggak ada gunanya...
+
+// Ready hide
+Kamu berhasil!
+Hebat banget! Dan ini semakin seru!
+Tapi selanjutnya akan jadi lebih sulit.
+JAUH lebih sulit.
+Sembunyi! Lari! Berputar!
+
+Gah, sialan kamu!
+
+// Player falls
+Sepertinya aku sudah lolos...

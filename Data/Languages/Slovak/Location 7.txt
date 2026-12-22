@@ -1,0 +1,19 @@
+// Track names
+Cracker
+Bublinkový nápoj
+Balón
+// Quest none
+Zabudni na to
+// Quest "Meeting Kind Mita"
+Mám ti veriť?
+Ako som sa sem dostal?
+Čo je to za miesto?
+Ako si sa sem dostala?
+Čo si urobila s prsteňom?
+Sú priechody nebezpečné?
+Pomôžeš mi utiecť?
+Spomenula si plán...
+// Quest MitaCap
+Pamätáš si niečo?
+Čo si myslíš o druhej Mite?
+Nosíš vždy tú čiapku?

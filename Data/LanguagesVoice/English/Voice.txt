@@ -1,0 +1,16 @@
+<color=#ff0017>─────────────────────<b>Directed</b>─────────────────────</color>
+<b>Zach Pokres</b>, <b>Thomas Halle</b>
+<color=#00ec04>─────────────────────<b>Produced</b>─────────────────────</color>
+<b>Zach Pokres</b>, <b>Steel</b>, <b>Torren Moreno (Jab50Yen)</b>, <b>Thomas Halle</b>
+<color=#FF5693>────────────────────<b>The Voices</b>────────────────────</color>
+<b>Macy Anne Johnson</b> (Mita, Kind Mita, Mitaphone) -https://x.com/macyyyanne
+<b>LilyPichu</b> (Mila, Sleepy Mita, Tiny Mita) -https://x.com/LilyPichu
+<b>Ari Thrash</b> (Cappie, Short Hair Mita, Ghostly Mita) -https://x.com/AriThrashVO
+<b>Zach Pokres</b> (Protagonist, Other Player) -https://x.com/ZaccActs
+<color=#29b1ff>──────────────────────<b>Audio</b>──────────────────────</color>
+<b>Zach Pokres</b>, <b>Torren Moreno (Jab50Yen)</b>, <b>Thomas Halle</b>
+<color=#ff8f00>─────────────────────<b>Scripting</b>─────────────────────</color>
+Supervisor: <b>Steel</b>
+Translators: <b>Saitelait</b> (Lead), <b>LindleyRain</b>, <b>Headshoot</b>, <b>Yokayo</b>, <b>Dombo38hg</b>
+Localization and Proofreading: <b>Deelon</b> (Lead), <b>Veda</b>, <b>BlueQuacker</b>, <b>Fernzéhen</b>, <b>Swappr</b>
+Extra help: <b>Lilycat</b>, <b>Aoba Suzukaze</b>, <b>Simon</b>

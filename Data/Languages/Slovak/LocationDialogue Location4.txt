@@ -1,0 +1,400 @@
+Mita?
+Aha, už si hore?
+ako si sa sem dostala?
+Práve si bola hneď vedľa mňa.
+
+Nie, nebola som.
+Zamrzol si pred zrkadlom.
+Tak som odišla.
+Prečo sa izby zmenili?
+
+Prerobila som miesto
+aby si sa cítil viac ako doma.
+myslím,
+štyri izby v rade -
+to sa veľmi často nevidí.
+
+To si nemusela.
+Zvykal som si na rozloženie.
+V každom prípade si myslím, že s týmto rozložením sa budeš cítiť pohodlnejšie.
+// Kartová hra Mita
+Okej,
+začneme?
+Aby som bola krátka,
+tento čip označuje typ poškodenia.
+Napríklad zdravie.
+Každý hráme kartu,
+a ak má tvoja karta vyššiu
+zdravie
+než moja,
+vyhrávaš.
+Zober si karty.
+Ja som na rade.
+Och!
+Dostala som dobrú ruku!
+Idem prvá!
+
+
+
+
+
+
+
+
+
+OK!
+Si na rade!
+Uh-huh.
+Si na rade!
+
+Vyhráva najvyšší zdravotný stav!
+Všetko je o sile!
+Sústreď sa len na obranu!
+
+
+Vyhral si!
+Vyhral si!
+Dostal si ma.
+Ach ty...
+
+Vyhrávam!
+Som víťazka!
+Vyhrala som!
+Hah, rozumiem!
+
+To je remíza.
+Všetci rovnakí!
+Teraz je to remíza!
+Rovnaká hodnota...
+
+
+
+
+
+
+
+
+
+
+
+// Kartová hra je prerušená
+Čo je to za zvuk?
+Ide to zo šatníka.
+
+Zvuk?
+Aký zvuk?
+Neboli tam žiadne zvuky.
+Čo si si myslel, že si počul?
+
+Klepanie, akoby tam niekto bol.
+
+Ale...
+Nikto tam nie je...
+
+Chcel by som to otvoriť a skontrolovať.
+Som trochu vydesený.
+
+Ale prečo...?
+Znovu...
+
+
+
+
+
+
+
+Čo je s tebou!?
+Ide o šatník...
+Mám tam spodnú bielizeň...!
+
+Ty predo mnou niečo tajíš?
+
+Prečo mi jednoducho neveríš?
+čo robím zle?
+Čo chcem...
+všetko čo chcem je aby si bol so mnou.
+
+Rád by som to sľúbil, ale čo bude ďalej?
+
+Prečo si taký prilepený na tom šatníku?!
+
+Chcem vedieť, čo to preboha bolo za klopanie!
+
+Je to len...
+Tento svet
+sú len tieto štyri izby.
+To ti nestačí, však?
+Prečo jednoducho neskúsiš zostať so mnou?
+
+
+// Nezostávaj s Mitou
+Chápem to.
+Znovu...
+Ak chceš skontrolovať šatník,
+potom to urob.
+Choď, zisti to!
+
+
+
+
+Čo to...
+
+To sa niekedy stáva.
+Miestnosť sa zasekla pri načítavaní.
+Počkaj chvíľu.
+
+Toto je také zvláštne.
+Sme vnútri niekoho telefónu?
+Možno pomalý s dlhými časmi načítania?
+
+Vôbec nie.
+Ale nie všetko je dokonalé
+v tomto svete...
+Nakladajú nás
+jadrom sveta.
+
+Jadro sveta?
+
+Typické, nemyslíš?
+
+
+
+Každopádne môžeme
+hrať konzolovú hru
+alebo len karty.
+Vyber si.
+
+
+
+// Mita hrať boj
+Chceš bojovať?
+Musíš vyhrať
+štyrikrát.
+He-he
+Neboj sa,
+pôjdem najprv pokojne.
+
+
+To je dobrý chlapec.
+Radšej sa sústreď!
+
+Och!
+Dobre, dobre.
+Myslím to vážne.
+
+Páni!
+Uvidíme, či ma
+teraz porazíš!
+
+si
+jednoducho
+neuveriteľný! Tvoje prsty sú úžasné!
+
+
+Hej, čo sa deje?
+To je otrepané.
+
+No, to je všetko.
+Smrteľnosť, ak si si to nevšimol.
+
+Hej,
+daj sa dokopy alebo zostaň navždy porazeným!
+
+Čo je s tebou dnes?
+Vymlátila som z teba všetku bielu tekutinu.
+Nedal si do toho všetko...
+preto som vyhrala!
+
+
+Dobre teda.
+Čo keby sme si zahrali karty?
+V mojej spálni.
+
+
+
+// Door > [CHYBA]
+Čo sa deje?
+Kde je...
+
+Och.
+prepáč...
+Niečo som si stiahla
+z netu.
+Chcela som šmrk
+trochu zvonku.
+Ale ukazuje sa
+so súborom nebolo niečo v poriadku.
+Opravím to neskôr.
+
+Preto nemôžeme vyjsť z domu?
+Áno, práve preto.
+// Mita hanblivý
+hej...
+Čo je to s tebou?
+chceš niečo?
+
+
+
+// Nástenné hodiny
+Tieto hodiny,
+koľko ukazujú čas?
+Herný čas?
+Alebo je to synchronizované s mojím telefónom?
+
+No ako by som to mohla povedať...
+úprimne,
+Je jedno koľko je hodín...
+Či už je neskoro alebo skoro,
+silné dievča ako ja
+je vždy plný energie -
+Nikdy sa neunavím!
+Môžeme mať večnú jar,
+alebo nekonečné popoludnie!
+
+zaujímavé...
+ale aj trochu strašidelné.
+Zaseknutý v rovnakom momente, navždy...
+
+
+
+// Fotky Mita
+Pekné fotky.
+Hádam sú to od teba?
+
+Áno.
+Aj ja ich mám rada.
+
+Kto ich vzal?
+Sú na tomto svete aj iní?
+
+Dalo by sa to povedať.
+Nakoniec ťa predstavím.
+Len ešte nie.
+Zatiaľ chcem byť len s tebou sama.
+
+
+
+
+// Portál
+Kam sa podel portál?
+Alebo ako si to nazvala?
+
+Použila som
+malú mágiu
+a presunula ho
+niekde inde.
+Už to nepotrebujeme.
+Len by to prekážalo.
+
+
+// Zrkadlo v spálni
+Pohľad do zrkadla bez
+odrazu je strašidelné.
+
+Môžeme zapnúť odrazy
+ak naozaj chceš.
+Ale, naozaj ich potrebujeme?
+
+Samozrejme, že áno.
+Alebo... bude mať ich zapnutie následky?
+
+áno.
+Zakoktáme sa a budeme sa pohybovať pomalšie.
+Videl si niekedy karikatúru s nízkym počtom snímok za sekundu?
+U nás to tak bude stále.
+
+Dobre.
+Potom možno radšej necháme odrazy vypnuté...
+
+Ahoj, [hráč],
+určite máš rád zrkadlá, však?
+Bojíš sa vidieť úsmev na tvojej tvári?
+
+Čo? Nie naozaj...
+Som len unavený
+po všetkej práci.
+
+
+
+// Modré tenisky
+To sú tvoje?
+
+Nie, sú tvoje.
+nepamätáš?
+
+Nepamätám si, že by som mal také tenisky.
+
+Teraz áno.
+Môžeš ich nosiť
+keď ideme von.
+
+A čo oblečenie?
+Všetko, čo mám na tomto svete
+sú šaty, ktoré mám na sebe.
+Mám nejaký spôsob, ako získať nové?
+
+Samozrejme, že existujú.
+Aj keď som videla, čo nosíš...
+a úprimne, tvoj vkus nie je skvelý.
+Tak či onak, pomôžem ti nejaké získať.
+Len nie práve teraz.
+Je to prísľub.
+
+Dobre.
+
+
+// Hry v TV
+Čo chceš hrať?
+// Mlieko z diviny
+Toto je bojová hra!
+Pozrime sa, kto zakysne ako prvý!
+Aká hra!
+Mlieka máme zatiaľ dosť, poďme robiť niečo iné.
+// Hra tučniakov
+V tejto hre sa tučniak
+šmýka.
+To sme už hrali.
+
+// Zostaň s Mitou
+Čo?
+To myslíš vážne? Myslela som, že si...
+Som nesmierne šťastná!
+A trochu zmätená...
+Ale...
+Prosím, zostaň so mnou -
+vždy a navždy.
+
+
+
+
+
+
+
+
+
+
+
+
+// Hra o tučniakoch
+Je to super jednoduché:
+len zbierať snehové gule.
+Ten, kto nazbiera viac, vyhráva!
+Poďme hrať dve kolá, dobre?!
+// Prvá mapa
+Wow, ako si ich získal toľko?
+Tee-hee! Mám najviac snehových gúľ!
+Lepšie dohnať!
+Ha, 1:1!
+// Druhá mapa
+Si prirodzený tučniak!
+Mala by som ťa dostať na skutočný ľad!
+Pfft, si taký pomalý.
+Stále myslíš na posledné kolo?
+Wow, remíza! Teraz je to zriedkavé!
+// Hra sa skončila
+Dobre, chceš hrať niečo iné?
+Alebo si skončil?
+
+// Tetris - Mita
+Načo to potrebuješ?
+Toľký hráč?

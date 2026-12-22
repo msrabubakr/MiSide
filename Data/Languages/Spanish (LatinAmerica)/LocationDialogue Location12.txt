@@ -1,0 +1,71 @@
+
+Quédate aquí.
+Olvidé algo. Regreso pronto.
+Y entonces iremos... a un nuevo mundo...
+
+Está bien.
+
+
+¡Vamos a jugar!
+¡Quiero mi osito!
+Lo perdí...
+¡ENCUÉNTRALO!
+
+
+Oye...
+¿qué estás mirando?
+
+
+
+
+
+
+
+
+
+// Quest 1 (Who are you?)
+Soy Mita.
+La primer Mita.
+La mejor Mita.
+Eso fue lo que Mita dijo, mi Mita.
+
+// Quest 2 (Why do you look like that?)
+¿Cómo me veo?
+¿Cómo me veo?
+¿Cómo me veo?
+Mi Mita dice que soy hermosa y original.
+¡Soy yo!
+
+// Quest 3 (What was Mita doing here?)
+Ella va a llevarme consigo.
+Vamos a vivir en un nuevo mundo.
+Mi Mita me invitó.
+Va a llevarme con ella. Y vamos a jugar.
+
+// Quest 4 (Why do you need a teddy bear?)
+Tú eres como un osito de peluche.
+Y estás perdido
+justo como mi osito.
+
+// Quest 5 (Why is Mita angry?)
+Mi...
+Mita.
+Ella quiere jugar.
+Ella sólo me quiere
+a mí.
+Somos únicas,
+las únicas.
+Mita y mi Mita,
+0.8A y 8Ì54*.
+
+// Quest 6 (Do you believe Mita?)
+Mi Mita.
+Mi mejor amiga.
+Mi Mita.
+Mi única amiga.
+
+
+¡Eres tú!
+Oye.
+¡Vamos a jugar!
+Te mostraré cómo.

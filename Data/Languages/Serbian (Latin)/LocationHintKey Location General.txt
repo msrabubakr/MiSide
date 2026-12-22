@@ -1,0 +1,132 @@
+Pritisni
+Pričaj
+Stavi prsten
+Pronađi dugme
+Zadrži
+Ustani
+Uzmi prsten
+Obriši igru
+Kraj
+Pritisni
+Stop
+Trči
+Otvori poruku
+Skini aplikaciju
+Pokreni aplikaciju
+Pričaj
+
+Uzmi bateriju
+
+Proveri
+Spusti
+Pruži makaze
+Odbij
+Jedi
+Ustani
+Pokušaj da ustaneš
+Uzmi tablete
+Uzmi sos
+Uzmi karte
+Pogledaj karte
+Sakrij karte
+Desno
+Levo
+Odigraj kartu
+Ostani
+Odbij
+
+Patrone
+Otvori
+
+Mrtav sokić
+Odbij
+
+Idi desno
+Idi levo
+Skoči
+Čučni
+Napadni
+
+Desno
+Levo
+Spusti
+
+Pusti
+
+Probudi se
+Sedi
+Ustani
+Upali računar
+Uzmi ramen
+Završi
+Idi na spavanje
+
+Pronađi još slagalica
+
+Idi napred
+Ne bi trebalo
+
+Znam
+Ne znam
+Udari slabo
+Udari jako
+Pritini!
+
+Levo
+U sredinu
+Desno
+
+Desno
+Izaberi
+Levo
+
+Još jednom
+Dovoljno
+
+Ometaj
+
+Povuci polugu
+
+Izaberi desno
+Izaberi levo
+
+Idi desno
+Idi levo
+Skoči
+Otvori vrata
+
+Izaberi igru
+Završi igranje
+Nastavi
+Igraj
+
+
+Zatvori vrata
+
+Desno
+Levo
+Dole
+Gore
+
+Idi nazad
+Pritisni dugme
+
+Jedi
+Pij
+Uzmi pljeskavicu
+Uzmi hleb
+Uzmi mleko
+Uzmi šećer
+Dodaj brašno
+Dodaj ulje
+Dodaj jaje
+Mešaj
+Dodaj smešu
+Okreni
+Previše
+
+Dobro ti stoje
+Samo ih skini
+
+Objasni
+Nema potrebe

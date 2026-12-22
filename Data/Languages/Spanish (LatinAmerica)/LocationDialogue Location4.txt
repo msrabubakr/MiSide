@@ -1,0 +1,400 @@
+¿Mita?
+Ah, ¿ya despertaste?
+¿Cómo llegaste aquí?
+Estabas junto a mí hace un momento.
+
+No,
+te congelaste frente al espejo.
+Así que me fui. 
+¿Por qué cambiaron los cuartos? 
+
+Reorganicé el lugar 
+para hacerte sentir como en casa.
+Aquí,
+podemos cambiar los cuartos
+como queramos.
+
+No te hubieras molestado.
+Me estaba acostumbrando al diseño.
+De cualquier manera, creo que te sentirás más cómodo así.
+// Mita card game
+Bien,
+¿jugamos?
+El juego funciona así: 
+La ficha indica un atributo,
+por ejemplo, salud: 
+Cada uno juega una carta,
+y si tu carta tiene un nivel más alto
+de salud
+que la mía,
+tú ganas.
+Toma tus cartas.
+Es mi turno.
+¡Wow!
+¡Tengo muy buenas cartas!
+¡Iré primero!
+
+
+
+
+
+
+
+
+
+¡Bien!
+¡Tu turno!
+Uh-huh.
+¡Tu turno!
+
+¡Gana quien tenga más salud!
+¡Es hora del ataque!
+¡Enfócate en la defensa!
+
+
+Muy bien, ¡tú ganas!
+¡Ganaste!
+Me ganaste.
+Ay tú...
+
+¡Yo gano!
+¡Soy la ganadora!
+¡Yo gano esta vez!
+¡Ajá, te tengo!
+
+Es un empate.
+¡Seguimos igual!
+¡Empatamos!
+Sacamos lo mismo...
+
+
+
+
+
+
+
+
+
+
+
+// The card game is interrupted
+¿Qué es ese sonido?
+Viene del armario.
+
+¿Sonido?
+¿Qué sonido?
+Yo no escuché nada.
+¿Qué es lo que escuchaste?
+
+Golpes, como si alguien estuviese ahí.
+
+Pero es que...
+no hay nadie ahí...
+
+Me gustaría ir a revisar.
+Me tiene un poco asustado.
+
+¿Pero por qué...?
+Otra vez...
+
+
+
+
+
+
+
+¡¿Qué pasa contigo?!
+Es mi armario...
+Sólo hay ropa interior...
+
+¿Me estás escondiendo algo?
+
+¿Por qué no me crees y listo?
+¿Qué estoy haciendo mal?
+Lo que quiero...
+lo único que quiero... es que estés conmigo.
+
+También me gustaría, pero aún así...
+
+¡¿Por qué estás tan enfocado en el armario?!
+
+¡Sólo quiero saber qué es ese sonido!
+
+Es porque
+este mundo
+¿sólo tiene estos cuatro cuartos?
+¿No es suficiente para ti?
+Por favor... ¿puedes quedarte conmigo?
+
+
+// Don't stay with Mita
+Lo entiendo.
+Esto otra vez...
+Si tanto quieres revisar el armario,
+entonces hazlo,
+¡descubre que hay dentro!
+
+
+
+
+¿Pero qué...?
+
+Eso pasa a veces.
+El cuarto no tuvo mucho tiempo para cargar.
+Espera un momento.
+
+Esto es muy raro.
+¿Estamos dentro de un teléfono?
+Quizás uno muy lento.
+
+Para nada.
+Es sólo,
+que este mundo no es perfecto...
+Estamos siendo cargados
+con el núcleo del mundo.
+
+¿El núcleo del mundo?
+
+Típico, ¿no?
+
+
+
+¡Cierto! Podemos jugar un videojuego
+en la consola
+o sólo jugar a las cartas.
+Elige tú.
+
+
+
+// Mita play fight
+¿Quieres pelear?
+Tienes que ganar 
+cuatro veces.
+¡Vamos!
+No te preocupes,
+te lo pondré fácil de momento.
+
+
+Peleas bien.
+¡Pero no te confíes!
+
+¡Wow!
+Bien, muy bien.
+Voy a ponerme seria.
+
+¡Genial!
+¡Veamos si puedes 
+vencerme ahora!
+
+Eres
+bastante
+¡increíble! ¡tienes mucho talento!
+
+
+¿Qué te pasa?
+Vamos, muévete.
+
+Bueno,
+eso fue todo. Hasta aquí llegaste por cierto.
+
+Vamos,
+¡ve en serio o serás un perdedor por siempre!
+
+¿Qué te pasó?
+Me la dejaste muy fácil.
+No diste todo lo que tenías
+¡por eso fue que te gané!
+
+
+Bien, ahora.
+¿Jugamos a las cartas?
+Están en el dormitorio.
+
+
+
+// Door > [ERROR]
+Eh, ¿qué pasó?
+¿Dónde está...?
+
+Oh.
+Lo siento...
+Descargué algo
+de internet.
+Quería que afuera
+estuviera hermoso.
+Pero resulta
+que había algo mal con el archivo.
+Lo arreglaré después.
+
+¿Es... por eso que no podemos dejar la casa?
+Sí, es por eso.
+// Mita shy
+Oye...
+¿Qué pasa contigo?
+¿Quieres algo?
+
+
+
+// Wall Clock
+Este reloj de aquí,
+¿qué hora está mostrando?
+¿El tiempo dentro del juego...
+o está sincronizado con mi teléfono?
+
+Bueno, um...
+La verdad no lo sé.
+Pero el tiempo no importa aquí...
+Sin importar si es temprano o tarde,
+una chica fuerte como yo
+está siempre llena de energía.
+¡Nunca me canso!
+Podemos tener una eterna primavera,
+¡o una tarde interminable!
+
+Eso es interesante...
+y a la vez da algo de miedo...
+Estar atrapado en el mismo momento, por siempre...
+
+
+
+// Photos of Mita
+Lindas fotos.
+Supongo que son tuyas.
+
+Sip.
+También me gustan.
+
+¿Quién las tomó?
+¿Hay más gente en este mundo?
+
+Digamos que sí.
+Luego los conocerás.
+Sólo que aún no, por ahora... sólo quiero estar...
+contigo a solas.
+
+
+
+
+// Portal
+¿A dónde se fue el portal?
+O como sea que lo llamaste antes...
+
+Usé un...
+truco de magia
+y lo moví
+a otro lugar.
+Ya no lo necesitamos.
+Sólo nos estorbaría.
+
+
+// Mirror in the bedroom
+Mirar un espejo
+sin ver un reflejo da miedo.
+
+Podría activarlos
+si de verdad lo quieres.
+¿Qué prefieres?
+
+Pues claro,
+o activarlos... ¿trae consecuencias?
+
+Sí.
+Nos moveríamos más lento y entrecortados.
+¿Has visto una caricatura con bajos fotogramas?
+Sería algo así para nosotros.
+
+Entiendo.
+Entonces es mejor tenerlos apagados...
+
+Oye, [player],
+te gustan los reflejos, ¿no?
+¿Tienes miedo de ver una sonrisa en esa cara tuya?
+
+¿Eh? No realmente...
+Sólo estoy cansado
+después de todo el trabajo.
+
+
+
+// Blue sneakers
+¿Son tuyos?
+
+No, son tuyos.
+¿No lo recuerdas?
+
+No recuerdo tener zapatos como esos.
+
+Ahora los tienes.
+Puedes ponértelos,
+cuando salgamos.
+
+¿Qué hay sobre la ropa?
+Todo lo que tengo en este mundo
+son las prendas que estoy vistiendo.
+¿Hay alguna manera de conseguir nuevas?
+
+Claro que sí.
+Aunque, he visto lo que llevas puesto
+y la verdad, no tienes buen gusto.
+De todas formas, te ayudaré a conseguir algo.
+Sólo que no ahora.
+Es una promesa.
+
+Está bien.
+
+
+// Games on TV
+¿Qué quieres jugar?
+// Game milk
+¡Este es un juego de lucha!
+¡A ver quién se amarga primero!
+¡Qué buen juego!
+Ya hemos tenido suficiente leche por hoy, hagamos otra cosa.
+// Game penguins
+En este juego, eres un pingüino,
+deslizándote por ahí.
+Sí, ese es el juego.
+
+// Stay with Mita
+Espera, ¿qué?
+¿Lo dices en serio? Yo pensaba que...
+¡Estoy muy feliz!
+Y un poco confundida...
+Pero...
+Por favor, quédate conmigo
+por y para siempre.
+
+
+
+
+
+
+
+
+
+
+
+
+// A game about penguins
+Es súper simple:
+sólo recoge bolas de nieve.
+Quien recoja más, ¡gana!
+Juguemos dos rondas, ¿bien?
+// The first map
+Wow, ¿cómo conseguiste tantas?
+¡Jiji! ¡tengo más bolas de nieve!
+¡Más te vale remontar!
+¡Ja, 1 a 1!
+// The second map
+¡Eres todo un pingüino!
+Creo que... deberías romper el hielo...
+Ah, eres tan lento.
+¿Aún piensas en ganar?
+Wow, ¡un empate! ¡eso sí que es raro!
+// The game is over
+¿Quieres jugar algo más?
+¿O ya tuviste suficiente?
+
+// Tetris - Mita
+¿Para qué necesitas eso?
+¿Tan bueno eres jugando?

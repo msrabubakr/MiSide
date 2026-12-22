@@ -1,0 +1,6 @@
+Rozhlédni se kolem.
+Najdi požadované předměty a umísti je na skener.
+Naskenuj předměty a spusť přístroj.
+Běž k pojistkám vedle vchodových dveří.
+Najdi a vrať do přístroje chybějící baterie.
+Spusť přístroj.

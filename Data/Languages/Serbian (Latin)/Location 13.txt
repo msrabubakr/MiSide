@@ -1,0 +1,14 @@
+// Quest none
+Ništa.
+// Quest "First"
+Gde si bila?
+Kako si došla ovde?
+Ko je bila ta Mita?
+Kako funkcioniše prsten?
+Zbog čega Luda Mita traga za mnom?
+Je li ovo Jezgro?
+// Quest "Second"
+Šta je bilo?
+Postoji li mogućnost kako da prepoznam?
+Šta ako napadnemo Ludu Mitu?
+Mini ljudi

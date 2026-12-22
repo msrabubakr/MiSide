@@ -1,0 +1,84 @@
+// O primeiro encontro
+Quem és tu?
+Qual é o problema?
+Não consegues falar?
+
+
+Espera...
+Queres ir embora, não é?
+
+Sim...
+Preciso voltar
+à versão anterior.
+
+A versão anterior?
+Porquê ires te embora
+para outro sítio?
+Porque não ficares aqui
+e ser o meu
+segundo amigo?
+
+// Ignorar todos os diálogos
+Okay...
+
+// De pé à janela (Aleatório)
+Não vais encontrar a tua saída pelas portas.
+Parece que estás com pressa...
+Correr em círculos não te vai salvar.
+Tão ansioso para escapar?
+Olha pela janela...
+
+
+// Missão 1 (Não és a Mita?)
+Jogador... és um jogador, não és?
+Podemos brincar juntos.
+Se eu conseguir encontrar a força,
+tudo o que precisamos fazer é brincar.
+
+// Missão 2 (O que te aconteceu?)
+Estou incerta, e na verdade não sei...
+Não acho que tenha acontecido algo de mal...
+Mas tudo o que é bom parece estar a escapar-se...
+Embora, pelo menos, eu tenha um amigo.
+Porque me deixaram?
+Eu não era suficiente?
+Estou com medo...
+
+// Missão 3 (Tornar-me o segundo amigo?)
+Amigos...
+Agora tenho tão poucos.
+Só me resta um...
+Estou triste, jogador.
+Queres ser meu amigo?
+
+Adoraria,
+mas tenho que seguir em frente...
+
+O meu coração dói...
+
+// Missão 4 (Esta é a tua casa?) - MitaLittle
+Casa?
+Jogador... mudaste...
+Os teus braços estão mais curtos, e já não pareces tão zangado...
+Jogador, tornaste-te mais amável, mais gentil.
+
+Não tenho a certeza...
+do que isso significa.
+
+Está tudo bem...
+porque eu não vou magoar mais ninguém, não é?
+
+// Missão 5 (Como saio daqui?)
+Estás mesmo a deixar-me?
+Será isto talvez apenas o meu...
+destino?
+
+Eu...
+
+As portas não te vão ajudar.
+
+// Segurar jogador (Aleatório)
+Porquê sair?
+Fica aqui...
+Joga comigo...
+Jogador...

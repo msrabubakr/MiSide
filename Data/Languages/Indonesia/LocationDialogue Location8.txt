@@ -1,0 +1,84 @@
+// The first meeting
+Kamu siapa?
+Ada apa?
+Kamu tidak bisa bicara?
+
+
+Tunggu..
+Kamu ingin pergi?
+
+Iya...
+Aku harus kembali
+ke versi sebelumnya.
+
+Versi sebelumnya?
+Kenapa harus pergi
+ke tempat lain?
+Kenapa enggak tinggal di sini saja
+dan jadi
+teman keduaku?
+
+// Skipping all dialogs
+Baiklah...
+
+// Standing by the window (Random)
+Kamu enggak akan bisa pergi lewat pintu.
+Kelihatannya kamu lagi buru-buru...
+Mondar-mandir begitu enggak akan membantumu.
+Masih bertekad ingin pergi?
+Lihatlah ke luar jendela...
+
+
+// Quest 1 (Aren't you Mita?)
+Pemain... kamu seorang pemain, kan?
+Kita bisa bermain bersama.
+Andai aku punya tenaga,
+kita bisa bermain.
+
+// Quest 2 (What happened to you?)
+Entahlah... aku juga enggak tahu...
+Aku rasa enggak ada hal buruk yang terjadi...
+Tapi enggak ada hal baik juga yang terjadi akhir-akhir ini...
+Setidaknya aku masih punya seorang teman.
+Tapi kenapa pemain lain pergi meninggalkanku?
+Apa aku tidak cukup baik?
+Aku takut...
+
+// Quest 3 (Become a second friend?)
+Teman...
+Sekarang temanku tinggal sedikit sekali.
+Cuma satu yang tersisa...
+Aku sedih, wahai pemain.
+Maukah kamu menjadi temanku?
+
+Aku sebenarnya mau,
+tapi aku harus pergi...
+
+Hatiku sakit...
+
+// Quest 4 (Is this your house?) - MitaLittle
+Rumah?
+Pemain... Kamu terlihat berbeda...
+Lenganmu lebih pendek, dan kamu enggak kelihatan galak lagi...
+Pemain, kamu tumbuh menjadi lebih lembut dan baik.
+
+Aku enggak terlalu paham...
+apa maksudnya.
+
+Enggak masalah...
+toh enggak ada yang akan menyakitiku lagi, ya kan?
+
+// Quest 5 (How do I leave this place?)
+Kamu beneran mau pergi ninggalin aku?
+Apa memang begini...
+takdirku?
+
+Aku...
+
+Pintu-pintu itu enggak akan membantumu.
+
+// Hold player (Random)
+Kenapa pergi?
+Tetaplah di sini...
+Main sama aku...
+Wahai pemain...

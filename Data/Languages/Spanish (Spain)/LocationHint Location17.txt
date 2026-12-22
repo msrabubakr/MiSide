@@ -1,0 +1,5 @@
+Encuentra una forma de salir.
+Intenta despertar a Mita.
+Prepara café.
+Dale el café a Mita.
+Lleva a Mita hacia las palancas.

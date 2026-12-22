@@ -1,0 +1,400 @@
+Mita?
+Ah, sudah bangun?
+Bagaimana kamu bisa di sini?
+Tadi kan kamu di sebelahku.
+
+Tidak.
+Kamu tadi freeze di depan cermin.
+Jadi aku pergi.
+Kenapa ruangannya berubah?
+
+Aku atur ulang tempatnya
+biar kamu merasa lebih nyaman.
+Di sini,
+kita bisa merubah ruangan
+sesuai keinginan kita.
+
+Harusnya enggak usah.
+Lagipula aku sudah mulai terbiasa dengan tata letaknya.
+Tapi menurutku, dengan tata letak ini, kamu akan lebih merasa nyaman.
+// Mita card game
+Kalau begitu,
+mari kita mulai?
+Peraturannya seperti ini:
+Chip ini menunjukkan suatu tipe,
+contohnya hati, serangan, atau pertahanan.
+Letakkan kartu di meja.
+Kalau kamu punya lebih banyak hati
+pada kartumu
+daripada punyaku,
+kamu menang.
+Ambil kartumu.
+Sekarang giliranku.
+Wow!
+Aku dapat kartu bagus!
+Aku mulai duluan, ya!
+
+
+
+
+
+
+
+
+
+Oke!
+Giliranmu!
+Uh-huh.
+Giliranmu!
+
+Status hati tertinggi adalah pemenangnya!
+Ini tuh aksi serang-menyerang!
+Sekarang, fokus saja ke pertahanan!
+
+
+Kamu menang!
+Kamu menang!
+Oke, kamu menang.
+Duh, kamu ini ya...
+
+Aku menang!
+Aku pemenangnya!
+Aku menang!
+Hah, kena!
+
+Seri.
+Tidak ada yang menang!
+Sekarang seri!
+Duh, kita setara...
+
+
+
+
+
+
+
+
+
+
+
+// The card game is interrupted
+Suara apa itu?
+Asalnya dari lemari.
+
+Suara?
+Suara apa?
+Aku enggak dengar apa-apa.
+Apa yang kamu dengar?
+
+Ketukan, kayak ada orang di sana.
+
+Tapi...
+Enggak ada siapa-siapa di sana...
+
+Aku ingin buka dan memeriksanya.
+Soalnya aneh sekali.
+
+Tapi kenapa?
+Lagi-lagi...
+
+
+
+
+
+
+
+Kamu mau ngapain!?
+Di sana...
+ada pakaian dalamku...!
+
+Kamu menyembunyikan sesuatu, ya?
+
+Kamu enggak percaya sama aku?
+Apa perbuatanku ini salah?
+Aku cuma...
+ingin kamu bersama denganku.
+
+Aku juga ingin bersamamu, tapi...
+
+Kenapa kamu tertarik banget sama lemari ini?!
+
+Aku cuma ingin tahu tadi itu suara apa!
+
+Apa karena
+dunia ini
+hanya punya empat ruangan saja?
+Jadi itu enggak cukup buat kamu?
+Kenapa enggak coba tinggal sama aku aja?
+
+
+// Don't stay with Mita
+Aku mengerti.
+Lagi-lagi begini...
+Kalau kamu mau tahu apa isi di dalamnya,
+maka kamu akan mengetahuinya,
+saat ini juga!
+
+
+
+
+Apa-apaan ini...
+
+Begitulah kadang-kadang.
+Kamarnya stuck saat loading.
+Tunggu saja sebentar.
+
+Aneh banget.
+Apa kita sedang di dalam ponsel seseorang?
+Mungkin ponsel yang lemot dengan waktu loading yang lama?
+
+Tidak seperti itu, kok.
+Hanya saja tidak semua hal
+dibuat sempurna di dunia ini...
+Kita lagi diload
+bersama core dunia ini.
+
+Core?
+
+Tipikal banget, iya kan?
+
+
+
+Ngomong-ngomong, kita bisa
+main game konsol
+atau kartu.
+Pilih saja sesukamu.
+
+
+
+// Mita play fight
+Mau tanding, nih?
+Kamu harus menang
+empat kali.
+Ayo!
+Tenang, aku
+enggak akan main kasar di awal.
+
+
+Bagus.
+Fokus, ya!
+
+Wah!
+Oke,
+aku serius sekarang.
+
+Wow!
+Apa kamu bisa mengalahkanku
+sekarang, nih?
+
+Kamu
+bener-bener
+hebat! Pro sekali!
+
+
+Ada apa?
+Hah, tadi itu membosankan.
+
+Yah,
+gitu aja. Kamu percaya takdir?
+
+Kalau gitu,
+buruan deh, atau kamu bakal jadi pecundang selamanya!
+
+Oh, serius nih?
+Kamu kalah telak.
+Kamu enggak ngasih usaha penuh—
+makanya aku menang!
+
+
+Oke deh.
+Gimana kalau kita main kartu aja?
+Kartunya ada di kamarku.
+
+
+
+// Door > [ERROR]
+Hah, ada apa ini?
+Di mana...
+
+Aduh.
+Maaf...
+Aku download sesuatu
+dari internet.
+Mau mempercantik
+bagian luar.
+Tapi ternyata
+ada yang salah sama file-nya.
+Nanti aku perbaiki.
+
+Apa itu sebabnya kita tidak bisa pergi dari rumah?
+Iya, karena itu.
+// Mita shy
+Hei...
+Ada apa dengan kamu?
+Kamu mau sesuatu?
+
+
+
+// Wall Clock
+Jam ini,
+menunjukkan waktu apa?
+Waktu di dalam game?
+Atau selaras dengan waktu di ponselku?
+
+Soal itu, uhm...
+Sebenarnya aku enggak tahu juga, sih.
+Tapi waktu enggak penting di sini...
+Mau malam atau pagi,
+cewek sekuat aku
+selalu penuh energi—
+enggak pernah capek!
+Tempat ini bisa selamanya musim semi,
+ataupun selamanya siang hari!
+
+Itu menarik...
+tapi juga agak menyeramkan.
+Terjebak di satu waktu selamanya...
+
+
+
+// Photos of Mita
+Foto yang bagus.
+Kayaknya ini foto kamu?
+
+Iya.
+Aku juga suka fotonya.
+
+Siapa yang ambil foto ini?
+Ada orang lain di dunia ini juga?
+
+Bisa dibilang begitu.
+Aku bakal kenalin kamu nanti.
+Tapi nanti.
+Untuk sekarang, aku cuma mau bersama kamu.
+
+
+
+
+// Portal
+Ke mana portal itu pergi?
+Atau apapun yang kamu sebut itu?
+
+Aku pakai
+sedikit sihir
+dan memindahnya
+ke tempat lain.
+Kita enggak butuh portal itu lagi.
+Nanti bisa menganggu kita.
+
+
+// Cermin di kamar tidur
+Rasanya ngeri, melihat cermin
+yang tidak ada pantulannya.
+
+Pantulannya bisa dinyalakan
+kalau kamu mau.
+Tapi memangnya perlu?
+
+Tentu saja.
+Atau... apa nyalain itu bakal ada konsekuensinya?
+
+Iya.
+Kita akan bergerak jadi lebih lambat.
+Pernah lihat kartun dengan frame rate yang rendah?
+Nantinya kita bakal seperti itu terus.
+
+Begitu, toh.
+Mungkin lebih baik kita matikan saja pantulannya...
+
+Hei, [player],
+kamu suka banget sama cermin, ya?
+Takut lihat senyum di wajahmu?
+
+Hah? Enggak, kok...
+Aku cuma capek
+setelah bekerja.
+
+
+
+// Blue sneakers
+Ini punyamu?
+
+Bukan kok, itu punyamu.
+Kamu enggak ingat?
+
+Aku enggak ingat punya sepatu seperti itu.
+
+Sekarang kamu punya.
+Kamu bisa pakai itu
+saat kita pergi keluar nanti.
+
+Gimana dengan baju?
+Yang aku punya di dunia ini
+cuma baju yang aku pakai.
+Ada cara enggak buat dapetin baju baru?
+
+Tentu aja ada.
+Tapi, aku sudah lihat yang kamu pakai—
+dan jujur aja, selera kamu enggak bagus.
+Tapi enggak masalah, aku bantu kamu dapetin baju lain.
+Cuma bukan sekarang.
+Aku janji.
+
+Oke.
+
+
+// Games on TV
+Mau main apa nih?
+// Game milk
+Ini game pertarungan!
+Kita lihat siapa yang kalah duluan!
+Seru sekali!
+Kita sudah puas bermain ini, ayo mainkan yang lain.
+// Game penguins
+Di game ini, kamu jadi penguin
+yang meluncur kesana kemari.
+Iya, seperti itu gamenya.
+
+// Stay with Mita
+Hah, apa?
+Kamu serius? Aku kira kamu...
+Aku senang banget!
+Dan sedikit kebingungan...
+Tapi...
+Tolong, tetaplah bersamaku—
+selamanya.
+
+
+
+
+
+
+
+
+
+
+
+
+// A game about penguins
+Ini gampang banget:
+kumpulkan saja bola-bola saljunya.
+Yang kumpulin paling banyak, pemenangnya!
+Ayo main dua ronde, oke?!
+// The first map
+Wah, gimana bisa kamu dapat sebanyak itu?
+Tee-hee! Aku yang paling banyak dapat bola saljunya!
+Harus disusul nih!
+Ha, 1:1!
+// The second map
+Kamu penguin yang jagom ya!
+Harusnya kamu main di es juga!
+Pfft, kamu lambat banget.
+Masih mikirin ronde yang sebelumnya?
+Woah, kita seri! Jarang-jarang nih!
+// The game is over
+Oke, mau main yang lain?
+Atau udah selesai?
+
+// Tetris - Mita
+Apa kamu perlu itu?
+Niat banget mainnya.

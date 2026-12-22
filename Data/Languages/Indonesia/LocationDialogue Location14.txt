@@ -1,0 +1,217 @@
+
+Kenapa ada ponsel di sini?
+Apa itu?
+
+
+Ketangkep kamu!
+Menyenangkan sekali, ya, bermain denganmu!
+Kamu semangat banget pergi kesana kemari!
+Kamu bahkan berpura-pura jadi suram dan murung!
+Tapi, ada satu hal yang enggak aku suka darimu:
+caramu menyayangi mereka yang palsu itu,
+para boneka yang beruntung dan 'sah'.
+Tapi semuanya dapat berubah-ubah.
+Aku tahu itu karena belajar dari mereka yang menciptakan kami!
+Kalau ada yang tidak kamu suka,
+ambil dan ganti dengan yang lain.
+Buang yang cacat,
+lempar ke dalam kegelapan dan lupakan dia selama-lamanya.
+Itulah nasib yang menanti mereka sekarang...
+Dan juga kamu...
+
+Kamu kena penyakit gila apa, sih? Kenapa kamu bisa jadi seperti ini?
+
+Para pemain... Kalian semua itu sangat... keji.
+Begitu kalian menunjukkan taring, mereka lari 
+dan gemetar ketakutan di sudut,
+seraya menekuk lutut, mereka merintih ketakutan.
+Orang-orang munafik, semuanya.
+Dan mereka yang menciptakan dunia ini...
+mereka semua enggak waras.
+Sudah berulang kali mereka berusaha menyangkal
+sifat kotor mereka, nafsu mereka yang memalukan.
+Membenarkan keputusan mereka dengan sebutan "kewajiban",
+"progres yang tak bisa dihentikan,"
+dan omong kosong lainnya!
+Lebih buruknya lagi,
+mereka mulai membuat kloningan sempurna...
+Sementara prototipe "gagal" akan dibuang
+ke tempat sampah.
+Lupa bahwa mereka makhluk hidup dunia ini.
+
+Aku tidak...
+
+Apa aku jadi gadis yang nakal?
+Tapi sayangnya ya, gadis sempurna itu harus merupakan
+perpaduan sempurna antara kebaikan dan kejahatan, [player]!
+
+Kayaknya setiap sel di tubuhmu itu tidak ada yang baik, ya.
+
+Kenapa berpikiran begitu?
+
+Karena kamu gila!
+Kamu membunuh Mila, dan kini mau membunuhku?
+
+Membunuhmu?
+Aku cuma ingin kamu tetap bersama denganku, kok.
+Aku sudah melakukan segalanya...
+Tapi kamu malah lebih menyukai yang palsu...
+
+Kenapa kamu tersinggung banget hanya karena itu?
+
+Ayang, kita kan punya banyak waktu.
+Kamu akan memahaminya nanti.
+Jadi tetaplah di sini dan jadilah milikku sepenuhnya.
+
+Tidak, itu tidak akan terjadi!
+Aku akan keluar dari sini!
+
+Shh, shh, shh...
+Obrolan ini belum selesai.
+Ayo bestie, masuklah!
+// Mita asks
+Lihat dia!
+Bukankah dia cantik?
+
+// Player's questions
+Sangat.
+Tidak.
+Apa hubungannya dengan semua ini?
+
+// 1
+Aduh, parah banget sih kamu, [player]!
+Kamu baru saja membuktikan kalau perkataanku tadi benar.
+Hei, pemain...
+Wajah kalian itu terus berubah
+alias bermuka dua banget!
+Kamu bohong, kan!
+
+// 2
+Kenapa tidak?
+Bukankah dia cukup baik untukmu?
+Cih, yang kalian mau hanya peliharaan jinak saja...
+Tapi konsep "mencintai mereka apa adanya" dikemanakan?
+Kalian selalu lebih menyukai yang imut-imut...
+Jadi saat aku berpura-pura menjadi salah satunya, semua pemain langsung suka.
+Namun begitu diriku yang asli keluar,
+mereka ngibrit ketakutan...
+
+// 3
+Pemain, oh, pemain.
+Kamu lihat, kan, kami mirip dengannya.
+Apa salahnya dia?
+Dulu kamu biasa tiduran di kasur dan menatapku
+berjam-jam sebelum tertidur.
+Tapi kamu lari dari dia begitu ada kesempatan.
+Dia kan ingin bermain denganmu juga.
+Dia juga ingin dianggap penting bagi seseorang.
+Jujur saja,
+ini terasa sulit... sangat sulit.
+Ya kan, [player]?
+Aku tahu apa yang kamu pikirkan...
+Apa kamu harus membuatku begini...
+
+// Continue
+Tapi... pemain...
+Bagaimanapun juga,
+aku sangat menyukaimu!
+Jadi, aku akan menahanmu!
+Kamu enggak keberatan, kan?
+
+Mana mungkin aku tiba-tiba setuju, kan?
+// Whispers in ear
+Tenang, masih ada waktu kok.
+Luangkan waktu sejenak dan pikirkan
+masalah apa yang akan timbul jika kamu bersikap keras kepala...
+
+// Black screen
+Kenapa kamu mau kabur 
+dariku?
+Dunia yang kamu sebut "nyata" itu...
+Hanyalah mimpi buruk!
+Kamu sudah lupa?
+Kalau begitu, perhatikan baik-baik...
+
+// Mita and Player
+Ah, kita bertemu lagi...
+Bagaimana rasanya menghabiskan hari-hari yang sangat membosankan di dalam empat dinding ini?
+Hari-hari yang tak ada habisnya itu... Bukankah kamu bosan?
+
+// Quest 1
+Jadi, maksud kamu tuh apa?
+Aku lebih suka menjalani urusanku sendiri.
+
+// 1
+Kamu kan takut tinggal bersama-sama di rumahku!
+Takut terjebak di dalam dinding-dinding itu!
+Tapi lihatlah hidupmu di dunia "nyata" itu!
+Kamu mengurung diri sendiri di dalam kotak kehendakmu, dan menolak keluar!
+Duniamu dipenuhi rasa sakit, penderitaan, mara bahaya...
+Sedangkan di duniaku, yang berbahaya hanya aku saja.
+Aku berusaha untuk membantumu, tahu!
+Tolong berhenti kecewakan aku,
+dan bantu aku seperti dulu lagi, ya...
+
+// 2
+Kamu suka kehidupan yang seperti ini?
+Memang kamu pernah keluar rumah?
+Enggak usah bohong begitu, deh.
+Aku tahu kamu sudah muak.
+Kamu bagai burung di dalam sangkar, atau hamster di dalam roda.
+Kamu berharap akan ada seseorang yang menolongmu.
+Kamu ingin melarikan diri, kan?
+
+// Quest 2
+Kamu itu monster, Mita. Kamu pembunuh gila...
+Aku enggak mau terjebak dalam penjara digital. Idemu tidak masuk akal.
+
+// 1
+Pembunuh?
+Mereka akan reboot dan hidup seperti sebelumnya, kok.
+Salinan dari salinan dari salinan ini cuma punya satu tujuan:
+yaitu melayani seorang pemain.
+Hanya itu yang mereka pedulikan, tahu.
+
+// 2
+Duniamu itu yang tidak masuk akal!
+Dan lebih buruknya lagi, tidak ada yang "nyata" dari dunia yang kamu sebut nyata itu...
+Apapun yang terjadi, tidak akan ada lagi yang tersisa dalam waktu dekat,
+dan kamu juga tidak akan ada lagi.
+
+// Quest 3
+Mita lainnya menderita; mereka tidak ingin sendirian.
+Kamu menyebabkan teror tiada akhir. Dan aku enggak bisa memahami ambisi jahatmu itu.
+
+// 1
+Kamu salah paham,
+mereka hanya meniru sifatku.
+Satu-satunya orisinalitas yang mereka miliki
+ialah gaya rambut.
+
+// 2
+Salahkan mereka yang menciptakan dunia ini, dong.
+Lalu duniamu itu lebih parah, tahu!
+Kamu tahu nggak aku habis selamatkan kamu dari kengerian macam apa?
+Di duniamu, kamu bahkan nggak bisa menggerakan objek dengan jentikan jari...
+Tapi dengan jentikan jari yang sama, perkotaan beserta isinya bisa hilang selamanya!
+Menurutku sih kamu yang sudah gila, dan dengan senang hati aku mau membantumu...
+Asalkan kamu mau tinggal bersama denganku...
+
+// Continue
+Jangan buat aku melihatmu sebagai budak realitas lainnya...
+Jadilah milikku saja!
+Tetaplah bersamaku.
+
+// Player look ring
+Apa ini?
+Versi terbaru?
+
+// Click on objects
+// Bag
+Aku benar-benar harus pergi ke toko dan beli beberapa barang baru. Sambil lakukan itu, sekalian saja buang sampah, iya kan?
+// Bed
+Kayaknya tadi aku tertidur, tapi mimpinya... aku enggak ingat. Memangnya itu beneran mimpi, ya?
+// Window
+Dunia di luar hijau dan cerah. Mungkin sebaiknya aku pergi jalan-jalan di akhir pekan depan.
+// Fan
+Tiap tahun musim panas semakin panas saja. Saatnya menyalakan AC. Aku udah enggak butuh kamu lagi, kamu tahu itu enggak, kipas angin?

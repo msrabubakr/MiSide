@@ -1,0 +1,233 @@
+
+Prsten.
+
+// Answer 1 (Where have you been all this time?)
+Tražila sam način da te odvedem do Jezgra.
+U jednom komadu, naravno.
+To je bio plan od samog početka, zar ne?
+Zato sam morala da izbegavam
+Ludu Mitu, zar ne?
+Takođe sam morala da iskopam sve što mogu
+o prokletom "pozadinskom sistemu" univerzuma, zar ne?
+
+Ovaj... valjda...?
+Ali kako si postavila rutu u prsten?
+Zašto sam zavrpio u ubagovanoj verziji
+prepunom opasnosti?
+Pobegao sam samo
+tako što sam skakao u beskrajnu tamu.
+
+Izvini, nisam ti detaljno objasnila
+šta treba da uradiš...
+Ali da, planirala sam
+da obiđeš sve to...
+I uspeo si!
+Svaka čast!
+U redu, idemo dalje sa planom.
+
+// Answer 2 (How did you get here?)
+Sigurno si prošao kroz svašta,
+s obzirom na to da si zaboravio o čemu smo pričali.
+Ja sam Mita, mogu da se krećem između verzija
+kad god želim, sećaš se?
+
+Ne mogu sve Mite to,
+video sam neke koje ne mogu.
+I očigledno je da pate zbog toga.
+
+Tako je, njihove verzije su nestabilne,
+njihovi svetovi ubagovani. Već sam ti to rekla.
+Prokletstvo...
+Znaš ko je iza svega ovoga?
+Luda Mita.
+
+Da, ovo je sigurno njeno maslo...
+
+// Answer 3 (Who was this Mita just now?)
+To je Ružna Mita.
+Agresivna i glupa.
+Ne možeš da je urazumeš,
+njen ceo svet se okreće oko Lude Mite.
+
+Primetio sam to.
+
+Hajde, moramo stići do Jezgra.
+
+// Answer 4 (How does the ring work?)
+A ovaj prsten,
+to je jedini način da dođem do Jezgra?
+
+Da.
+Da smo imali portal,
+mogli smo samo da te
+teleportujemo tamo.
+
+Ima li prsten neke prednosti?
+
+Naravno!
+Lako se nosi
+i pamti verzije
+u koje si bio,
+tako da se lako možeš vratiti.
+
+// Answer 5 (Why does Mad Mita need me?)
+Zašto me Luda Mita ne ostavi na miru?
+Uvukla me je u svoju opasnu igru,
+a i dalje sam živ...
+
+Pretpostavljam
+da traži pogodnog igrača...
+Onog ko će je prihvatiti kakva jeste.
+Na kraju krajeva, Mita je Mita!
+Pošto se to očigledno neće desiti,
+pretvara igrače u kasete,
+tako da niko od njih ne može pobeći...
+To je, barem, moja pretpostavka.
+Kakogod, usredsredimo se na ono što je bitno.
+
+// Answer 6 (Is this the core?)
+Je l' ovo
+Jezgro?
+
+Tako je. Ovo je Jezgro.
+Pokušala sam da objasnim,
+vi igrači niste istinski deo ovog sveta...
+Što znači da vam ne treba posebna dozvola da uđete.
+Barem ja tako mislim.
+Sve u svemu, sigurna sam
+da rešenje za naše probleme
+leže unutra!
+[player], uđi.
+Zapravo si uspeo...
+
+// Look on CoreMita
+Pažljivo, [player].
+Nadgleda te.
+
+Ko je to?
+
+Ne znam ni ja...
+
+Divno...
+
+
+Šta je to?
+Hej!
+
+Mislim da sam pronašao!
+
+To je super!
+
+Ali moram da unesem odgovarajuću verziju.
+
+U redu, njena verzija je...
+00.98
+
+Bingo!
+U redu, koji je indeks broj?
+
+Uh, indeks broj?
+
+Treba mi i indeks broj.
+Čekaj, nemoj mi reći da ne znaš...?
+
+
+Hm, ima smisla...
+Svaka Mita ima svoj indeks broj,
+tako da ne možeš restartovati čitavu verziju...
+To bi izazvalo haos!
+Ne mogu da verujem da mi to nije padalo na pamet...
+
+
+
+
+
+// Answer 1 (What's wrong with you?)
+Uprkos svim našim nevoljama,
+potpuno sam dobro.
+Sve je sjajno, ali mnogo toga se promenilo...
+Moram da razmislim.
+I to je to.
+
+// Answer 2 (Maybe there's a way to get to know him?)
+Mislim...
+Mislim da je to... suludo!
+Suludo je!
+To je kao kad bismo tražili iglu u...
+
+Šta to radiš?
+
+Neke prepreke nestaju sa informacijama,
+znaš, kao kad se svetu iščupaju iznutrice!
+Zapisi, zapisi, zapisi, podaci?
+Šta ako je to to?
+
+Šta nije u redu?
+
+Znam za jedno mesto!
+Sačekaj ovde.
+
+Kuda ideš?
+
+// Answer 3 (What if we attack Mad Mita?)
+Rekla si da se svaka Mita
+resetuje kada umre...
+Šta ako bismo...
+
+samo ubili Ludu Mitu?
+Jesi li ozbiljan?
+Kako misliš da se suočiš sa ludačom koja ima motornu testeru?
+Ona seče šargarepe sa mnogo gorim stvarima od noževa!
+I iz nekog razloga, zastrašujuće je moćna!
+Čudo je što smo uopšte i živi...
+Hajde, moramo da sredimo stvari u Jezgru.
+
+
+// core console entry
+Moramo da unesemo lozinku...
+Ali kako to da znam?
+Mita, znaš li ti?
+
+Možda je napisana tu negde?
+Možeš li da pogledaš?
+
+// core console - nope programm
+To verovatno nije to.
+Nije ni ovo.
+Ne, nije to.
+Nije ni to.
+Moram da nađem opciju za resetovanje karaktera.
+// core console - nope version
+Pogrešna verzija.
+Ups, moja greška.
+Nije ni ta.
+Treba mi neka druga.
+// core console - nope index
+Nešto nije u redu
+sa indeks brojem.
+Moram da promenim indeks broj,
+nije ovaj.
+
+// Answer 4 (Little people - Chibi)
+Znaš. naleteo sam na nekoliko
+mini-ljudi na putu do ovde...
+Šta su ti mini-ljudi?
+
+Mini modeli?
+Uh, kako da ti objasnim...?
+To je ovde fenomen...
+Svaka mita ima svoju mini verziju,
+a mogu je imati i igrači...
+Znaš li da ih mi Mite možemo prizvati?
+
+Ha? Kako?
+
+Gledaj ovo!
+
+Kao magija...
+
+Ali nešto nije u redu sa mojim mini modelima,
+većina se stvorilo mrtvo.
+Dok ova jedna...
+Ali izgleda
+da samo trči ukrug koliko vidim.

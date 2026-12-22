@@ -1,0 +1,35 @@
+¡Escaneo requerido!
+Requerimientos
+Versión
+Cantidad de huesos
+Ninguna entidad encontrada. ¡Escaneo requerido!
+Escaneo actual
+
+
+
+
+
+
+
+
+
+
+// Tutorial finish
+¡Iuju!
+¡Lo hiciste!
+
+// Tutorial
+Entonces, ¿qué estoy haciendo aquí?
+Antes debo entrar a tu pantalla...
+Aquí estoy...
+¡Entonces!
+Tienes que asegurarte que este prototipo sea el correcto.
+Primero, escanéalo.
+Ahora, revisa la versión y los huesos del esqueleto.
+Toma los datos de este prototipo y compáralos con los de la versión estándar.
+¡Concuerdan perfectamente! Ahora, revisemos las emociones.
+¡El prototipo muestra las emociones! Hora de probar el comportamiento.
+Muy bien, ¡revisamos todo y coincide a la perfección! Ahora jala la palanca hacia arriba.
+¡Bien! ¡Ahora tiene piel! Dale la caja de ropa. 
+¡Eso es todo! ¿Ves esas luces de ahí arriba? Una se encendió en verde, ¡lo que significa que lo hicimos bien!
+¡Tu turno! Regresaré cuando todas las luces estén en verde. ¡Buena suerte!

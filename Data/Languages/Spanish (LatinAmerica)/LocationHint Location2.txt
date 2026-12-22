@@ -1,0 +1,6 @@
+Revisa los alrededores
+Encuentra los objetos necesarios y colócalos sobre el escáner
+Escanea los objetos e inicia la máquina
+Ve a la caja de fusibles de la entrada
+Encuentra y regresa las baterías faltantes a la máquina
+Inicia la máquina

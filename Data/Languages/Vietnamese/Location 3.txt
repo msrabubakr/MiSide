@@ -1,0 +1,16 @@
+// Quest none
+Không có gì.
+// Quest "First Mita"
+Em là Mita đó à?
+Anh phải làm gì nếu anh muốn quay về?
+Sao anh vào game này được hay vậy?
+// Quest "Kitchen eat"
+Ngôi nhà thật ấm cúng
+Khi nào anh có thể quay về vậy?
+Mọi thứ cứ như một giấc mơ vậy...
+Ánh sáng trắng ngoài cửa sổ là gì thế?
+Có dao rồi thì cần gì lấy kéo nhỉ?
+Chúc ngon miệng!
+// TV
+Nước Ép Mát Lạnh!
+NƯỚC ÉP Mạnh Bá Cháy!!!

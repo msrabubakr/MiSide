@@ -1,0 +1,9 @@
+// Player start
+¿Dónde estoy?
+Este lugar me parece familiar.
+Espera... ¡¿estoy dentro del juego?!
+// Player try open the door
+¿Cerrado?
+// Player in dark
+Está oscuro aquí.
+No puedo ver nada.

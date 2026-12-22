@@ -1,0 +1,19 @@
+// Track names
+Kreker
+Piće sa mehurićima
+Balon
+// Quest none
+Ništa.
+// Quest "Meeting Kind Mita"
+Mogu li da ti verujem?
+Kako sam dospeo ovde?
+Kakvo je ovo mesto?
+Kako si došla ovde?
+Šta si uradila sa prstenom?
+Jesu li prolazi opasni?
+Hoćeš li mi pomoći da pobegnem?
+Pomenula si plan.
+// Quest MitaCap
+Sećaš li se ičega?
+Šta misliš o Miti sa prstenom?
+Da li stalno nosiš tu kapu?

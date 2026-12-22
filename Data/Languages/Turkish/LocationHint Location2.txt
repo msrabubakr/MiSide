@@ -1,0 +1,6 @@
+Etrafa kontrol et.
+Gerekli objeleri bul ve tarayıcıya koy.
+Objeleri tarat ve makineyi çalıştır.
+Kapıdaki elektrik panosuna git.
+Kayıp pilleri bul ve geri makineye tak.
+Makineyi çalıştır.

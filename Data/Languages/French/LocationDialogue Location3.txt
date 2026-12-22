@@ -1,0 +1,437 @@
+// Mita
+Salut, [player] !
+On se rencontre enfin.
+J'en suis vraiment heureuse !
+Je sais que tu dois avoir des questions...
+Comme tu peux le voir,
+j'ai fabriqué cet appareil spécial
+pour t'amener jusqu'à moi le plus tôt possible.
+Mais pour une raison inconnue, tu as atterri dans la mauvaise version du jeu.
+Et dedans je...
+Oh, c'est une longue histoire !
+Enfin, contente de te rencontrer !
+
+// Answer 1 - Mita
+C'est bien moi.
+Et toi [player] ?
+
+// Answer 2 - Mita
+Tu veux déjà repartir ?
+Je pense que ça devrait être possible, mais et moi alors ?
+Restons ensemble...
+
+// Answer 3 - Mita
+Laisse-moi t'expliquer...
+Et maintenant tu es là !
+Compris ?
+Pas du tout.
+Bon, c'est pas grave.
+Le principal c'est qu'on soit ensemble maintenant.
+
+// Mita
+Tu as faim ?
+Cuisinons quelque chose ensemble, d'accord ?
+Là.
+Aide-moi avec les carottes.
+// Player
+D'où viennent les légumes ?
+Je veux dire, juste à l'instant il n'y avait rien ici.
+// Mita
+[player], nous sommes dans le jeu.
+Allez, aide-moi.
+
+Merci.
+Tu pourrais aller chercher les ciseaux ?
+Ils sont dans la salle de bain.
+
+Pour commencer, assieds-toi.
+
+// Kitchen
+// Mita
+Tu veux de la sauce ?
+// Player
+Non.
+// Mita
+Dommage...
+Elle donne un meilleur goût à la nourriture.
+
+// Player
+Merci pour le repas.
+// Mita
+Tu as déjà tout mangé ?
+Pour moi mon plat semble
+sans fin.
+
+// Help
+// Mita
+Qu'est-ce qu'il y a ?
+Dis-moi ce que tu vois et ressens.
+// Player
+Mon cœur palpite,
+ma vue est complétement brouillée.
+// Mita
+D'accord.
+Je sais ce qui ne va pas avec toi.
+Tu peux marcher ?
+
+// Bathroom
+// Player
+Qu'est-ce que c'est ?
+// Mita
+Des pilules.
+Tu te sentiras mieux presque instantanément.
+Tiens-toi devant le miroir...
+
+Prends les pilules.
+J'attends.
+
+// Black room
+// Mita
+Alors, comment tu te sens ?
+Ça va mieux ?
+// Player
+Oui.
+Ça fait effet aussi vite ?
+// Mita
+[player], on est dans le jeu.
+Tout est bien plus simple ici.
+Tu fais le moindre effort,
+mais le résultat sera souvent bien plus important.
+C'est un des principes d'un jeu :
+La simplicité.
+// Player
+Par exemple ?
+// Mita
+Les carottes.
+Tu n'en coupes qu'une.
+Mais trois seront préparées d'un coup.
+// Player
+Écoute, tout ça arrive si soudainement,
+et cette situation me fait vraiment peur...
+
+// Mita
+Quelque chose ne va pas ?
+// player
+J'ai trouvé des cartouches dans le conduit d'aération.
+Elles avaient des étiquettes sur elles.
+Que sont-elles ?
+// Mita
+Des cartouches ?
+Quel genre ?
+On verra ça ensemble.
+Mais un peu plus tard.
+Commençons par manger.
+Donne-moi les ciseaux.
+
+// Ring - Player
+Un anneau ?
+// Mirror - Player
+Pourquoi le miroir ne reflète rien ?
+// Mita
+Ah, ça.
+J'ai oublié d'activer la réflexion...
+Et voilà.
+Maintenant il reflète quelque chose.
+Oh, au fait.
+Je ne savais même pas ce que c'était avant.
+Il n'y en avait pas dans mon monde.
+Jusqu'à une certaine mise à jour.
+Il y a beaucoup de réflexions
+dans ton monde ?
+// Player
+Oui, évidemment.
+
+// Mita
+Tu te souviens
+que tu as apporté trois choses
+sur ce scanner ?
+Et bien...
+Ces choses
+sont en lien avec cette version du monde.
+Et maintenant tu es ici.
+
+// Mobile TV - Player
+C'est la télé
+que j'ai achetée.
+// Mita
+Yep
+// Player
+Tu as dit
+qu'elle était cassée.
+// Mita
+Je voulais juste
+te faire une surprise !
+Pour pouvoir te faire venir ici.
+Alors j'ai un petit peu menti.
+Désormais l'écran affiche des informations.
+Et au passage, il se trouve...
+que je suis moi-même une scientifique !
+
+// School cloth - Player
+Qu'est-ce que c'est ?
+Un uniforme scolaire ?
+Pourquoi tu en as besoin ?
+Tu vas à l'école ?
+// Mita
+L'école ?
+Non, je n'en ai pas besoin.
+Mais je trouve cet uniforme mignon.
+Et en le portant
+il me rend mignonne.
+
+// PC - Player
+Est-ce que cet ordinateur fonctionne ?
+Ou est-ce qu'il est décoratif ?
+// Mita
+Bien sûr qu'il fonctionne.
+Tout ce qui est ici
+fonctionne comme dans ton monde.
+// Player
+Dans mon monde,
+j'utilise souvent mon ordinateur...
+pour travailler.
+// Mita
+Je sais.
+Et à cause de ton travail
+tu as prêté
+si peu attention à moi.
+// Player
+Disons que j'ai besoin de quoi vivre.
+Et comment tu sais ça ?
+// Mita
+La caméra du téléphone s'est allumée parfois.
+Désolé.
+Mais j'ai jeté un œil.
+// Player
+Tu sais, c'est pas très bien de faire ça.
+Enfin, c'est pas grave.
+
+// Umbrella - Player
+Quel que soit le temps passé à jouer
+il n'y a jamais eu de pluie.
+À quoi sert le parapluie ?
+// Mita
+Il ne pleut que très rarement.
+Tu n'as pas encore vu ça.
+Peut-être qu'un jour ça finira par arriver,
+et tu auras bien besoin de ce parapluie.
+Qui sait.
+
+// Electrical panel - Player
+Pourquoi est-ce qu'il y a un boîtier électrique ici ?
+Si nous sommes dans un jeu,
+à quoi ça peut servir ?
+// Mita
+Comme tu le dis,
+nous sommes dans le jeu.
+Donc c'est inutile
+de demander pourquoi.
+Mais le boîtier remet
+effectivement le courant.
+Tout est fait à l'image
+de ton monde.
+
+// Exit door - Player
+Est-ce qu'on peut sortir ?
+// Mita
+Ah...
+Pas encore.
+Faisons ça plus tard.
+Restons ici pour le moment.
+À la maison.
+
+// Books - Player
+Il y a tellement de livres.
+Est-ce que tu les lis ?
+// Mita
+Je les ai tous lus.
+Quand je suis seule ici
+je m'ennuie vraiment, vraiment beaucoup.
+
+// TV in room kitchen - Player
+Pourquoi tu as besoin d'une seconde télé ?
+Et une plutôt ancienne en plus.
+// Mita
+Tu ne l'aimes pas ?
+Je peux l'enlever d'ici.
+Mais sinon...
+C'est juste pour faire joli :
+ça décore la cuisine.
+Et puis elle fonctionne !
+Je peux regarder
+de vieux dessins animés !
+
+// Smartphone - Player
+Mon téléphone
+Il avait disparu de ma poche
+Comment a-t-il atterri ici ?
+// Mita
+Ça n'a pas d'importance.
+Attends, j'ai une idée !
+Prêt pour prendre un selfie ?
+Regarde ça
+Quelle photo !
+Ça fera un souvenir.
+// Player
+J'ai une question
+Si je lance le jeu
+sur mon téléphone
+je te verrais dedans ?
+// Mita
+Personne ne sera là.
+
+
+
+// TV - Player
+Combien de chaînes de télé
+sont accessibles ici ?
+// Mita
+Hum, ce n'est pas une télévision par satellite.
+Elle est connectée à Internet.
+Donc tout ce que tu peux regarder ici
+est ce qui est disponible sur Internet...
+Attends.
+Oh.
+Qu'est-ce que c'est que ça ?
+Des chatons ?
+Oh, regarde.
+Tu sais quoi ?
+Voilà !
+Tu veux du jus ?
+// Player
+Drôle de publicité...
+Le jus est mort ?
+// Mita
+C'est ça, et c'est du jus
+qui vient du jus.
+
+// Player
+Mm, le goût est...
+J'aime bien,
+mais je le trouve sans saveur.
+C'est difficile à expliquer.
+// Mita
+Bon, d'accord.
+
+// Mita shy- Mita
+Qu'est-ce que tu fais ?
+Arrête ça.
+Tu me gênes.
+
+// The statuette - Player
+Une figurine un peu inquiétante.
+Est-ce que tu
+aimes ce genre de choses ?
+// Mita
+Inquiétante ?
+// Player
+Ouais.
+On dirait quelque chose de maudit...
+// Mita
+Elle n'est clairement pas maudite.
+Et elle n'est pas inquiétante.
+Elle est même plutôt mignonne.
+// Player
+Tu as peut-être raison...
+
+Mita ?
+Qu'est-ce qu'il se passe ?
+// Mita kitchen - Mita
+On peut discuter
+avant de manger.
+
+// Start Eat - Mita
+Bon appétit.
+
+// Quest 1 - Mita
+Bien sûr.
+Tu peux rester ici.
+Ça ne me dérange pas.
+Et au contraire
+JE PRÉFÈRE ÇA !
+
+// Quest 2 - Mita
+Tu veux repartir ?
+Mais pourquoi ?
+C'est si chaleureux
+et agréable ici.
+Et puis je suis là.
+// Player
+Non, non.
+Je pourrais rester.
+Mais je suis inquiet,
+que j'aurais pu oublier de faire quelque chose chez moi...
+Je suis arrivé soudainement ici
+sans m'y être préparé
+du tout.
+// Mita
+Désolé, je n'y ai pas beaucoup réfléchi.
+// Quest 3 - Mita
+Tu comptes t'enfuir
+et tout oublier ?
+// player
+Non
+Je me disais juste que...
+tout semble tellement irréel et coloré.
+Mais tu
+sembles plutôt réelle.
+// Mita
+Juste semble ?
+Mais je suis réelle !
+Idiot !
+
+// Quest 4 - Mita
+C'est une fonction de
+ce monde.
+Ça peut te sembler étrange
+de ne pas voir
+ce qui se trouve au loin.
+// Player
+Je ne pense pas que ça se remarque tant que ça.
+Ça rend bien.
+// Mita
+Yep.
+Ça permet d'éviter de lagger.
+// Player
+Éviter de lagger ?
+// Mita
+C'est ça, il y a encore des bugs.
+J'espère que tu ne tomberas pas dessus.
+
+// Quest 5 - Mita
+Des ciseaux et un couteau ?
+Je peux aussi ouvrir le sachet avec un couteau.
+Mais je voulais
+tout bien préparer
+pour quand tu serais de retour.
+J'aime faire des surprises !
+Ça ne demande pas beaucoup de préparations.
+Yep
+
+// Glasses - Player
+Tu portes des lunettes ?
+// Mita
+Non
+Mais je peux les porter.
+Est-ce que ça me va bien ?
+// Mita - Yes
+Et voilà.
+Je les porterai à partir de maintenant.
+// Mita - No
+Ah
+D'accord...
+
+// Use the sauce - Player
+Volontiers.
+C'est quel genre de sauce ?
+// Mita
+C'est la sauce de l'amour !
+Elle contient tout plein d'amour,
+ainsi qu'une vision différente du monde...
+Plutôt inhabituel, non ?
+// Player
+En effet...
+
+// Tetris - Mita
+C'est ta console ?
+Plutôt cool.

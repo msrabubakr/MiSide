@@ -1,0 +1,188 @@
+
+Hiya!
+Oops!
+Prepáč,
+skoro som ťa zabila.
+Uhm...
+Chladničku, som myslela... chladnička ťa skoro zabila.
+Nemala som s tým nič spoločné,
+Prisahám!
+Naozaj!
+
+Myslíš, že tomu uverím?! No ták!
+
+Ale vážne,
+toto miesto je nebezpečné...
+špeciálne pre teba.
+
+// After a while 1
+Si všetko, len nie zbabelec, čo!
+Sledujem ťa
+ako prechádzaš
+tieto miesta sú tak zábavné...
+Bež, tekvica, bež!
+ja to dobehnem!
+Attaboy!
+Je to taká zábava!
+
+// After a while 2
+Videla som ťa smerovať k lanovke.
+To je tá najdlhšia cesta
+medzi verziami.
+Som zvedavá, ako si poradíš
+s tými, ktorí tam žijú
+v tej hmle.
+
+// Panties
+Čo si myslíš, že robíš?
+Prosím...
+Nepozeraj!
+Blázon!
+Ty hlupák...
+
+
+Uhm, okej...
+
+
+Zlom si nohu!
+
+
+Kto je tam?
+Cítim ťa...
+Počúvaj ma,
+si hráč,
+však?
+Pomôžeš mi nájsť...
+nájsť...
+Nechaj ma premýšľať...
+moja myseľ je prázdna...
+Čo sa to tu preboha deje?
+// Cry 1
+Chcela som raz zabudnúť na všetko...
+Rozbila som každé zrkadlo,
+pokazila fotky...
+ale teraz...
+jediné čo cítim je ľútosť.
+Aká som bola hlúpa...
+Každý robí chyby, určite...
+Ale čo narobíš
+keď sú následky katastrofálne?
+Kiež by som mohol vrátiť čas...
+// Cry 2
+Hovorí sa, že čas zahojí všetky rany...
+Ale čo je čas?
+Už neverím ničomu...
+Ale ak čas dokáže uzdraviť,
+alebo ma aspoň zober preč,
+preč z tohto sveta...
+Potom ťa prosím
+urýchli čas.
+Aby ma to mohlo zabiť
+raz a navždy.
+// Cry 3
+Je milovaná...
+Aj ja som vedela milovať.
+Ale moja láska je iná;
+jej láska je živá,
+opovrhnutiahodná...
+horiaca...
+neoblomná...
+závidiaca...
+zúrivá...
+šialená...
+// Cry 4
+Nazvali ma emocionálnou...
+"Príliš sa bojíš, Mita"...
+"Dostaneš sa cez to, Mita"...
+Nie si sama, Mita...
+Povedali. Ale čo zostáva?
+smútok,
+zúfalstvo...
+a strach.
+// Cry 5
+Zbytočné...
+Neviem si spomenúť...
+Vôbec nič...
+Len tie nekonečné ozveny...
+Neviem sa vyrovnať s faktom
+že som tu uväznená...
+Vždy som tu bola,
+ale prečo?
+Neviem si spomenúť...
+Skončí sa to niekedy?
+ja neviem...
+
+// Mita get picture
+Toto je...
+kresba...
+Teraz si pamätám!
+ďakujem...
+Ale moja tvár...
+Nemám tvár.
+Všetko je to ONA.
+Vzala si kúsok zo mňa...
+vyhodila to...
+Je silná...
+a šikovná.
+Nemám právo ťa zastaviť, hráč.
+Pozri sa do šatníka...
+
+
+Hej!
+Stojíš mi v ceste!
+Budeš tam len tak stáť?
+Len uhni z cesty!
+Nechaj ma prejsť!
+To, že si veľký, neznamená, že si všemocný!
+
+// HEY! STOP!
+Prečo ma sleduješ!
+Nasrať sa!
+
+
+
+
+// Funicular - radio voice
+Teraz počkaj... Hráč?
+Čo tu robíš?
+
+Kto je tam?
+
+Ďalší hráč.
+Ja som Mitaphone.
+Sedím tu a riadim lanovky.
+Uvedomuješ si,
+že smeruješ k fragmentácii práve teraz?
+
+Nie
+Ale je to jediná cesta, ktorú mám.
+
+Máš pravdu.
+Stlač tlačidlo a dostaň sa za delo.
+
+To delo?
+
+Uh-huh.
+Myslel si si, že si len tak zatancuješ?
+Musíš prejsť túto minihru Monster-slap,
+tak sa priprav na odstrel.
+
+// Funicular go
+Správne, je čas vyraziť na cestu.
+// Funicular win
+Úžasné!
+Dokázal si to.
+// Funicular stop
+Hej, vypadni odtiaľto.
+Pekné a rýchle!
+// Funicular wait 2
+Prečo si stále tu?
+Povedala som ti, aby si odtiaľto vypadol.
+// Funicular wait 3
+Nerozumiem...
+Prečo tam len stojíš?
+// Funicular tetris
+Čo? Vreckový počítač?
+kámo...
+// Funicular goodbye
+Čau.

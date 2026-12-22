@@ -1,0 +1,58 @@
+Anwendung starten
+
+Anmeldedaten bestätigen
+Falsche Anmeldedaten
+Programme
+Zurück
+
+Virtueller Geräte-Manager
+Servereinheiten-Abrechnung [Version auswählen]
+Haupt-Prozessmonitoring [Version auswählen]
+Grafisches Prozessmonitoring [Version auswählen]
+Quadliner
+Spiel beenden
+
+
+Erweiterte Systemadministration
+Einen Charakter neu starten [Version auswählen]
+Eine Einheit neu starten [Version auswählen]
+Versionsupdate [Version auswählen]
+Geometrie-Neuberechnung [Allgemein]
+
+
+
+
+Sytemwiederherstellung
+Fehlerbehebung [Allgemein]
+Antivirus [Allgemein]
+Befehlskonsole [Allgemein]
+
+
+
+
+High-Level-Funktionen
+Ein Objekt löschen [Version auswählen]
+Kameras anzeigen [Version auswählen]
+Trigger anzeigen [Version auswählen]
+Physik-Engine-Einstellungen [Version auwählen]
+Flash-Laufwerk erhalten
+
+
+
+Low-Level-Funktionen
+Binärcode-Editor [Sonderzugang]
+Einheitenmatrix-Editor [Sonderzugang]
+
+
+
+
+
+Charakterversion angeben
+Charakter-Index angeben
+Neustart ausführen
+Am Hebel ziehen
+Unterprogramm starten
+Neustartprozess im Gange!
+Neustart wird vorbereitet
+Wird neu gestartet…
+Ausführen

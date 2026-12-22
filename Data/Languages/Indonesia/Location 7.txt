@@ -1,0 +1,19 @@
+// Track names
+Cracker
+Minuman bubble
+Balon
+// Quest none
+Bukan apa-apa.
+// Quest "Meeting Kind Mita"
+Haruskah aku percaya padamu?
+Bagaimana aku bisa sampai di sini?
+Tempat apa ini?
+Bagaimana kamu bisa sampai di sini?
+Apa yang kamu lakukan dengan cincin itu?
+Jalan di sana berbahaya nggak?
+Kamu mau bantu aku cabut nggak?
+Tadi kamu bilang ada rencana.
+// Quest MitaCap
+Eh, kamu ingat sesuatu nggak?
+Menurutmu Mita yang bawa cincin itu kayak gimana?
+Apakah kamu selalu memakai topi itu?

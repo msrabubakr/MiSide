@@ -1,0 +1,14 @@
+// Quest none
+Už nic
+// Quest "First"
+Kde jsi byla?
+Jak ses sem dostala?
+Kdo byla ta Mita před chvílí?
+Jak funguje ten prsten?
+Proč mě Šílená Mita potřebuje?
+Je tohle to Jádro?
+// Quest "Second"
+Co se děje?
+Můžeme ho zjistit?
+Co když zaútočíme na Šílenou Mitu?
+Pidi lidi

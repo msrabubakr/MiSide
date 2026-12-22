@@ -1,0 +1,837 @@
+// MitaKind
+Te voilà !
+// Player
+C'est quoi cet endroit ?
+// MitaKind
+Montre-moi l'anneau.
+Hm-m...
+Et voilà !
+Maintenant mettons les choses au clair.
+// If the player did not approach the good Mitya and decided to play a race - MitaKind
+Je suis là à t'attendre, en fait !
+Et toi tu prends ton temps en jouant aux petites voitures ?
+Allez, viens ici.
+// If the player talked to Mita first, and went through the game to the end - MitaKind
+Félicitations pour avoir gagné !
+J'y jouais aussi moi, avant.
+J'essayais de ramasser toutes les pièces et de finir première,
+pour débloquer le succès.
+Bon sang ! C'était dur !
+Ça m'a pris un moment pour m'habituer aux contrôles.
+
+// quest 1 (Should I trust you?) - MitaKind
+Disons qu'au moins je ne suis pas folle,
+contrairement à d'autres...
+Entendons-nous bien, mon cher !
+La plus bienveillante par ici, c'est moi.
+Tu ne comptes quand même pas rester sans rien faire ?
+Elle, c'est une meurtrière. Nous devons l'arrêter. // VO emphasis: ELLE (hard), Devons (soft)
+
+// quest 2 (How did I get here?) - MitaKind
+Tout ça c'est grâce à l'anneau.
+C'est une invention extraordinaire.
+Elle est indispensable pour les joueurs.
+Sans lui, tu n'arriverais jamais là où tu veux aller.
+
+// quest 3 (What is this place?) - MitaKind
+C'est un passage
+entre les versions.
+Ouais, c'est un peu vide par ici...
+Enfin presque ! La légende raconte qu'une des Mita
+n'a pas d'archive pour sa version du monde.
+La maison de cette Mita
+a simplement cessé d'exister...
+Elle est condamnée à errer sans but
+dans ces couloirs.
+La pauvre...
+
+// quest 4 (How did you end up here?) - MitaKind
+Tu sais,
+ça fait un moment qu'on ne s'est pas vu.
+Grâce à toi,
+j'ai pu sortir de cette fichue cellule
+et enfin échapper à l'autre folle.
+Et pour ton information,
+je peux directement voyager d'une version à l'autre.
+Contrairement aux gens comme toi, très cher.
+
+// quest 5 (What did you do with the ring?) - MitaKind
+J'ai changé la route
+pour une autre destination.
+Et j'ai choisi le chemin le plus court
+pour y arriver le plus vite possible.
+Ça fonctionne comme ça : tu ouvres une porte,
+et l'anneau se charge d'ouvrir le passage.
+C'est tout.
+
+// quest 6 (Are the passages dangerous?) - Player
+Depuis que je suis arrivé ici,
+dans ce jeu,
+j'ai vu beaucoup de choses... étranges.
+Et même s'ils semblent être calme,
+j'ai l'impression que ces passages
+sont encore moins sûrs.
+// MitaKind
+Tu as raison, et cet endroit devient
+de plus en plus imprévisible.
+Mais ne t'inquiète pas !
+On a déjà tout prévu !
+Et on prendra le chemin le plus direct.
+C'est rapide et sans danger.
+// Player
+Je croise les doigts.
+On peut y trouver quoi dans ces passages ?
+// MitaKind
+Hmm...
+Des glitches, des bugs, des anomalies...
+Voir des glitches, bugs et anomalies vivants...
+Attends un peu, même des glitches et des bugs très agressifs...
+// Player
+Euh...
+Ah et puis il y a les Mitas hostiles. // MitaKind
+Il y a d'autres Mitas barjos ?! // Player
+// MitaKind
+J'en connais une :
+la Mita Laide...
+Ne crois pas que je lui ai donné ce nom-là !
+C'est plus un démon qu'autre chose.
+Il s'agit d'une très vieille version de Mita.
+Et son principal problème,
+c'est qu'elle cause de terribles glitches...
+Il y a un risque qu'on la croise,
+car c'est la plus proche de la version zéro...
+
+// quest 7 (Will you help me get out?) - MitaKind
+Je ne sais pas concrètement comment faire...
+Mais quoi qu'il en soit,
+le fait est que tu es là.
+Et voilà un autre fait :
+Il ne te reste pas d'autre solution
+que de t'en remettre à la Gentille Mita !
+J'imagine que oui... // Player
+
+// quest 8 (You were talking about some kind of plan...) - MitaKind
+Oui, on doit aller jusqu'au Cœur.
+Quelque chose me dit que c'est là...
+qu'on trouvera la solution à nos problèmes.
+// Player
+Mais pourquoi tu as besoin d'un joueur pour ça ?
+// MitaKind
+Pour une certaine raison
+les Mitas ne peuvent pas entrer dans le Cœur.
+Je ne l'ai vu que depuis l'extérieur.
+Mais les joueurs sont différents des Mitas.
+Je pense qu'avec toi, en tant que joueur,
+ça pourrait marcher !
+Tu veux qu'on discute du plan ?
+Faisons ça. // Player
+Ok. // MitaKind
+Alors...
+Je vais te faire rencontrer
+une Mita super cool !
+Et parce qu'elle a une casquette cool,
+je l'appelle juste...
+Cappie
+On a discuté du plan elle et moi
+au sujet de la Mita Folle.
+Après toi, [player].
+
+// Mitacap
+Salut !
+Tu es mon... nouveau joueur ?
+Quel est ton nom ?
+Je m'appelle...
+// MitaKind
+Attends une minute !
+Tu...
+ne te souviens pas de moi ?
+// Mitacap
+Hein ?
+Et toi, t'es qui ?
+// MitaKind
+Oh non !
+En fait, [player]...
+Je pense qu'elle est passée par ici,
+la Mita Folle...
+Écoute-moi ! // for Mitacap
+Essaie de te souvenir, pour notre bien à tous !
+// Mitacap
+Se souvenir de quoi ?
+Et pourquoi tu me ressembles déjà ?
+// MitaKind
+Ugh, retour à la case départ... // Look on player
+Écoute, [player],
+j'ai bien peur que...
+tout mon plan tombe à l'eau !
+La première étape était d'utiliser le portail,
+ce qui rendrait le voyage cent fois plus simple !
+Mais on ne peut pas le faire sans Cappie.
+Et puis il nous manque des pièces...
+Elle peut être difficile, mais elle comprend vite.
+Alors qu'est-ce qu'on fait ? // Player
+Je... ne sais pas encore... // MitaKind
+Et la Mita Folle, qu'est-ce qu'elle lui a fait ? // Player
+// MitaKind
+Je pense que...
+Elle l'a tuée.
+Tuée ?! // Player
+// MitaKind
+Et comme tu peux le voir,
+une Mita décédée va simplement redémarrer.
+Elle oublie tout ce qui était important,
+remise à zéro comme en sortie d'usine.
+En d'autres termes...
+Notre plan est foutu.
+// Player
+C'est flippant...
+Je suppose que c'est mieux que de disparaître pour toujours.
+Ou c'est encore pire, je ne suis pas sûr.
+Et pour ce qui est des joueurs,
+c'est aussi possible de les tuer et d'effacer leur mémoire ?
+// MitaKind
+C'est possible d'effacer leur mémoire,
+mais seulement s'ils sont déjà dans une cartouche.
+Quant à un joueur qui se ferait tuer...
+je ne sais pas ce qui lui arriverait.
+// Player
+Encore ces cartouches... Et comment je sais
+si je suis dans une cartouche ?
+// MitaKind
+On peut vérifier.
+Viens par ici.
+// MitaKind check - MitaKind
+Tout va bien,
+tu n'es pas dans une cartouche.
+Tu es un joueur "vivant" !
+// Player
+Ouf, bonne nouvelle...
+// MitaKind
+Avec ces ennuis, retour au point de départ.
+Laisse-moi réfléchir...
+Maintenant on doit changer de plan en urgence...
+Hmm...
+Attends...
+Ah, je pense que j'ai une idée !
+Donne-moi l'anneau !
+// MitaKind
+C'est ça.
+Je dois à nouveau changer la route.
+// Player
+Tu as une idée en tête ?
+// MitaKind
+Écoute, très cher,
+tu vas devoir traverser d'autres versions
+jusqu'à atteindre le Cœur.
+Aussi vite que possible ! Compris ?
+// Player
+Alors je suis supposé y arriver seul
+sans aucune aide, c'est ça ?
+// MitaKind
+Je t'aiderais autant que je le peux,
+du moins autant que le permet la situation.
+Je te donnerai la route à suivre, et...
+Laisse moi y réfléchir.
+Ensuite on en discutera.
+Va t'amuser avec Cappie.
+Laisse-moi environ... 10 minutes.
+
+// Ready, player near - MitaKind
+Et voilà,
+j'ai terminé.
+// Ready - MitaKind
+Bien, [player],
+viens par ici.
+// Ring - MitaKind
+Prends-le.
+Malheureusement [player], tu vas en effet
+devoir y aller seul pour le moment,
+parce qu'il me faut une vision globale de ce qu'il se passe.
+Mon plan d'origine était solide...
+Mais maintenant la situation est pire que tout.
+Je dois prendre le temps de réfléchir et comprendre
+où sont passés tous nos préparatifs.
+Je vais essayer de retrouver tout ça.
+On a peut-être encore une chance de réparer la machine.
+Mais il n'y a pas de temps à perdre.
+La Mita Folle connaît cet endroit,
+si on reste plantés là, on est foutus.
+Bonne chance, [player] ! On se revoit bientôt !
+// Player
+Très bien.
+J'essayerai de rester en vie jusqu'à qu'on se revoie...
+
+
+
+
+
+
+
+
+
+
+// Chibi player - ChibiPlayer - [not]
+Pourquoi ?
+Qui suis-je ?
+Je veux rentrer à la maison !
+Comment ?
+Pourquoi ?
+// Player
+Qu'est-ce que...
+
+// LimpingPerson - Player
+Tu es...
+une vraie personne ?
+// Lamping
+Salut !
+T'es nouveau ici ?
+Nouveau ? // Player
+Tu viens du monde réel, non ? // Limping
+// Player
+Oui...
+Qu'est-ce qu'il t'est arrivé ?
+// Limping
+Peu importe dans quel état je suis.
+Je suis là depuis environ un an,
+et je m'en sors plutôt bien !
+Hmm... C'est quoi cet endroit ? // Player
+C'est en quelque sorte un passage entre les versions. // Limping
+Tu sais comment sortir d'ici ? // Player
+// Limping
+Je ne sais pas.
+Et je n'ai jamais voulu partir.
+Je n'en ai pas besoin.
+Mais pourquoi ?
+Ça n'a pas d'importance. Je dois me dépêcher !
+Ma très chère Mita m'attend !
+Je dois aller la trouver...
+À plus !
+Hé, attends ! // Player
+Va t'en ! // Limping
+
+// MitaCap
+J'ai tout entendu !
+Je sais pas ce qu'il s'est passé,
+mais ça à l'air intéressant !
+On dirait bien que
+tu sais déjà qui je suis, hein ?
+Je suis Mita !
+Mais évidemment, pas comme cette autre là.
+Enfin, tu comprends !
+C'est parce que j'ai
+ÇA !
+Une casquette cool !
+Et... BOUM !
+De super gants !
+Et c'est pas tout !
+Une guitare électrique qui déchire !
+Je l'adore tellement !
+Tu veux que je te joue un morceau ?
+
+// MitaCap Guitar Yes - MitaCap
+Ahah !
+Viens ici toi...
+C'est parti !
+Bah, j'aurais dû jouer quelque chose de plus fun.
+Enfin, tant pis !
+// MitaCap Guitar No - MitaCap
+Bon, d'accord.
+
+// Player
+Hé,
+je vois que tu es pleine d'énergie.
+// MitaCap
+ET OUI !
+C'est tout moi ça !
+Bon...
+Viens !
+Allons nous amuser !
+
+// GAME HUMMER ==============
+// Player
+Un gros bouton rouge !
+J'ai juste envie d'appuyer dessus.
+Tu n'es pas contre ?
+// MitaCap
+Tu pourras bientôt appuyer dessus,
+du moins si tu y parviens.
+Commence par t'asseoir !
+// Sit - Player
+D'accord,
+et ensuite ?
+Je peux appuyer ?
+// MitaCap
+Ahahahah !
+J'adore tellement ce jeu !
+Mais il nous manque un objet.
+Il est quelque part dans mon inventaire !
+Attends une minute...
+Oups !
+Euh...
+Enfin tu savais bien...
+que le jeu est pour les plus de 18 ans ?
+// Player
+C'était quoi ça ?
+// MitaCap
+Tu n'as pas compris ?!
+C'est pour faire sortir les souris de leurs trous !
+// Player
+Sérieusement ?
+Je n'ai pas vu de souris par ici.
+// MitaCap
+Hein ? Des souris ?
+Est-ce qu'on peut ignorer ça
+et commencer la partie ?
+// Player
+Non.
+// MitaCap
+Allons bon !
+Tu sais au moins à quoi on joue ?
+
+// How play hammer game
+// MitaCap
+Tu vois ce chiffre ?
+C'est le décompte !
+Lorsqu'il arrive à zéro,
+ça va te dire
+d'appuyer ou pas sur le bouton.
+Si tu n'es pas assez rapide
+ou si tu appuies alors qu'il ne fallait pas,
+je te frappe sur la tête avec un marteau !
+// Player
+Tu vas me frapper ?
+// MitaCap
+T'inquiètes, de toute façon,
+ça se comprend vite en jouant !
+
+// Kick player 1
+Ouille ! // Player
+Pourquoi si fort ? // Player
+Tu as mal ? // MitaCap
+Non. // Player
+Alors continuons ! // MitaCap
+
+// Kick player 2
+Ok. // Player
+Je commence à m'y faire. // Player
+Regarde-moi faire ! // MitaCap
+Tu vas adorer ! // MitaCap
+
+// Kick player 3
+C'est pas mon truc... // Player
+Ah ah ! // MitaCap
+Je suis géniale ! // MitaCap
+Je suis épique ! // MitaCap
+Et surtout, je suis mignonne ! // MitaCap
+
+// Kick MitaCap 1 - MitaCap
+Oh, toi ! // MitaCap
+Très bien. // MitaCap
+J'vais t'botter les fesses ! // MitaCap
+
+// Kick MitaCap 2
+Encore ? // MitaCap
+Ça t'a fait mal ? // Player
+Mais non ! C'est juste un jouet ! // MitaCap
+Et puis t'as gagné. // MitaCap
+
+// Kick MitaCap 3
+Je pense que j'aime bien ce jeu. // Player
+Moi par contre... // MitaCap
+Enfin si, j'aime bien ! // MitaCap
+Et maintenant tu es mon concurrent principal ! // MitaCap
+
+// GameHammer End
+C'est tout ? // Player
+Oui, oui ! // MitaCap
+C'est fini. // MitaCap
+
+// Dance - [not]
+
+
+
+
+// GAME DANCE ==============
+// Player
+C'est un tapis de danse ?
+Il est tout petit...
+
+// MitaCap
+Whou-hou !
+Tu veux danser ?
+Pour commencer,
+choisis une musique !
+// Player
+Prenons celle-là.
+// MitaCap
+Okidoki !
+Laisse-moi commencer !
+Je vais te montrer comment ça marche !
+
+// StopDance 1 - MitaCap
+Fiou !
+Alors,
+tu penses pouvoir battre mon record ?
+Allez courage ! C'est ton tour !
+
+// MitaCap StopDance 2 - MitaCap
+Ahh !
+T'en penses quoi ?
+À toi !
+
+// MitaCap StopDance 3 - MitaCap
+Bim, bam, boum !
+Ok,
+mets le feu au dance floor !
+
+// MitaCap = Lose 1 - MitaCap
+Ah ah !
+C'est qui la meilleure ?
+
+// MitaCap = Lose 2 - MitaCap
+Fiou !
+Seulement trois boutons,
+mais les réflexes d'un grand-père !
+
+// MitaCap = Lose 3 - MitaCap
+Tu devrais peut-être t'asseoir sur le tapis.
+Je parie que tu auras un meilleur score
+en jouant avec les fesses ! Hihi !
+
+// MitaCap = Win 1 - MitaCap
+Incroyable !
+Honnêtement, je ne pensais pas
+que tu y arriverais !
+
+// MitaCap = Win 2 - MitaCap
+J'y crois pas !
+Tu as le rythme dans la peau !
+Beau travail ! Superbe même !
+
+// MitaCap = Win 3 - MitaCap
+Boum !
+Un vrai roi du tapis !
+Quelle performance de haut niveau !
+
+// MitaCap = Draw 1 - MitaCap
+Toi !
+Moi !
+On ne fait qu'un !
+
+// MitaCap = Draw 2 - MitaCap
+Il y a un lien entre nous !
+Un duo parfait !
+
+// MitaCap = Draw 3 - MitaCap
+Juste
+une erreur !
+Et tu aurais perdu.
+
+// MitaCap Next? 1 - MitaCap
+Alors ?
+Encore une fois ?
+
+// MitaCap Next? 2 - MitaCap
+Jamais deux sans trois !
+Prêt à danser ?
+
+// MitaCap Endgame - MitaCap
+Bon, allez !
+Assez pour aujourd'hui !
+
+// ====================================== Just talk
+// Photo - Player
+Ces photos sont vraiment excentriques.
+Tu aimes t'amuser.
+// MitaCap
+Oui, je suis comme ça !
+Je leur ai montré comment être rock'n'roll ! Boum !
+// Player
+Hm... montré à qui ?
+// MitaCap
+C'est vrai ça... c'était qui déjà ?
+Qu'est-ce que ça change ? Je parie qu'ils m'adorent tous !
+
+// CutBoard - Player
+Whoa !
+Il... y en a beaucoup.
+Pourquoi ?
+// MitaCap
+À ton avis ?
+Ça permet de faire plein de choses géniales !
+Comme par exemple...
+couper les carottes !
+Et puis...
+couper les carottes !
+Et après...
+// Player
+J'ai compris, j'ai compris.
+// MitaCap
+Pour tout te dire,
+la planche s'est mise à bu-g-ger ! Quoi que ça veuille dire.
+Et maintenant il y en a plein !
+
+// Book - Player
+Tu les as tous lus, hein ?
+Par ennui.
+// MitaCap
+Beurk, je déteste les livres !
+Je préfère la pratique !
+// Player
+Ça marche aussi.
+Mais sans la théorie...
+// MitaCap
+Boum ! Le mouvement, la motricité, le toucher ! Tu vois l'idée ?
+Les livres ? Bons à rien, tant qu'il y a des choses à faire !
+Et si tu restais avec moi,
+on pourrait faire plein de choses !
+Je n'en doute pas... // Player
+
+// Fruits - Player
+Ces fruits sont réels ?
+Ils ont l'air trop parfaits.
+Ils ne pourissent pas ?
+// MitaCap
+Ohhh, les pommes ?
+Elles n'ont pas le temps de s'abîmer,
+parce que je les mange !
+Et ensuite elles réapparaissent.
+
+// Photo and cat - Player
+Il est mignon le matou.
+// MitaCap
+Ça se mange ?
+// Player
+Hein ?
+Les chats ne se mangent pas !
+// MitaCap
+T'es bête ou quoi !
+Je sais ça !
+J'essayais juste d'insinuer
+que je n'en ai jamais vu !
+Pas pour de vrai en tout cas.
+Seulement sur Internet.
+Ils sont cool, hein ?
+// Player
+Ouais, ils sont cool.
+J'aime les chats.
+
+// MKind with ring - Player
+C'est quoi ça ?
+// MitaKind
+C'est l'interface de l'anneau.
+Je suis en train de changer la route.
+// Player
+Tu ne fais que faire bouger des ronds ?
+// MitaKind
+Écoute, pour toi ce n'est peut-être que des ronds,
+mais pour moi c'est des données.
+// Player
+Tu es sûre que ça ne va pas prendre longtemps ?
+// MitaKind
+Chut ! Si tu ne traînais pas dans mes pattes,
+ça irait plus vite.
+// MitaCap
+Donc, dans ce cas,
+si tu te fais embêter, et embêter, et embêter,
+vous resterez ici plus longtemps ?
+// MitaKind
+Oh, Cappie,
+si seulement je pouvais te faire retrouver la mémoire...
+// Player
+Ça peut durer longtemps comme ça.
+// MitaCap
+Ça serait super !
+// MitaKind
+Pas de temps à perdre !
+On doit se rendre jusqu'au Cœur !
+// MitaCap
+Je peux venir avec vous ?
+// MitaKind
+La réponse est simple.
+// MitaCap
+Non ?
+// MitaKind
+Non.
+
+// PlayerChibi - [not]
+Je suis en retard... très en retard !
+J'ai trop mangé...
+Encore du travail ?
+C'est quel jour demain ?
+Où est mon ordi ?
+Si je ne finis pas à temps, je suis viré !
+Est-ce que j'ai fait une sauvegarde ?
+Personne ne m'aime ?
+Où est-ce qu'on va ?
+Hé !
+Je suis à bout de nerd...
+Je dois travailler plus...
+Tout est tellement grand.
+Où est mon téléphone?
+Oh là là...
+Il s'est passé quoi hier ?
+Cette journée dure une éternité !
+Bonjour ?
+Il y a un lit quelque part ?
+Qu'est-ce que je dois faire ?
+Je ne saurais pas finir à temps...
+C'est quoi le problème ?
+Il y des murs ici ?
+Une petite pause, juste 20 minutes.
+Dormir c'est pour les faibles !
+Une douche puis je file au boulot !
+J'ai faim !
+À mon avis, c'est pas bon.
+
+// Player is gone 1 - MitaKind
+Euh...
+// MitaCap
+Aah ah ah ah !
+// MitaKind
+Ouaip.
+Ça lui prend de partir,
+alors il s'en va.
+// MitaCap
+C'est vraiment bizarre !
+Et rigolo !
+// MitaKind
+Bon allez.
+[player], qu'est-ce que tu fais ?
+
+// Player is gone 2 - MitaKind
+Qu'est-ce que ?
+// MitaCap
+Il est encore parti ?
+// MitaKind
+C'est ça !
+Ça va, c'est pardonnable.
+// MitaCap
+[player], reviens nous voir !
+
+// Don't pay attention - MitaCap
+Il n'a même pas fait attention à moi !
+C'est d'un ennui...
+
+// quest Cap 1 - Player
+C'était quoi votre plan ?
+// MitaCap
+Un plan ?
+Quel plan ?
+// Player
+Ah, c'est vrai.
+Tu ne te souviens de rien.
+// MitaCap
+Vous êtes si drôles !
+Je dois me souvenir de quelque chose !
+Vous me jouez une blague c'est ça ?
+Mais vu vos visages sérieux,
+c'est difficile à dire !
+
+// quest Cap 2 - Player
+Ça te fait quoi
+de voir une réplique exacte de toi-même ?
+Celle avec l'anneau, je veux dire.
+// MitaCap
+Héhé, j'ai failli en faire tout un spectacle !
+Tu sais, par réflexe.
+"Bon Dieu ! Regardez : c'est moi, c'est mon clone !"
+Mais elle semble bien trop sérieuse pour ça.
+Et donc, c'est moi la meilleure !
+Regarde son air grognon...
+// MitaKind
+Je suis juste là.
+J'entends tout ce que vous dites !
+
+// quest Cap 3 - Player
+Il est confortable ce chapeau ?
+Et tes mains ne transpirent pas avec ces gants ?
+Tu ne veux pas les enlever ?
+// MitaCap
+Ah ?
+Tu es un petit plaisantin !
+Tu veux que j'enlève autre chose aussi ?
+// Player
+Je ne plaisantais pas.
+Bon, passons.
+
+// Carrot - MitaCap
+Oula !
+Ça fait beaucoup de carottes !
+Quel drôle de bug !
+Aah hi hi hi !
+
+// DoorExit - MitaCap
+Attends, attends !
+C'est mieux si tu ne vois pas ce qu'il y derrière...
+Gardons ça secret.
+// Player
+Qu'est-ce qu'il y a ?
+// MitaCap
+Un secret doit rester secret,
+sinon c'est plus un secret !
+// Player
+Ehh...
+Pourquoi tant de secrets ?
+
+// Tetris - MitaCap
+Oh waow !
+C'est quoi que t'as là ?
+Une console !?
+Laisse-moi jouer !
+// Player
+Héé !
+// MitaCap
+Comment on joue ?
+// Player
+Tu dois collecter des pièces.
+Et éviter les grenouilles.
+// MitaCap
+Quel ennui !
+Sérieux, tu appelles ça un jeu ?
+
+// Tetris again - MitaCap
+Tu l'as sortie d'où celle-là ?
+Je ne te l'avais pas rendu, pourtant.
+C'est bizarre, hein, dis ?
+
+// TV - MitaCap
+Oh !
+Et voilààà.
+Tu es tombé sur un bug !
+C'est censé lancer une vidéo,
+mais au lieu de ça, ça fait apparaître et disparaître...
+la télé elle-même !
+Plutôt cool, non ?
+
+// Player sit - Player
+Je pense que je vais juste attendre.
+// MitaCap
+Qu'est-ce que tu fais ?
+Allez lève-toi !
+Viens t'amuser un peu !
+
+// Goodbye 1 - MitaKind
+Passe cette porte là-bas.
+Celle qui mène au salon.
+// MitaCap
+Bye bye !
+
+// Goodbye 2 - MitaKind
+Je pense qu'il est temps, [player] !
+Vas-y, n'aie pas peur !
+// MitaCap
+Moi je ne t'aurais jamais
+envoyé là-bas tout seul !
+Alors reste ici avec moi !
+// MitaKind
+Cappie !
+Pas de blague, ok !
+// MitaCap
+Argh !
+
+// Goodbye 3 - MitaKind
+Pourquoi tu restes planté là ?
+Le temps presse !
+// MitaCap
+Salut !
+Oh, je veux dire, bye bye !

@@ -1,0 +1,605 @@
+
+Aku... aku kembali?!
+
+Astaganaga!
+Kamu bikin aku terkejut!
+Waduh,
+save data-ku—tidakkkk!
+Eh, aku tidak mengerti...
+kemana gamenya?
+Kamu merusak rutenya!
+Apa maumu, sih?
+
+Aku butuh versi...
+
+Hah?
+
+Aku harus kembali ke versi yang lama karena suatu alasan.
+
+Maaf saja, ya!
+Tapi aku lagi sibuk
+dan tidak bisa meladeni kamu, bodoh!
+
+Sibuk? Sibuk main, maksudnya?
+
+Ugh, lihat dia!? Menyebalkan banget!
+Kayaknya enggak akan ada kata teman di antara kita, deh.
+
+Makanya dengerin dulu, aku harus pergi ke ruang Core.
+
+Aduduh... gara-gara kamu aku jadi jatuh, kan.
+Kamu, sih!
+Bilang apa tadi, hah?
+
+...Aku harus pergi ke ruang Core dan menghentikan Mita!
+
+Mita?
+Silakan saja!
+Toh aku enggak peduli sama dia!
+Mau itu yang pertama atau yang keseratus, aku enggak peduli!
+
+Tapi kamu kan juga Mita...
+
+Aku Mila.
+
+Mi-Ta? La?
+
+Iya! Mereka semua itu Mita.
+Mita sana, Mita sini, Mita dimana-mana!
+
+Jadi... kamu Mila
+
+Iya, kan aku sudah bilang! Telmi banget sih kamu!
+
+Oh... kalau begitu semoga berhasil, Mila...
+
+Loh, kamu mau kemana?
+Kamu pikir bisa keluar dari sini dengan mudah?
+
+// Player check exit
+Kamu pikir bakal ketemu sesuatu di situ?
+
+Sial!
+Apa-apaan ini?
+
+Memang apa yang kamu harapkan—
+Negeri Ajaib, begitu?
+
+Gimana caranya aku bisa keluar?
+Seharusnya ada jalan keluar dari sini.
+
+Tidak ada jalan keluar.
+
+Kalau begitu, versi berapa ini?
+Kayaknya aku sudah ada di jalur yang benar.
+
+// Glitch kitchen
+Ini punya kamu?
+
+Menjauh!
+Aku enggak tahu itu apa...
+Tapi kayaknya semacam glitch!
+
+Entah kenapa, cincinku bergetar.
+
+Cincin apa?
+Cincin tunangan?
+
+Bukan, ini dikasih sama salah satu Mita dari ribuan Mita lainnya.
+Mita yang mungkin dapat membantuku keluar.
+
+Lantas kamu mau sentuh itu?
+Kalau rumahku sampai meledak, kamu juga akan mati tahu!
+
+// Bathroom - Mila is washing
+Hei!
+KELUAR!
+Enggak lihat apa kamar mandinya lagi dipakai?!
+// The player continues to stand 1
+Ngapain masih berdiri di situ?!
+Keluar!
+// The player continues to stand 2
+Jangan bikin aku marah!
+Keluar sana!
+// The player continues to stand 3
+Kamu tuli atau gimana, sih?
+Aku sedang mandi, tahu!
+
+// Mila came out and swears
+Apa-apaan itu tadi?
+Dasar cabul, enggak punya hati nurani...
+
+Kenapa tiba-tiba masuk ke kamar mandi?
+Kamu kan bisa tunggu
+sampai aku keluar!
+
+Kan bisa saja kamu makan waktu lama.
+Daripada itu, berapa lama lagi kamu akan terus berurusan dengan glitch-glitch ini?
+
+Glitch-glitch?
+Ada lagi?
+
+Iya ada...
+kalau rumahku masih berdiri sih,
+berarti kamu sudah menangani glitch yang ada di dapur itu?
+
+Semacam begitu.
+
+Bagus. Kini kamu aku izinkan
+untuk masuk ke dalam kamar mandi.
+
+Makasih.
+
+// Mila hides under the table
+Mila?
+Kamu ngapain di bawah situ?
+
+Aww!
+Lagi-lagi kamu bikin aku kaget!
+Kali ini apa maumu?
+
+Kamu lihat ada glitch lainnya enggak?
+
+Oh, jadi demi menanyakan itu
+kamu sampai menghentikan aku dari membaca buku?
+Enggak! Aku enggak pernah lihat!
+
+Baiklah, aku cari sendiri deh.
+
+Sebentar,
+ada yang harus kutanyakan...
+Kamu ingin keluar dari sini,
+bukan?
+
+Iya, benar.
+Aku ingin keluar dari game ini.
+
+Kedengarannya mungkin ini agak aneh...
+tapi maukah kamu tetap tinggal dan membaca bersamaku?
+
+Tadi kamu meneriakiku, sekarang kamu minta aku tetap tinggal?
+Untuk membaca buku?
+Aku mau-mau saja sih,
+tapi aku harus terus berpergian.
+
+Ya sudah, deh!
+Pergi saja sana dan cari glitch-mu itu!
+Ini jadi kali kedua aku terluka
+gara-gara kamu!
+// Player saw a glitch
+Ah, ketemu.
+
+// Mila stands with a sword
+Perhatikan nih, ya?
+Sekarang takutlah padaku!
+Lihat apa yang bisa aku lakukan, nih!
+Itulah seberapa bahayanya diriku!
+Kamu bahkan sampai tidak berkedip.
+
+Kamu serius bilang gitu?!
+
+Kenapa?
+Apa tidak cukup meyakinkan?
+
+Tidak terlalu...
+
+Jadi, saat mengatasi glitch-glitch itu,
+kamu sudah lihat semuanya, ya?
+Kamu sudah tahu kan kalau patung emoji batu
+sudah dipotong duluan?
+
+Tidak.
+Hanya saja... kita kan lagi ada di dalam game.
+Di sini, dengan jentikan jari saja, apapun bisa terjadi.
+
+Oh...
+Ish, dasar bodoh!
+Dengan jentikan jari saja?
+Kamu pikir buat apa aku membaca seluruh buku itu?
+Supaya bisa aku selesaikan dengan jentikan jari saja, hah?
+Aku lebih suka melakukannya sendiri,
+persis kayak yang dijelasin di dalam buku.
+
+// Mila is doing push-ups
+Kamu ngapain?
+
+Enggak bisa lihat, hah!?
+
+Iya lihat, tapi kenapa kamu lakuin itu?
+
+Biar jadi cukup kuat buat memukul wajahmu!
+
+Kamu kenapa, sih?
+Aneh banget.
+
+Iya, iya!
+Soal pukulan itu—
+aku enggak serius, kok.
+Dan aku enggak aneh, ya!
+Aku tuh unik!
+Aku ingin jadi sebeda mungkin dari orang lain.
+
+Kamu enggak perlu berusaha sekeras itu.
+Percayalah, kamu sudah cukup berbeda kok.
+
+Aku tahu itu!
+Lihat apa yang bisa kulakukan, nih!
+Lihat, kan?
+Dan sekarang—tanpa tangan!
+
+Aku tahu ini di dalam game,
+tapi ini enggak realistis banget...
+
+Aww!
+Aduhh!
+Hukum fisika taik...
+Begitu kamu bicara soal realistis,
+lantas kemudian,
+boom! Aku malah jadi seperti ini!
+Dan tadi kamu bilang AKU aneh?
+Goblog kamu!
+
+// Last glitch ready - player exit
+Ada jalan.
+Kita berhasil, Mila!
+
+
+Kerja bagus,
+pahlawan!
+
+Oh, astaga!
+
+Eh!
+Maap—aku nggak sengaja.
+
+Enggak apa-apa, Mila. Sekarang aku bisa lanjut pergi.
+
+Begini, aku tahu kamu harus pergi...
+tapi tidak bisakah kamu tinggal
+sebentar lagi saja?
+
+Tidak bisa.
+Mita Cegil bukan tipe orang yang sabar.
+
+Ugh, aku benci dia!
+
+Aku benci dia, benci banget!
+
+Mila, tenang dulu...
+
+Mengapa aku ada di sini, sih?
+Aku enggak ngerti!
+Kenapa aku enggak bisa mengerti?!
+Selain itu, aku enggak akan pernah bisa keluar dari sini!
+
+Aku mengerti kok gimana perasaanmu, Mila.
+Mau aku balik lagi nanti? Setelah selesai?
+Kalau bisa?
+
+Tinggallah di sini saja, Pemain...
+Bersamamu itu menyenangkan, tidak seperti yang aku rasakan saat sedang sendirian...
+Bagaimana kalau nanti kamu gagal?
+
+Tidak mungkin. Ini tinggal sebentar lagi saja, kok.
+// If the player clicks on the computer
+Baru saja aku kembali dari dimensi datar itu,
+dan sekarang... aku ada di sini lagi.
+Aku ingin segera kembali ke dunia nyata...
+
+Ha-ha-ha! :)
+Wah,
+dunia 'nyata', ya?
+Rasanya kayak sebuah legenda urban!
+Karena aku belum pernah melihatnya sendiri.
+
+Menurutku...
+pasti ada jalan kembali.
+
+Pede banget kamu!
+Lucu, deh!
+
+// Ask about books
+Buat apa baca buku?
+Kan ada internet...
+
+Ada banyak novel, sih, di internet.
+Tapi aku lebih suka
+memegang buku fisiknya.
+Hanya dengan
+buku-buku inilah,
+aku bisa mulai mempelajari...
+tentang dunia ini.
+
+// Ask about the paintings
+Foto-foto ini—apakah asli?
+Di versi lainnya,
+juga ada, sih... tapi terlalu kelihatan hebat.
+
+Aku kan MiLa, ingat? Enggak kayak yang lain, ya.
+Dan soal foto-foto itu?
+Itu tuh gambar!
+Mereka emang suka pura-pura menjadi lebih dari diri mereka sendiri.
+Lalu, aku pernah lihat beberapa Mita
+berdiri seperti ini.
+
+Mila?
+Halo?
+// Mila.
+Makanya...
+Aku enggak mau jadi seperti itu.
+Rasanya... menjijikkan!
+
+// Ask about the butterfly painting
+Apa kamu sudah pernah melihat alam?
+Melihat kupu-kupu asli yang seperti itu?
+
+Belum pernah sih,
+tapi aku punya suatu buku yang ada gambarannya.
+Bahkan ada sayap asli yang menempel di buku itu...
+Tapi,
+gambar ini...
+Agak sedikit miring.
+Dan ada nodanya...
+Nah, begini lebih baik.
+
+Apa kamu mau lihat yang aslinya? Pergi jalan-jalan di alam?
+
+Pakai nanya!
+Tentu saja,
+mau banget!
+
+// Make long eye contact 1
+Kenapa lihat-lihat?
+Menjauh sana!
+
+// Make long eye contact 2
+Sudah cukup!
+Hentikan, dong!
+Dasar ngeselin...
+
+// Make long eye contact 3
+Sudah, dong!
+Kenapa menatap terus?
+Aku cewek, lho!
+
+Kamu tahu kata sopan santun enggak?
+Hush!
+
+// Whispers 1
+Kenapa, sih, mereka selalu saja 
+mengirimkan cowok yang enggak tahu apa-apa,
+dan berharap agar aku bersikap baik?
+Ada mini game-nya pula?!
+Udah kayak Tamagotchi konyol!
+
+// Whispers 2
+Dia cuma berkeliaran gitu aja...
+kayak orang idiot.
+
+// Whispers 3
+Hah? Kamu ngomong sesuatu?
+Ugh, musiknya terlalu keras! Bikin aku kesal saja!
+
+// Whispers 4
+Gimana cara kasih tahu ke dia
+kalau aku sibuk?
+Aku enggak mau ditemani...
+Tapi kalau dia beneran pergi gimana? Tunggu, ngapain juga aku harus peduli?
+
+// Whispers 5
+Mama... Papa...
+Kenapa kata-kata itu kedengaran familiar?
+
+// Whispers 6
+Dulu pernah ada salju di sini... tahu alasannya kenapa?
+
+// Whispers 7
+Tiba-tiba muncul begitu, nakutin banget!
+Bagaimana kalau... tidak ada apa-apa di sana?
+
+// Nearby 1
+Di sinilah kita,
+berdiam diri...
+tanpa ngapa-apain...
+Kenapa kita diam di sini saja?
+Enggak bisa berkata-kata?
+Atau,
+kamu cuma enggak tahu harus bilang apa?
+
+// Nearby 2
+Aku benci banget sama wortel!
+Pokoknya aku musuhan sama wortel!
+Kamu tahu enggak apa yang dilakukan benda itu
+pada gadis cantik berkulit putih seputih putri salju?
+
+// Nearby 3
+Meski buku tidak terlalu membantu, tapi jika aku beruntung,
+mungkin aku bisa selesaikan masalah ini...
+Wortel yang muncul tak ada habisnya
+di belakangku ini,
+membuatku ngeri!
+
+// Nearby 4
+Aku enggak suka orang nyentrik!
+Kayak pecinta wortel lah, pecinta kucing lah...
+Dan kamu, kamu malah mengumpulkan glitch.
+Kamu itu orang teraneh yang pernah aku temui!
+
+// Nearby 5
+Mau tahu enggak apa yang paling suka aku lakukan?
+...Umm, tapi agak malu sih ngomongnya.
+
+// Nearby 6
+Mereka bilang melawan
+sifat diri sendiri adalah sebuah TANTANGAN.
+Saat ini aku sedang mendisiplinkan diri,
+tapi rasanya pengen banget duduk 
+dan ngadain pesta teh bareng kamu!
+
+// Nearby 7
+Meski pakai kacamata pun,
+aku enggak bisa lihat ke dalam lapisan tekadmu
+yang aneh dan tertutup itu.
+
+// Nearby 8
+Aku pernah membaca bahwa takdir itu seperti semacam naskah
+yang akan menjelaskan
+bagaimana kamu menghabiskan harimu.
+Haduh! Siapa yang menulis itu?
+Bukan kamu, kan?
+
+// Nearby 9
+Aku bisa tahan sama orang idiot, tapi kalau yang gila?
+Aku benci mereka.
+
+// Nearby 10
+Beberapa Mita
+ada yang sebenarnya cukup imut...
+Aku ingin kenalan lebih jauh,
+meskipun mereka cuma klon dari klon dari klon seseorang.
+
+// Nearby 11
+Ada satu Mita yang sedikit berbeda, sih.
+Tapi memang ada yang salah dengan dirinya.
+
+// Nearby 12
+Aku enggak suka ponytail!
+Kalau bisa, ingin aku potong aja!
+Model ponytail itu memalukan!
+Kamu paham kan—rasanya seperti dibotakin!
+
+// Nearby 13
+Bagaimana kalau tidak ada apa-apa di balik pintu itu?
+Lalu rumah ini, kamu dan juga aku—apa
+keberadaan kita tidak ada alasannya?
+Jadi kenapa kamu seyakin itu?
+Pernah dengar hipotesis lima menit tidak?
+
+
+
+// Last glitch ready - player exit
+Lorong ini seram banget...
+Kamu beneran mau pergi ke sana?
+
+Iya.
+
+// FaceStone
+Oh, mirip emoji batu yang viral.
+Untuk apa kamu memerlukan ini?
+
+Kamu akan mengetahuinya
+nanti, kok.
+Dan kenapa kamu selalu tiru ekspresi dia?
+Biasa saja, dong, ekspresinya.
+
+Uh...
+oke.
+
+// Katana
+Itu mainan katana?
+
+Sembarangan, BUKAN YA!
+Satu kali tebas dari pedang ini,
+kamu bisa terluka.
+Aku ini ahli pedang, beda sama kamu ya!
+Mending kamu berhati-hati,
+kalau enggak mau lihat jarimu terpotong.
+
+// Mirror
+Cermin...
+dan tidak ada pantulan?
+
+Kamu
+kelihatan enggak puas banget.
+Aku sudah membaca tentang pantulan
+di berbagai buku, kok!
+Tapi di versiku ini, aku enggak bisa mewujudkannya.
+Sama sekali enggak bisa, mengerti?
+
+// Switch light
+Benda ini enggak berfungsi.
+Lampu di sini nyala dan mati sendiri...
+seperti sudah ada yang atur!
+Tapi!
+Entah kenapa, saklar di kamar mandi
+benar-benar berfungsi.
+Aneh banget.
+// Switch light off
+Masih terang tuh di sini?
+
+// Little carrot
+Wortel?
+Tunggu, kemana perginya?
+
+Ugh, aku muak dengan wortel!
+Rasanya seperti ia hidup!
+Setiap kali aku lihat,
+ia berpindah ke tempat lain.
+
+// Little carrot
+Oh, itu wortel tadi...
+lagi-lagi pergi!
+Apa enggak ada yang bisa kita lakukan soal itu?
+
+Enggak.
+Percaya deh,
+aku udah coba!
+Abaikan saja. Kayaknya ini
+semacam lelucon kosmik.
+
+// Tetris
+Hei!
+Apa bagimu aku ini semacam lelucon?
+// Tetris
+Enggak akan aku kembalikan.
+Enggak, enggak akan pernah!
+
+// Soap.
+Jadi, apa ini... beneran sabun asli?
+Atau sekedar dekorasi saja?
+
+Serius kamu masih nanya?
+Kebanyakan hal yang ada di sini itu 
+benar-benar berfungsi seperti aslinya!
+
+// BagWall
+Mau kemana kamu!?
+
+Apa aku bisa aku lewat sini?
+
+Oh, kamu menemukan bug baru atau semacamnya?
+Apa ini?
+
+Sepertinya ini...
+bukan apa-apa.
+
+Ah, balik lagi.
+
+// Quest 1 Glasses
+Kamu rabun, ya?
+Kenapa pakai kacamata?
+
+Apa—enggak suka?
+Ini tuh namanya bergaya!
+Dan makasih sudah khawatir, tapi mataku aman-aman saja, kok.
+
+// Quest 2 Name miLa
+Mi-La?
+Kenapa bukan...
+Mi-Ka?
+Atau Mi-Sa?
+
+Aku Mila. Titik. Masalah buat kamu?
+
+Oh... enggak, kok.
+
+// Quest 3 Evening
+Aku suka malam hari.
+Kapan malam akan tiba?
+
+Malam?
+Ugh, mulai lagi, deh.
+Aku jadi teringat kembali, kan...
+soal hari-hari yang tiada akhirnya ini,
+yang berulang secara tidak masuk akal.
+Haduh...

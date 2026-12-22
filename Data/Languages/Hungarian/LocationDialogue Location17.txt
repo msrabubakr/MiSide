@@ -1,0 +1,161 @@
+﻿// Player thinks + Make coffee
+Segítség kellene.
+Remélem az itteni Mita ártalmatlan.
+
+Egyáltalán mit művelek...?
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, ébresztő!
+Mita!
+
+Ébresztő, hétalvó!
+Segíts nekem!
+
+Ki vaaaaaaagy?
+
+Segíts a kapcsolókkal.
+
+Milyen kapcsolókkal?
+Én csak aludni akarok...
+csinálj kávét...
+
+De nincs messze a kávéfőző...
+Mita?
+Mitaaa!
+
+
+
+// Player gives away the coffee
+Mita,
+ezt neked hoztam.
+
+
+
+// MitaDreamer exercise
+Szóval...
+kapcsolók?
+
+Igen!
+
+Honnan tudsz a kapcsolókról?
+Miket kérdezek...
+Biztos sok mindenről tudsz,
+hogyha már idáig eljutottál...
+
+Egy pillanat,
+le kell ülnöm...
+
+Folytathatod...
+
+Nem értek igazán én se semmit,
+de a gyűrű mondja, hogy oda kell mennem,
+így odamegyek.
+
+Nálad van a gyűrűje?
+Akkor már értem,
+hogy kerülsz ide...
+
+Így igaz.
+Na, akkor kérlek,
+segítenél már a kapcsolókkal?
+
+Persze...
+Igen...
+Kapcsolók...
+
+
+Mita, ébredj...
+Kelj fel.
+
+Ó?
+Persze...
+Menjünk...
+
+
+// MitaDreamer fall
+Ébredj!
+Majd utána aludhatsz.
+
+// MitaDreamer again sleep
+Ébresztő.
+Már majdnem ott vagyunk.
+
+
+// Switches
+Rendben,
+készen állok...
+
+Én is.
+
+Akkor
+háromig
+számolok,
+és egyszerre meghúzzuk a kart.
+Rendicsek?
+
+Csak el ne aludj.
+Mehet.
+
+
+három...
+kettő...
+Egy...
+
+// Player lose 1
+Nem húztad meg...
+Jó,
+próbáljuk újra...
+
+// Player lose 2
+Most komolyan?
+Kérlek...
+Mindjárt el...
+Mindjárt elalszok...
+
+// Player lose 3
+Mindjárt elalszok itt helyben...
+
+
+
+Szép munka!
+Köszönöm, Mita.
+
+Semmiség...
+
+
+Olyan...
+lassan...
+nyílik...
+
+
+Megyek csicsikálni...
+
+// Why kitchen?
+Miért vagyunk a konyhában?
+A te hibád, ha a hideg padlóra
+esek össze...
+
+// Why bathroom?
+Nem értelek...
+a fürdőszobában van a kapcsoló?
+
+// Put button
+Nem történt semmi.
+Akkor mire jó ez a gomb?
+
+// Cofee
+Kell még kávé?
+Csak nehogy elaludj.
+
+Mi?
+Neeeem...
+Undorító ez a kávé...
+Minden a legnagyobb rendben...
+
+// Button
+Mita? Nem csinál semmit a gomb... Mit tegyek?
+Mita?

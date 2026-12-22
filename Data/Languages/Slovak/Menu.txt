@@ -1,0 +1,165 @@
+Nová hra
+Pokračovať
+Hlavné menu
+Odísť
+Nastavenia
+Achievementy
+Kredity
+Naspäť
+Načítať
+Jazyk
+Načítavanie...
+Grafika
+Zvuky
+Klávesnica a myš
+Ovládač
+Rozlíšenie
+Režim v okne
+Grafické efekty
+Efekty farby
+Mäkké tiene
+Rozmazanie
+Oslnenie
+Anti-aliasing
+Tiene
+Svetová kvalita zobrazenia
+Programovanie
+Animácie
+Zvukové efekty
+Hudba
+Častice
+Textúry
+3D modely (98%)
+Skripty
+Reset
+Dopredu
+Naspäť
+Vľavo
+Vpravo
+Interakcia
+Citlivosť myšky
+Chceš naozaj odísť?
+Áno
+Nie
+Naspäť do hlavného menu
+Hladké otáčky
+Nastavenia hry
+Štýl tieňa
+Oblečenie
+Rozhranie
+3D modely (2%)
+Hlasitosť hlasu
+Pauza
+Menu
+Gratulujeme! Dokončil si hru!
+Tvoj čas:
+Titulky
+Jas
+Vertikálna synchronizácia
+Uložené
+Postavy
+Postavy - Mity
+Postavy - Kazety
+Kazety
+Mity
+Začni odznova
+Si si istý, že chceš úplne vymazať celý svoj pokrok a začať od nuly?
+Kompilácia tieňov, odhadovaná doba čakania: 2 hodiny.
+2-hodinová kompilácia?! To je falošné! Preskočili sme pre teba front!
+Vytvorenie realistického sledovania tieňov – odhadom to bude trvať 10 minút.
+Len si robíme srandu, my tu tie luxusné veci nepoužívame.
+Umm...
+Och, sme pripravení!
+Hojdať sa pri chôdzi
+Ukázať rady
+Hlas hráča
+Discord
+Pridaný profil postavy
+Uhol kamery
+Hlas
+Vypnuté
+Ukázať ruku naťahujúcu sa k dverám
+Animácia
+Povoliť hlas prehrávača
+Mita
+Krátkovlasá Mita
+Milá Mita
+Cappie Mita
+Maličká Mita
+Ospalá Mita
+2D Mita
+Mila
+Strašidelná Mita
+Jadrová Mita
+Prízračná Mita
+Chibi Mita
+Dummy Mita
+
+
+
+// Name load location
+Som v hre?
+Konečne spolu
+Veci sa stávajú zvláštne
+Suterén
+Za svetom
+Slučka
+Mini Mita
+Figuríny a zabudnuté hádanky
+Chce len spať
+Romány
+Čítanie kníh, ničenie závad
+Utekaj a schovaj sa!
+Stará verzia
+Buď úprimný
+Reštart
+Cappie
+Prízračná Mita
+Skutočný svet
+Opusti jadro!
+Hráč 1
+Hráč 2
+Hráč 3
+Hráč 4
+Hráč 5
+Hráč 6
+Hráč 7
+Hráč 8
+Hráč 9
+Hráč 10
+
+Pokojný mód
+Tento režim je stále vo vývoji! Je taký rozsiahly, že ho vývojári ešte nestihli dokončiť. Ale neboj sa – sľúbili, že bude čoskoro súčasťou veľkej aktualizácie. A pozri sa na seba, už dopredu tým, že odomkneš prístup! Teraz už ostáva len čakať...
+Takže, čo je pokojný mód? Je to tvoja šanca znovu sa spojiť s Mitou úplne iným spôsobom! Bude šťastná, že bude s tebou tráviť viac času, od rána do večera, vo svete prekypujúcom zábavou a prekvapeniami. Očakávajte srdečné rozhovory jeden na jedného, ​​zdieľanie sušienok, hranie hier a množstvo veselých spoločných chvíľ.
+
+
+Cenzúra
+Špeciálne poďakovanie:
+Ikona úspechu: Iceсloud
+Fotografia: Nineko Hori
+Prekladateľ
+Preklad textu hry do iného jazyka.
+Vydavateľský partner
+Herný marketing
+Tester
+Hral a našiel všetky druhy chýb.
+Tento jazykový preklad vytvorili nadšenci z komunity fanúšikov a pridali ho do hry na ich žiadosť.
+POZOR! Táto hra obsahuje strach zo skokov, náhle ostré zvuky a občasné blikanie obrazovky. Hráčom s fotosenzitívnou epilepsiou, srdcovými ochoreniami alebo podobnými zdravotnými problémami sa odporúča, aby boli opatrní.
+Pokojný mód je teraz k dispozícii!
+
+Režim fotografie
+Režim fotografie: Všetky obmedzenia boli odstránené. Majte na pamäti, že môžete vidieť veci, ku ktorým by ste nemali mať prístup.
+Ukončiť režim fotografie
+Skryť rozhranie
+Podržaním posunieš fotoaparát
+Rýchly pohyb
+Plynulý pohyb
+Rýchlosť
+Účinky
+Ovládaj čas v hre
+Jas
+Kontrast
+Vineta
+Urob snímku obrazovky!
+Prejdi do priečinka snímky obrazovky
+Uhol kamery

@@ -1,0 +1,14 @@
+// Quest none
+Never mind.
+// Quest "First"
+What were you doing this whole time?
+How did you get here?
+Who was that Mita just now?
+The ring...
+What does Crazy Mita want from me?
+Is this the Core?
+// Quest "Second"
+What's wrong?
+Is there a way to work out the index?
+What if we attack Crazy Mita?
+About the mini-people...

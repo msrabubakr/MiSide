@@ -1,0 +1,16 @@
+// Quest none
+Ništa.
+// Quest "First Mita"
+Jesi li ti Mita?
+Šta kad budem hteo da se vratim?
+Kako sam završio u igri?
+// Quest "Kitchen eat"
+Kuća ti je baš prijatna.
+Kada mogu da se vratim kući?
+Ovo je kao san…
+Zašto kroz prozore sija bela svetlost?
+Zašto koristiš makaze kad imaš nož?
+Prijatno!
+// TV
+Kul sokić!
+Jak SOKIĆ!!!

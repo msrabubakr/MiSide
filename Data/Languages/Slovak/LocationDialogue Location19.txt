@@ -1,0 +1,605 @@
+
+Ja... som späť!?
+
+Bože môj!
+Vystrašil si ma!
+Oh, človeče,
+Moja záchrana - oh, nie!
+Nechápem to...
+kde je hra?
+Zničil si cestu!
+čo chceš?
+
+Potrebujem verziu...
+
+Čo?
+
+Musím sa nejako vrátiť k starej verzii.
+
+Počúvaj!
+Som príliš zaneprázdnená
+zabávať takého debila!
+
+A čo to je? Hry?
+
+Pozrite sa na neho, aký hlupák!
+Medzi nami nebude žiadne priateľstvo!
+
+Počuj, potrebujem sa dostať do Jadra.
+
+Je to tvoja chyba, že som sa zranila.
+Sakra.
+Čo?
+
+...musím sa dostať do Jadra a zastaviť Mitu!
+
+Mitu?
+Pokračuj!
+Nezáleží mi na nej!
+Nie prvá, nie stá!
+
+Ale ty si tiež Mita...
+
+Ja som Mila.
+
+Mi-Ta? La?
+
+Áno! Všetci sú Mita na Mite,
+Mita sem, Mita tam, Mity všade!
+
+Takže... ty si Mila
+
+Áno, povedala som ti! Aký pomalý môžeš byť?
+
+Tak teda veľa šťastia Mila...
+
+Kam ideš?
+Myslíš, že odtiaľto môžeš len tak odísť?
+
+// Koniec kontroly prehrávača
+Myslel si si, že tam niečo nájdeš?
+
+Do pekla!
+Čo je to?
+
+Čo si čakal?
+Krajinu zázrakov?
+
+Ako sa dostanem von?
+Vraj je tu cesta von.
+
+Niet cesty von.
+
+Tak čo je toto za verziu?
+Myslím, že som na dobrej ceste.
+
+// Závada v kuchyni
+To je tvoje?
+
+Počkaj!
+Neviem čo to je...
+Nejaká chyba!
+
+Môj prsteň sa z nejakého dôvodu trasie.
+
+Aký druh prsteňa?
+Zásnubný prsteň?
+
+Nie, dala mi to jedna z Mít, jedna z tisícok z nich.
+Tá, ktorá by ma mohla dostať von.
+
+A ty sa ho dotkneš?
+Vedz, že ak môj dom vybuchne, zabijem ťa!
+
+// Kúpeľňa - Mila umýva
+Hej!
+Vypadni!
+Nevidíš, že kúpeľňa je obsadená?!
+// Prehrávač zostáva stáť 1
+Prečo tam stále stojíš?!
+Vypadni!
+// Prehrávač zostáva stáť 2
+Nehnevaj ma!
+Vypadni odtiaľto!
+// Prehrávač zostáva stáť 3
+Si hluchý alebo čo?
+Idem sa osprchovať!
+
+// Mila vyšla von a nadáva
+Čo to bolo?
+Žiadna hanba, žiadne svedomie...
+
+Prečo si zrazu vošla do kúpeľne?
+Mohla si počkať
+kým som nebol vonku!
+
+Nevedela som, ako dlho ti to bude trvať.
+Ako dlho sa ešte budeš trápiť s týmito chybami?
+
+Chybami?
+Je ich viac?
+
+Áno...
+no, ak môj dom stále stojí,
+Predpokladám, že si vyriešil chybu v kuchyni?
+
+Nejako som to urobil.
+
+Dobre. Teraz máš moje povolenie
+ísť do kúpeľne.
+
+Ďakujem.
+
+// Mila sa schová pod stôl
+Mila?
+Čo tam robíš?
+
+Au!
+Opäť si ma vystrašil!
+Čo chceš?
+
+Videla si ešte nejaké chyby?
+
+Oh, takže tvoje problémy by mali
+byť výhovorkou, ktorá mi zabráni dokončiť moju knihu?
+Nie!
+
+Dobre, budem to hľadať sám.
+
+Vydrž,
+musím sa spýtať...
+chceš ujsť z tohto miesta,
+však?
+
+Presne tak.
+Chcem vypadnúť z tejto hry.
+
+Toto môže znieť zvláštne...
+ale nezostaneš si čítaš so mnou?
+
+Najprv na mňa kričíš, teraz ma žiadaš, aby som zostal?
+Čítať knihy?
+Možno by som,
+ale musím ísť ďalej.
+
+Dobre!
+Pokračuj a hľadaj svoje chyby...
+To je druhýkrát, čo som si ublížila
+kvôli tebe!
+// Hráč videl chybu
+Aha, našiel som to.
+
+// Mila stojí s mečom
+Pozeráš sa?
+Boj sa ma!
+Pozri, čo dokážem!
+Až taká som nebezpečná!
+A predsa... ani si nemihol.
+
+To myslíš vážne?!
+
+Čo sa deje?
+Nebolo to dostatočne presvedčivé?
+
+Naozaj nie...
+
+Takže pri riešení týchto problémov si videl všetko,
+však?
+Už si vedel
+kameň bol predrezaný?
+
+Nie
+Len... sme v hre.
+Tu je pre vás všetko možné lusknutím prstov.
+
+oh,
+ty idiot!
+Lusknutie prstami, čo?
+Čo si myslíš, že som čítala všetky tie knihy?
+Aby som mohla lusknúť prstami a skončila som?
+Radšej všetko urobím sama,
+presne tak, ako to opisujú knihy.
+
+// Mila robí kliky
+Čo to robíš?
+
+Nevidíš!?
+
+Áno, ale prečo to robíš?
+
+Aby som ti nakopla zadok!
+
+Čo ti je?
+Správaš sa divne.
+
+Dobre!
+O dierovaní.
+Nemyslela som to vážne.
+A nie som divná!
+Som jedinečná!
+Chcem sa čo najviac odlišovať od všetkých ostatných.
+
+Nemusíš sa tak veľmi snažiť.
+Ver mi, už si úplne iná.
+
+Ja viem!
+Pozri, čo dokážem!
+Vidíš to?
+A teraz, žiadne ruky!
+
+Viem, že je to hra,
+ale toto je smiešne nereálne...
+
+Au!
+Ach!
+Hlúpa fyzika...
+Hovoríš o realizme,
+a potom,
+bum! Toto sa stáva!
+A ty ma voláš divnou?
+Ty panáčik!
+
+// Pripravená posledná chyba - ukončenie prehrávača
+Tu je priechod.
+Dokázali sme to, Mila!
+
+
+Výborne,
+hrdina!
+
+Au!
+
+Oh!
+Prepáč, nechcela som.
+
+To je v poriadku, Mila. Teraz môžem ísť ďalej.
+
+Pozri, viem, že musíš ísť...
+ale nemôžeš tu zostať
+len trochu dlhšie?
+
+už sa neviem dočkať.
+Šialená Mita nie je práve typ pacienta.
+
+Uf, nenávidím ju!
+
+Nenávidím ju, nenávidím ju!
+
+Mila, počúvaj...
+
+Prečo som vôbec tu?
+Nerozumiem!
+A nechápem, prečo nerozumiem!
+A nikdy sa odtiaľto nedostanem!
+
+Chápem, ako sa cítiš, Mila.
+Chceš, aby som sa vrátil? potom?
+Ak môžem?
+
+Zostaň tu, Hráč...
+Si zábavný, nie ako byť samou...
+Čo ak sa ti to nepodarí?
+
+Podarí. Je to len trochu dlhšie.
+// Ak prehrávač klikne na počítač
+Práve som sa vrátil z tej plochej dimenzie,
+a teraz... sme tu znova.
+Už sa neviem dočkať, kedy sa vrátim do reálneho sveta...
+
+Ha-ha-ha!
+oh,
+"skutočný" svet, však?
+Ako mestská legenda!
+Sama som to nikdy nevidela.
+
+myslím...
+musí byť cesta späť.
+
+Nie si si istý!
+Aký vtip!
+
+// Opýtajte sa na knihy
+Prečo vôbec čítaš knihy?
+Je tu internet...
+
+Internet? Je to plné klamstiev!
+A najradšej by som si ľahla na posteľ
+v rukách držím skutočnú knihu.
+Je to len cez nich
+že viem
+oveľa viac o
+tomto svete.
+
+// Opýtajte sa na obrazy
+Tieto obrázky – sú skutočné?
+V iných verziách,
+áno, existujú... ale sú až príliš intenzívne.
+
+Ja som MiLa, rozumieš? Nie ako zvyšok.
+A toto sú fotky?
+Sú to kresby!
+Prečo predstierať, že sú viac, ako sú.
+Vieš, raz som videl veľa Mít.
+Všetci stáli takto.
+
+Mila?
+Halooo?
+// Mila.
+Po tom všetkom...
+Nechcem byť taká.
+Je to... nechutné!
+
+// Opýtajte sa na maľbu motýľa
+Videla si prírodu?
+Takéto skutočné motýle?
+
+Nie,
+ale niekde tu mám knihu.
+Má v sebe vylisované aj malé krídelká...
+Tento obraz,
+hoci...
+je to trochu pokrivené.
+A je tam škvrna...
+Ach, to je lepšie.
+
+Chcela by si vidieť skutočnú vec? Ísť na prechádzku do prírody?
+
+Taká hlúpa otázka!
+samozrejme,
+išla by som!
+
+// Nadviažte dlhý očný kontakt 1
+Prečo čumíš?
+Nepozeraj sa na mňa!
+
+// Nadviažte dlhý očný kontakt 2
+Dosť!
+Prestaň už!
+Figurína...
+
+// Nadviažte dlhý očný kontakt 3
+No ták!
+Čo je s tým pozeraním?
+Som dáma, vieš!
+
+Počul si už o mravoch?
+Šup!
+
+// Šepká 1
+Prečo ma vždy posielajú
+niektorí bezradní chlapci,
+a očakávaš, že budem hrať pekne?
+A dokonca si s nimi zahraj minihry...
+Hlúpe Tamagoči!
+
+// Šepká 2
+Len sa potuluje...
+Aký hlupák.
+
+// Šepká 3
+Povedal si niečo?
+Táto hudba na pozadí ma privádza do šialenstva!
+
+// Šepká 4
+Ako mu to poviem
+Som zaneprázdnená?
+Nechcem spoločnosť...
+Čo ak odíde? Počkať, prečo ma to vôbec zaujíma?
+
+// Šepká 5
+'Mami'... 'Otec'...
+Prečo tie slová poznám? Čo znamenajú?
+
+// Šepká 6
+Raz tu napadol sneh... Nevieš prečo?
+
+// Šepká 7
+Objaví sa len tak z ničoho nič! Strašidelné.
+Čo ak... tam nič nie je?
+
+// V blízkosti 1
+Tu sme,
+stojíme okolo...
+v tichosti...
+prečo mlčíš?
+Mačka dostala tvoj jazyk?
+alebo
+len nevieš čo povedať?
+
+// V blízkosti 2
+Prisahám na mrkvu!
+Vážne, vyhlásenie vojny.
+Vieš, čo to robí s dievčaťom
+dokonalou, snehobielou pleťou?
+
+// V blízkosti 3
+Knihy s tým veľmi nepomáhajú, ale ak budem mať šťastie,
+možno sa konečne dostanem k podstate...
+Tieto nekonečné mrkvy sa objavujú
+za mnou a dávajú mi
+hrôzu!
+
+// V blízkosti 4
+Nemám rada fetišistov!
+Milovníci mrkvy, milovníci mačiek...
+A tu si, zbieraš chyby.
+Úprimne, si ten najčudnejší človek, akého som kedy stretla!
+
+// V blízkosti 5
+Chceš vedieť, čo by som najradšej robila?
+...No, to je trochu trápne povedať.
+
+// V blízkosti 6
+Hovorí sa, že bojujú
+vaša povaha je VÝZVA.
+Ja pracujem na disciplíne, ale ty
+neviem ako ma svrbia ruky
+sadni si a urob si čajový večierok so mnou!
+
+// V blízkosti 7
+Aj s okuliarmi,
+Nevidím cez vrstvy tvojho zvláštneho,
+odhodlaniu.
+
+// V blízkosti 8
+Čítala som, že osud je ako nejaký scenár
+že dokonca vysvetlí
+ako stráviš deň.
+Ha! Kto napísal tú kravinu?
+Bol si to ty?
+
+// V blízkosti 9
+Hlupákov znesiem, ale bláznivých?
+Nenávidím ich.
+
+// Blízko 10
+Niektoré z Mít
+sú vlastne milé...
+Chcela by som ich lepšie spoznať
+Aj keď sú to len klony klonov.
+
+// V blízkosti 11
+Ale je tu jeden, ktorý je trochu iný.
+Má však uvoľnenú skrutku.
+
+// V blízkosti 12
+Žiadne chvosty!
+Odrezala by som ich, keby som mohla!
+Sú trápni!
+Vieš, čo tým myslím, oholiť si hlavu!
+
+// Blízko 13
+Čo ak za tými dverami jednoducho nič nie je?
+A tento dom, ty a ja – existujeme
+z nejakého nevysvetliteľného dôvodu?
+Tak prečo si si taký istý?
+Počul si už o päťminútovej hypotéze?
+
+
+
+// Pripravená posledná chyba - ukončenie prehrávača
+Aká strašidelná chodba...
+Naozaj tam ideš?
+
+Áno.
+
+// FaceStone
+Ach, "premyslený" pán.
+Načo ho potrebuješ?
+
+To sa dozvieš
+už čoskoro.
+A prečo si z neho vždy robíš taký dojem?
+Uvoľnite sa trochu.
+
+Uh...
+dobre.
+
+// Katana
+Je to hračka katana?
+
+NIE JE to hračka katana!
+Jeden dotyk tejto čepele
+a budeš krvácať.
+Na rozdiel od teba som zručná šermiarka!
+Radšej sa o seba staraj,
+nechcela by som ťa vidieť odrezať si prsty.
+
+// Zrkadlo
+Zrkadlo...
+a bez odrazu?
+
+Ty
+vyzeráš tak nespokojne.
+Pozri, čítala som všetko o odrazoch
+v knihách!
+Ale v mojej verzii,
+Nemôžem ich vyrobiť, dobre?
+
+// Prepnúť svetlo
+Táto vec nefunguje.
+Svetlá sa tu zapínajú a vypínajú samé...
+ako nejaký scenár!
+Ale!
+Z nejakého dôvodu prepínač v kúpeľni
+skutočne funguje.
+Nezmysel!
+// Vypnúť svetlo
+Je tu ešte svetlo?
+
+// Malá mrkvička
+Mrkva?
+Počkať, kam to zmizlo?
+
+Uf, je mi tak zle z tej mrkvy!
+Je to ako živé!
+Vždy keď ju vidím,
+teleportuje sa niekam inam.
+
+// Malá mrkvička
+Ach, to je tá mrkva...
+opäť preč!
+Myslíš, že s tým môžeme niečo urobiť?
+
+Nie
+ver mi,
+Skúsila som!
+Len to ignoruj. Myslím, že to je
+nejaký kozmický vtip.
+
+// Tetris
+Hej!
+Som pre teba nejaká sranda?
+// Tetris
+Nevraciam to.
+Nie, nikdy!
+
+// Mydlo.
+Takže, uh... je toto mydlo skutočné?
+Alebo len iná dekorácia?
+
+Si robíš srandu?
+Väčšina vecí tu v skutočnosti sa
+správa ako skutočné!
+
+// BagWall
+Kam si šiel!?
+
+Môžem sa sem dostať?
+
+Našiel si novú chybu alebo čo?
+Čo to je?
+
+Vyzerá to ako...
+nič.
+
+Ach, zas a znova!
+
+// Quest 1 Glasses
+Je tvoj zrak zlý?
+Prečo potrebuješ okuliare?
+
+Čo, nemáš ich rád?
+Tomu sa hovorí štýl!
+A môj zrak je perfektný, ďakujem.
+
+// Úloha 2 Názov mila
+Mi-La?
+prečo nie...
+Mi-Ka?
+Alebo Mi-Sa?
+
+Ja som Mila. To je všetko!
+
+Dobre, chápem...
+
+// Úloha 3 Večer
+Mám rád večer.
+Kedy padne noc?
+
+Noc?
+Uf, ani nezačínaj.
+Nekonečné dni tu...
+len jeden po druhom,
+akoby sa opakovali, bez akéhokoľvek významu.
+fuj...

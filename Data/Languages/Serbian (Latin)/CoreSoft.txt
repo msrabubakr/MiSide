@@ -1,0 +1,58 @@
+Pokretanje aplikacije
+
+Potvrdi prijavu
+Prijava netačna
+Programi
+Nazad
+
+Upravljač Virtuelnog uređaja
+Evidencija Serverskih Jedinica [Izaberi verziju]
+Nazdor Glavnog Procesora [Izaberi verziju]
+Nadzor Grafičkih Procesa [Izaberi verziju]
+Četvorougao
+Završi Igru
+
+
+Napredna Administracija Sistema
+Restartovanje Karaktera [Izaberi Verziju]
+Restartovanje Uređaja [Izaberi Verziju]
+Ažuriranje Verzije [Izaberi Verziju]
+Preproračun Geometrije [Opšte]
+
+
+
+
+Oporavak Sistema
+Rešavanje Problema [Opšte]
+Antivirus [Opšte]
+Komandna Konzola [Opšte]
+
+
+
+
+Napredne funkcije
+Obriši Predmet [Izaberi Verziju]
+Prikaži Kameru [Izaberi Verziju]
+Prikaži Okidače [Izaberi Verziju]
+Podešavanje Endžin Fizike [Izaberi Verziju]
+Uzmi fleš drajv
+
+
+
+Druge funkcije
+Urednik binarnog koda [Poseban Pristup]
+Urednik jedinične matrice [Poseban Pristup]
+
+
+
+
+
+Navedite Verziju Karaktera
+Navedite Indeks Karaktera
+Potvrditi Reset
+Upotrebite Polugu
+Pokreni Potprogram
+Pokreće se program restartovanja!
+Pripremanje za Restartovanje
+Restartovanje...
+Potvrditi

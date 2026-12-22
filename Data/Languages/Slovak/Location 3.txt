@@ -1,0 +1,16 @@
+// Quest none
+Zabudni na to
+// Quest "First Mita"
+Ty si Mita?
+Čo ak sa chcem vrátiť?
+Ako som sa dostal do hry?
+// Quest "Kitchen eat"
+Tvoj dom je útulný.
+Kedy môžem ísť domov?
+Vyzerá to ako sen
+Prečo je za oknami biele svetlo?
+Prečo používaš nožnice, keď si mohla použiť nôž?
+Dobrú chuť!
+// TV
+Skvelý Džús!
+Silná ŠŤAVA!!!

@@ -1,0 +1,84 @@
+// The first meeting
+¿Quién eres?
+¿Qué te pasa?
+¿N-no puedes hablar?
+
+
+Espera...
+Quieres irte, ¿verdad?
+
+Sí...
+Necesito volver
+a la versión anterior.
+
+¿La versión anterior?
+¿Por qué irte a otro sitio?
+¿Por qué no...
+quedarte aquí
+y ser mi
+segundo amigo?
+
+// Skipping all dialogs
+Vale...
+
+// Standing by the window (Random)
+No encontrarás la salida por las puertas.
+Parece que tienes prisa...
+Correr en círculos no te salvará.
+¿Tantas ansias tienes de escapar?
+Mira por las ventanas...
+
+
+// Quest 1 (Aren't you Mita?)
+Jugador... eres un jugador, ¿no?
+Podemos jugar juntos.
+Si encuentro fuerzas,
+todo lo que necesitamos es jugar.
+
+// Quest 2 (What happened to you?)
+No estoy segura, y en realidad no lo sé...
+No creo que me haya pasado nada malo...
+Pero todo lo bueno parece escaparse...
+Aunque, al menos tengo un amigo.
+¿Por qué me abandonaron?
+¿No fui suficiente?
+Tengo miedo...
+
+// Quest 3 (Become a second friend?)
+Amigos...
+Ahora me quedan muy pocos.
+Solo queda uno...
+Estoy triste, jugador.
+¿Serás mi amigo?
+
+Me encantaría,
+pero tengo que seguir adelante...
+
+Me duele el corazón...
+
+// Quest 4 (Is this your house?) - MitaLittle
+¿Casa?
+Jugador... has cambiado...
+Tus brazos son más cortos y ya no pareces tan enfadado...
+Jugador, te has vuelto más suave, más amable.
+
+No sé...
+lo que significa.
+
+Está bien...
+Porque ya no dolerá ¿verdad?
+
+// Quest 5 (How do I leave this place?)
+¿De verdad me dejas?
+¿Es esto quizás solo mi...
+destino?
+
+Yo...
+
+Las puertas no te ayudarán.
+
+// Hold player (Random)
+¿Por qué irte?
+Quédate aquí...
+Juega conmigo...
+Jugador...

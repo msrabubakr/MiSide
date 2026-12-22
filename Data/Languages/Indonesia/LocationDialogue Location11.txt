@@ -1,0 +1,188 @@
+
+Hiya!
+Ups!
+Maaf,
+hampir saja membunuhmu.
+Uhm...
+Kulkasnya, maksudku... kulkasnya hampir saja membunuhmu.
+Aku tidak ada hubungannya,
+sumpah lho!
+Beneran!
+
+Mana mungkin aku percaya itu!
+
+Tapi serius deh,
+tempat ini berbahaya...
+terutama buat kamu.
+
+// After a while 1
+Kamu ini pengecut banget, ya!
+Melihat dirimu
+melewati tempat-tempat ini
+menyenangkan juga...
+Lari, bang, lari!
+Aku susul nanti!
+Anak pintar!
+Wah, seru banget!
+
+// After a while 2
+Aku lihat kamu pergi ke arah kereta gantung.
+Itu merupakan jalur terpanjang
+antar versi...
+Aku jadi penasaran gimana kamu akan
+menangani mereka yang hidup di sana
+di kabut itu.
+
+// Panties
+Kamu ngapain, sih?
+Tolong, ya...
+Jangan dilihat!
+Dasar mesum!
+Cabul...
+
+
+Uhm, oke...
+
+
+Semoga berhasil!
+
+
+Siapa di sana?
+Aku bisa merasakan kehadiranmu...
+Tolong dengarkan aku,
+kamu seorang pemain,
+bukan?
+Tolong bantu aku temukan...
+temukan...
+Sebentar...
+pikiranku kosong...
+Ada apa dengan tempat ini?
+// Cry 1
+Dulu aku ingin melupakan semuanya...
+Aku menghancurkan semua cermin,
+menyobek lembaran foto-foto...
+tapi kini...
+yang aku rasakan hanya rasa sesal.
+Bodohnya aku yang dulu...
+Iya, semua orang pasti pernah membuat kesalahan...
+Tapi kita harus bagaimana
+jika akibatnya sangatlah buruk?
+Andai aku bisa memutar waktu kembali...
+// Cry 2
+Orang bilang waktu menyembuhkan segala luka...
+Tapi apa itu waktu?
+Aku sudah tidak percaya pada apapun lagi...
+Tapi misal waktu dapat menyembuhkan,
+atau setidaknya membawaku pergi,
+jauh dari dunia ini...
+Lantas aku mohon padamu, tolong
+percepat waktunya.
+Supaya aku bisa mati
+dengan cepat.
+// Cry 3
+Dia dicintai...
+Dulu aku juga bisa mencintai.
+Tapi rasa cintaku berbeda;
+rasa cintanya berwarna,
+keji...
+membara...
+tanpa belas kasih...
+iri...
+ganas...
+gila...
+// Cry 4
+Mereka bilang aku emosional...
+'Kamu jangan khawatiran gitu, Mita'...
+'Kamu pasti bisa, Mita'...
+'Kamu tidak sendirian, Mita'...
+Begitu katanya. Tapi apa yang tersisa?
+Hanya rasa sedih,
+putus asa...
+dan juga rasa takut.
+// Cry 5
+Percuma saja...
+Aku tidak bisa mengingat...
+Sama sekali tidak bisa...
+Hanya ada gema tiada akhir...
+Aku tidak bisa menerima kenyataan
+bahwa aku terjebak di sini...
+Dari dulu aku selalu ada di sini,
+tapi kenapa?
+Aku tidak bisa ingat...
+Akankah ini ada akhirnya?
+Entahlah...
+
+// Mita get picture
+Ini...
+sebuah gambar...
+Kini aku ingat,
+terima kasih...
+Tapi wajahku...
+Aku tak punya wajah...
+Ini semua karena DIA.
+Dia ambil sebagian diriku...
+lalu membuangnya...
+Dia itu kuat...
+dan cerdas.
+Aku enggak punya hak untuk menghentikanmu, pemain.
+Lihatlah ke dalam lemari...
+
+
+Hei!
+Kamu menghalangi jalan!
+Jangan diam saja di situ!
+Menyingkir dong!
+Biarkan aku lewat!
+Hanya karena badanmu lebih besar bukan berarti kamu berkuasa!
+
+// HEY! STOP!
+Kenapa kamu mengikutiku!
+Pergi sana!
+
+
+
+
+// Funicular - radio voice
+Sebentar... Pemain?
+Kamu ngapain di sini?
+
+Siapa itu?
+
+Pemain lain, ya.
+Aku Mitaphone.
+Aku berada di sini untuk mengontrol kereta gantung.
+Apa kamu sadar
+saat ini kamu sedang menuju maut?
+
+Mungkin,
+tapi ini satu-satunya jalur yang aku punya.
+
+Baiklah.
+Tekan tombol itu dan berdiri di belakang meriam.
+
+Meriam?
+
+Iya.
+Kamu kira kamu bakal langsung masuk begitu saja?
+Kamu harus selesaikan mini game Monster-slap dulu,
+jadi bersiaplah untuk menembak.
+
+// Funicular go
+Baik, saatnya berangkat.
+// Funicular win
+Luar biasa!
+Kamu berhasil.
+// Funicular stop
+Hei, keluar dari sini.
+Cepat-cepat!
+// Funicular wait 2
+Kenapa masih di sini?
+Kan sudah kubilang keluar.
+// Funicular wait 3
+Aku tidak mengerti...
+kenapa kamu cuma diam doang?
+// Funicular tetris
+Apa? Sebuah konsol?
+Duh...
+// Funicular goodbye
+Dadah.

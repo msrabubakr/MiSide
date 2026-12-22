@@ -1,0 +1,233 @@
+
+Prsteň.
+
+// Answer 1 (Kde si bola celý čas?)
+Hľadala som spôsob, ako ťa dostať do Jadra.
+Všetko v jednom kuse.
+To bol celý plán, nie?
+Preto som sa musela vyhýbať
+Šialenej Mite, však?
+Tiež som musela vyhrabať všetky informácie, ktoré som mohla
+o backende toho prekliateho vesmíru, však?
+
+Hm... tuším...?
+Ale ako si nastavila trasu krúžku?
+Prečo som skončil v buggy verzii
+plnej nebezpečenstva?
+Utiekol som iba vedľa
+skok do nekonečnej tmy.
+
+Prepáč, zabudla som ti to povedať podrobne
+čo si potreboval urobiť...
+Ale áno, bol to plán pre teba
+urobiť skok po celú dobu...
+A dobre, podarilo sa ti to!
+Dobrá práca!
+Dobre, pokračujme v pláne.
+
+// Answer 2 (Ako si sa sem dostala?)
+Musel si toho veľa prežiť,
+ak si začal zabúdať, o čom sme hovorili.
+Som Mita, viem sa pohybovať medzi verziami
+ako uznám za vhodné, pamätáš?
+
+Nie každá Mita to dokáže,
+Videl som niektoré, ktoré to nedokážu.
+A očividne trpia.
+
+Áno, ich verzie sú pokazené,
+ich svety boli odpočúvané. Povedala som ti to predtým.
+Do pekla...
+Vieš, kto za tým všetkým stojí, však?
+Šialená Mita.
+
+Áno, určite je to ona...
+
+// Answer 3 (Kto bola táto Mita?)
+To je Škaredá Mita.
+Agresívna a hlúpa.
+Nemôžeš s ňou hovoriť rozumne,
+celý jej svet sa točí okolo Šialenej Mity.
+
+Áno, všimol som si.
+
+Poď, musíme sa dostať do Jadra.
+
+// Answer 4 (Ako funguje ten prsteň?)
+Je to kvôli prsteňu,
+Bol som nútený ísť tak dlhou cestou do Jadra?
+
+áno.
+Prirodzene, ak by sme mali portál
+mohli by sme sa len teleportovať
+si tam.
+
+Má ten prsteň vôbec nejakú výhodu?
+
+Samozrejme!
+Ľahko sa nosí,
+a pamätá si verzie
+ktoré už si navštívil,
+takže cestu späť tam ľahko nájdeš.
+
+// Answer 5 (Prečo ma Šialená Mita potrebuje?)
+Prečo ma Šialená Mita nenechá byť?
+Vtiahla ma do svojej nebezpečnej hry,
+no stále žijem...
+
+Môj odhad
+že hľadá vhodného hráča...
+Ten, kto ju prijme takú, aká je.
+Mita je predsa Mita!
+Keďže sa to zrejme nikdy nemohlo stať,
+preto mení hráčov na kazety,
+takže nikto nemôže utiecť...
+Aspoň tak to tuším.
+Každopádne sa sústreďme na to dôležité.
+
+// Answer 6 (Je toto to Jadro?)
+Je toto?
+Jadro?
+
+Áno. Jadro.
+Snažila som sa vysvetliť,
+vy hráči nie ste naozaj súčasťou tohto sveta...
+To znamená, že na vstup nepotrebujete špeciálne povolenie.
+Alebo tomu aspoň verím.
+Každopádne som si istá
+že riešenie všetkých našich problémov
+nájdeš vo vnútri!
+[player], choď dovnútra.
+Fakt sa ti to podarilo...
+
+// Look on CoreMita
+Opatrne, [player].
+Sleduje ťa.
+
+To kto?
+
+Ani ja neviem...
+
+V pohode...
+
+
+Čo je to?
+Hej!
+
+Myslím, že som to našiel!
+
+Úžasné! To je skvelé!
+
+Ale potrebujem špecifikovať verziu.
+
+Správne, jej verzia je...
+00,98
+
+Bingo!
+Dobre a aký index?
+
+Hm, index?
+
+Potrebujem index.
+Nechaj ma hádať, nevieš?
+
+
+Hmm, to dáva zmysel, ale...
+Každá Mita má index,
+takže nereštartuješ len celú verziu...
+To by spôsobilo totálny chaos!
+Neverím, že ma to nenapadlo...
+
+
+
+
+
+// Answer 1 (Čo je s tebou?)
+Som úplne v poriadku.
+Ak budeme ignorovať všetky naše problémy.
+Všetko je super, ale nič sa nezmenilo...
+Musím sa zamyslieť.
+Aká hanba...
+
+// Answer 2 (Možno existuje spôsob, ako ho spoznať?)
+Ja...
+Myslím... Je to šialené!
+Je to šialenstvo, hah!
+Je to ako hľadať ihlu v...
+
+Čo to robíš?
+
+Niektoré chyby narúšajú informácie,
+vieš, ako keby mal svet vytrhané vnútornosti!
+Logy, logy, logy, dáta?
+Čo keby sme tam niečo našli?
+
+Čo? Čo sa deje?
+
+Poznám jedno miesto!
+Počkaj tu.
+
+Kam ideš?
+
+// Answer 3 (Čo ak zaútočíme na Šialenú Mitu?)
+Povedala si, že hocijaká Mita
+sa po smrti obnoví na továrenské nastavenia...
+Čo keby sme...
+
+práve zabili Šialenú Mitu?
+To myslíš vážne?
+A ako si poradíš so šialenou motorovou pílou?
+Navyše má aj nôž, nielen na krájanie mrkvy!
+A z nejakého dôvodu je desivo silná!
+Je div, že sme ešte nažive...
+Poď, musíme sa vysporiadať s Jadrom.
+
+
+// vstup do základnej konzoly
+Musíme zadať kód...
+Ale ako to mám vedieť?
+Mita, vieš?
+
+Možno je to niekde uvedené?
+Môžeš to skúsiť vyhľadať?
+
+// jadro konzoly - nope program
+To asi nie.
+Ani to nie je správne.
+Nie, nesprávne.
+To nie je ono.
+Potrebujem nájsť možnosť resetovania postavy.
+// základná konzola - žiadna verzia
+To je nesprávna verzia.
+Ups, moja chyba.
+To nie je ono.
+Bude potrebovať ďalšiu.
+// jadro konzoly - nope index
+Niečo nie je v poriadku.
+Index nie je správny.
+Musím znova napísať index.
+Nepasuje to.
+
+// Answer 4 (Little people - Chibi)
+Vieš, narazil som na kopu
+miniľudí na ceste...
+Čo sú zač?
+
+Tie Chibi?
+Ehm, ako to vysvetliť...?
+Je to tu fenomén...
+Každá Mita má Chibi projekciu,
+a môžu ich mať aj hráči...
+Vedel si, že my Mity ich môžeme privolať?
+
+Huh, ako?
+
+Sleduj toto!
+
+Rovnako ako mágia...
+
+Ale niečo nie je v poriadku s mojím Chibisom,
+väčšina sa práve narodila mŕtva.
+Je tu však tento...
+Alebo dobre,
+stále behá v kruhoch.

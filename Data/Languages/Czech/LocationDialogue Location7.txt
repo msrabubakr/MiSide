@@ -1,0 +1,837 @@
+// MitaKind
+Zvládl jsi to!
+// Player
+Kde to vůbec jsme?
+// MitaKind
+Ukaž mi ten prsten.
+Jo...
+A je to!
+Nechceš si něco vyjasnit?
+// Player didnt approach MitaKind and decided to play a game - MitaKind
+Celou dobu tu na tebe čekám
+A ty tady hraješ na automatu?!
+To je jedno, pojď sem...
+// Player talked to MitaKind first, and then played the game to the end - MitaKind
+Gratuluji, vyhrál jsi!
+Taky jsem to hrála!
+Snažila jsem se posbírat všechny mince a dostat se na 1. místo
+Abych získala "úspěch"!
+No... nebylo to úplně jednoduché.
+Trvalo mi celkem dlouho, než jsem si zvykla na ovládání.
+
+// Quest 1 (Should I trust you?)
+No, aspoň nejsem šílená...
+Na rozdíl od jiných...
+Kromě toho,
+Jsem ten nejmilejší člověk, kterého tady najdeš, zlato.
+Přece se nechceš jen tak vzdát, ne?
+Ona vraždí všechny, kteří jí stojí v cestě. Musíme ji zastavit.
+
+// Quest 2 (How did I get here?)
+Ten prsten tě sem dovedl.
+Je to skvělý vynález.
+Jen hráč, který ho má,
+Najde cestu do správné verze.
+
+// Quest 3 (What is this place?)
+Tyto chodby
+Propojují různé verze.
+Ano, je tu trochu prázdno.
+Dokonce jsem slyšela o jedné Mitě,
+Které nearchivovali její verzi...
+Její dům
+Prostě přestal existovat...
+Prý se pořád někde toulá
+V těchto chodbách.
+Je mi jí líto...
+
+// Quest 4 (How did you end up here?)
+No,
+Už je to chvilka, co jsme se naposledy viděli.
+Díky tobě
+Jsem se dostala z toho vězení,
+A utekla té maniačce.
+A pro tvou informaci,
+Umím snadno přecházet mezi verzemi,
+Na rozdíl od tebe, miláčku.
+
+// Quest 5 (What did you do with the ring?)
+Změnila jsem trasu
+Na tu, kterou potřebujeme.
+Nastavila jsem tu nejkratší možnou,
+Kterou spolu půjdeme.
+Funguje takhle: Otevřeš dveře,
+A prsten ti umožní projít
+Mezi verzemi.
+
+// Quest 6 (Are the passages dangerous?)
+Od té doby, co jsem se dostal
+Do této hry,
+Jsem viděl hodně divných věcí.
+Zdá se, že tady je klid,
+Ale ty chodby...
+Určitě nejsou bezpečné.
+// MitaKind
+Máš pravdu, a každým dnem
+Je to jenom horší.
+Ale hlavu vzhůru!
+Máme plán.
+Vezmeš to nejkratší cestou.
+Tou nejkratší a nejbezpečnější!
+// Player
+Doufám, že to půjde hladce.
+Co všechno vůbec je v těch chodbách?
+// MitaKind
+No...
+Vady, chyby, anomálie...
+Někdy i živé...
+Některé jsou i nebezpečné, zaútočí na první pohled...
+// Player
+Eeh...
+A možná i další krvelačné Mity.
+Další krvelačné Mity?!
+// MitaKind
+Vím alespoň o jedné...
+Ošklivá Mita.
+A jen abys věděl, tak já jsem ji takhle nepojmenovala!
+Je jen...
+Velmi ranou verzí Mity.
+Hlavní problém s ní je,
+Že způsobuje hrozné chyby...
+Obávám se, že bychom na ni mohli narazit.
+Koneckonců je nejblíž verzi nula...
+
+// Quest 7 (Will you help me get out?) - MitaKind
+Nemám žádný konkrétní plán...
+Ale tak či tak,
+Ses sem dostal, ne?
+Kromě toho,
+Co jiného ti zbývá,
+Než se spolehnout na mě, Laskavou Mitu!
+To máš pravdu... // Player
+
+// Quest 8 (You were talking about some kind of plan...) - MitaKind + Continue
+Musíme se dostat k Jádru.
+Něco mi říká, že tam najdeme odpověď
+Na všechny naše problémy.
+// Player
+Na co vlastně potřebuješ v Jádru pomoc hráče?
+// MitaKind
+Z nějakého důvodu my, Mity, nemůžeme
+Do Jádra vstoupit.
+Viděla jsem ho jen zvenčí.
+Ale ty nejsi Mita, ty jsi hráč.
+Věřím, že ty určitě
+Budeš moci jít dovnitř!
+Zní jako plán?
+Dobře. // Player
+Skvěle. // MitaKind
+Takže...
+Je na čase, abych ti představila
+Cool Mitu!
+Protože nosí tu cool čepici,
+Tak jí prostě říkám
+Čapka.
+Probírala jsem s ní náš plán
+Jak zastavit Šílenou Mitu.
+Seznam se, [player]!
+
+// MitaCap
+Čauky!
+Ty seš můj... nový hráč?
+Jak ti mám říkat?
+Já jsem...
+// MitaKind
+Počkat!
+Ty...
+...Si mě nepamatuješ?
+// Mitacap
+Co?
+A ty jsi kdo?
+// MitaKind
+Sakra!
+[player]...
+Myslím, že tu byla ona,
+Šílená Mita...
+Poslyš! // for Mitacap
+Zkus si vzpomenout, pro dobro nás všech!
+// MitaCap
+Vzpomenout si na co?
+A proč vypadáš jak já?
+// MitaKind
+No, tak to je fakt konec...
+Poslouchej, [player],
+Zatím nám to nejde
+Úplně podle plánu!
+Měli jsme použít portál
+A tím si milionkrát ulehčit a urychlit cestu.
+Ale bez pomoci Čapky ho nezprovozníme.
+A dokonce nám chybí i nějaké součástky...
+Možná je trochu roztěkaná, ale pálí jí to...
+Dobře, co teď budeme dělat? // Player
+Na něco příjdu. // MitaKind
+A co jí udělala Šílená Mita? // Player
+// MitaKind
+No... Myslím, že...
+Že ji zabila.
+Zabila?! // Player
+// MitaKind
+Přesně tak.
+A když jakákoliv Mita zemře, tak se prostě restartuje.
+Zapomene na všechno důležité
+A obnoví se do továrního nastavení.
+Jinými slovy...
+Je to v prdeli.
+// Player
+To je strašné...
+Asi lepší než zmizet navždy...
+I když... kdo ví.
+A co hráči?
+Jde nás taky zabít a tím vymazat paměť?
+// MitaKind
+Určitě ti lze vymazat vzpomínky.
+Teda alespoň poté, jakmile se z tebe stane kazeta.
+Ale co se stane zemřelému hráči,
+To ani já nevím.
+// Player
+Pořád slyším něco o kazetách... Jak to říct?
+Jak vím, jestli jsem kazeta nebo ne?
+// MitaKind
+Pojď sem.
+Zkontroluju to.
+// MitaKind check
+Uf,
+Ještě nejsi kazeta.
+Jsi živý a zdravý hráč.
+// Player
+To rád slyším...
+// MitaKind
+Nicméně...
+Nech mě přemýšlet...
+Musíme změnit celý náš plán.
+Hmm...
+Dej mi chvilku...
+Myslím, že mám nápad!
+Dej mi ten prsten!
+// MitaKind
+Tak jo.
+Musím znovu změnit trasu.
+// Player
+Na jakou jsi přišla?
+// MitaKind
+Poslouchej, zlatíčko,
+Budeš muset projít dalšími verzemi
+Než se dostaneš k Jádru.
+Plnou parou vpřed, rozumíš?
+// Player
+A musím jít sám?
+Vůbec nevím, kudy mám jít.
+// MitaKind
+Budu se ti snažit pomáhat, jak jen budu moct,
+Když to situace dovolí.
+Budu tě navádět a...
+Udělám, co bude v mých silách.
+A pak si promluvíme.
+Zatím se nějak zabav s Čapkou.
+Potřebuju asi tak deset minut...
+
+// MitaKind ready, if player near
+OK.
+Mám to!
+// MitaKind ready
+[player],
+Pojď sem.
+// MitaKind ring
+Vem si ho.
+Bohužel máš pravdu, [player].
+Zatím budeš muset jít sám,
+Musím přijít ještě na kloub tomu, co se tady doopravdy děje.
+Můj plán byl bezchybný...
+Ale jsme na tom hůř než kdy dřív.
+Musím zjistit, co se pokazilo,
+A kde jsou ty součástky...
+Pokusím se je najít.
+Třeba se nám ještě podaří dát portál dohromady.
+Ale není čas ztrácet čas.
+Šílená Mita o tomhle místě ví,
+Nemůžeme riskovat všechno tím, že tu zůstaneš.
+Hodně štěstí, [player]! Brzy se uvidíme!
+// Player
+Dobře.
+Jen doufám, že se našeho setkání dožiju...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Proč?
+Kdo jsem?
+Chci domů!
+Jak?
+Proč?
+// Player
+Co to...
+
+// LimpingPerson - Player
+Ty...
+Jsi skutečný člověk?
+// LimpingPerson
+Ahoj!
+Seš tu novej?
+Novej? // Player
+Seš z reálnýho světa, ne? // LimpingPerson
+// Player
+Jsem...
+Co se ti stalo?
+// LimpingPerson
+Jen trochu kulhám, neřeš.
+Už jsem tady asi rok,
+A je mi tu skvěle.
+Dobře... A kde to vůbec jsme? // Player
+Jsme v nějakým prostoru mezi verzemi. // LimpingPerson
+A víš, jak se odsud dostat? // Player
+// LimpingPerson
+Nemůžu říct, že jo.
+Stejnak nechci odejít.
+Nemám důvod.
+Proč ne? // Player
+Dost kecání. Spěchám. // LimpingPerson
+Moje milovaná Mita na mě čeká.
+Musím za ní jít...
+Tak zdar.
+Počkej...! // Player
+Odpal!
+
+// MitaCap
+Všechno jsem slyšela!
+Nevím vůbec, co se děje,
+Ale je to všechno tak zajímavé!
+Hádám,
+Že už víš, kdo jsem?
+Já jsem Mita!
+Ale očividně ne stejná jako tamta!
+Chápeš jak to myslím, ne?
+Protože mám
+TUHLE!
+Úžasnou čepici!
+A TADÁ!
+Úžasný rukavice!
+Ale to není všechno!
+Taky mám tuhle krutopřísnou elektrickou kytaru!
+Mám ji strašně ráda!
+Chceš, abych ti něco zabrnkala?
+
+// MitaCap Guitar Yes
+Hehe!
+Pojď sem, bejby...
+Ták!
+Upřímně jsem doufala, že to bude znít líp.
+To je fuk!
+// MitaCap Guitar No
+Eh, tak nic.
+
+// Player
+Hej,
+Ty jsi docela energická, že?
+// MitaCap
+JSEM!
+Rozhodně jsem!
+Ale...
+Pojď!
+Jdem něco dělat!
+
+// HAMMER GAME
+// Player
+To je ale pěkný velký tlačítko.
+Mám chuť ho zmáčknout.
+Můžu?
+// MitaCap
+Hned se k tomu dostaneš.
+Pokud to teda stihneš!
+Zatím si sedni!
+// Player sit
+Dobře.
+Co teď?
+Už to můžu zmáčknout?
+// MitaCap
+Haha!
+Tuhle hru mám fakt ráda!
+Akorát nám ještě něco chybí.
+Mám to někde v inventáři!
+Vteřinku...
+Aj!
+No...
+Však víš, že...
+Tahle hra je pro dospělé, ne?
+// Player
+Co to bylo?
+// MitaCap
+Nevíš, co to je?
+To je na sejmutí krtka...
+// Player
+Cože?
+Žádné krtky jsem tu neviděl...
+// MitaCap
+Cože? Krtci?
+Ty neřeš,
+A pojďme hrát, jo?
+// Player
+Radši ne.
+// MitaCap
+Ale no tak!
+Víš, jak se to vůbec hraje?
+
+// How play hammer game
+// MitaCap
+Vidíš to číslo?
+To je odpočet!
+Až vyprší čas,
+Ukáže se,
+Jestli máš stisknout tlačítko nebo ne.
+Pokud budeš pomalejší,
+Nebo ho zmáčkneš, když nemáš,
+Tak tě praštím kladivem do hlavy!
+// Player
+Ty mě jako budeš bít?
+// MitaCap
+No...
+To pochopíš za chodu!
+
+// Kick player 1
+Jau! // Player
+Nemohla ses udržet?
+Bolelo to? // MitaCap
+Ne. // Player
+Tak pokračujem! // MitaCap
+
+// Kick player 2
+Dobře, // Player
+Už se začínám chytat.
+Sleduj! // MitaCap
+Bude se ti to líbit!
+
+// Kick player 3
+Myslím, že to není nic pro mě.
+Haha!
+Jsem úžasná!
+Jsem nejlepší!
+A k tomu roztomilá!
+
+// Kick MitaCap 1
+Ty! // MitaCap
+Dobře,
+Nakopu ti zadek!
+
+// Kick MitaCap 2
+Zase? // MitaCap
+Nebolí to? // Player
+Jasně, že ne! Je to plyšová hračka! // MitaCap
+Vyhrál jsi.
+
+// Kick MitaCap 3
+Tahle hra se mi začíná líbit. // Player
+No, mně... // MitaCap
+To taky baví!
+A teď jsi můj úhlavní nepřítel! // MitaCap
+
+// GameHammer End
+To je konec? // Player
+Jo, to je všechno! // MitaCap
+Jdeme.
+
+
+
+
+
+
+// GAME DANCE
+// Player
+To je taneční podložka?
+Je tak malinká...
+
+
+Ju-chů!
+Zatančíme si?
+Nejdřív to nejdůležitější,
+Vyber skladbu!
+// Player
+Zkusíme tuhle.
+// MitaCap
+Okej!
+Já půjdu první!
+Ukážu ti, jak se to dělá!
+
+// MitaCap StopDance 1
+Fíha!
+Tak,
+Myslíš, že překonáš můj rekord?
+Šup, jsi na řadě!
+
+// MitaCap StopDance 2
+Tak!
+Co ty na to?
+Teď ty!
+
+// MitaCap StopDance 3
+Tsk, tsk, tsk, tsk!
+Dobře,
+Na taneční parket!
+
+// MitaCap = Lose 1
+Haha!
+Kdo je tady šéf?
+
+// MitaCap = Lose 2
+No jo!
+Dámy a pánové,
+Konec představení!
+
+// MitaCap = Lose 3
+Možná, když si sedneš
+A budeš se vrtět na té podložce
+Tak budeš mít lepší skóre, haha!
+
+// MitaCap = Win 1
+Úžasné!
+Upřímně řečeno, docela jsem
+Tě podcenila!
+
+// MitaCap = Win 2
+Páni!
+Ty mi tedy umíš tancovat!
+Dobrá práce! Super!
+
+// MitaCap = Win 3
+A je to tam!
+Výborně sis držel rytmus!
+Jsi úplně přirozený tanečník!
+
+// MitaCap = Draw 1
+Ty!
+Já!
+Máme úplně stejné skóre!
+
+// MitaCap = Draw 2
+Osud nás spojil!
+Krásný duet!
+
+// MitaCap = Draw 3
+Stačila by
+Jen jediná chybka!
+A prohrál bys...
+
+// MitaCap Next? 1
+No,
+Co takhle další kolo?
+
+// MitaCap Next? 2
+Super, co takhle ještě jednou?
+Co ty na to?
+
+// MitaCap Endgame
+No tak, no tak!
+Už toho tancování bylo dost!
+
+// Just talk
+// Photo
+Máš tu hezké fotky.
+S tebou je asi vždycky zábava, co?
+// MitaCap
+Je to tak, já jsem prostě já!
+A ukázala jsem jim, co jsem zač!
+// Player
+Aa... komu přesně?
+// MitaCap
+Vážně se ptáš na to komu?
+Koho to zajímá! Stejnak se vsadím, že byli všichni slepí!
+
+// CutBoard - Player
+Tyjo,
+Máš jich... tolik.
+Na co?
+// MitaCap
+Na co myslíš?
+Mám jich tolik, abychom mohli spolu dělat úžasné věci!
+Třeba jako...
+Krájet mrkev,
+Nebo...
+Krájet mrkev,
+A taky...
+// Player
+Jasně, jasně... chápu.
+// MitaCap
+No, abych byla upřímná,
+Prý jsou ty prkénka zabugované! Ať už to znamená cokoliv...
+A teď je jich tu prostě hodně!
+
+// Books - Player
+Asi je máš všechny přečtené, co?
+Protože ses nudila.
+// MitaCap
+Fuu, nemám ráda knihy!
+Radši dělám něco praktického!
+// Player
+To je taky cesta.
+Ale bez teorie...
+// MitaCap
+Pohyb, motorika, hmat. Chápeš?
+Knihy jsou jen kusy papíru, já radši žiju teď a tady!
+Pokud bys tu se mnou zůstal,
+Mohli bychom toho spolu tolik dělat!
+To určitě. // Player
+
+// Fruits - Player
+Je to ovoce skutečné?
+Vypadá totiž úžasně.
+Může se vůbec někdy zkazit?
+// MitaCap
+O, myslíš ty jablka?
+Nestihnou se zkazit,
+Protože je vždycky sním!
+A pak se tu zase objeví.
+
+// Photo and cat - Player
+Roztomilá kočička.
+// MitaCap
+Je k sežrání?
+// Player
+Počkat, co?
+Kočky se nejí!
+// MitaCap
+Ty jsi ale hlupáček!
+Já to vím!
+Chtěla jsem říct,
+Že jsem nikdy žádnou kočku neviděla!
+Teda skutečnou.
+Jen fotky na internetu.
+Jsou roztomilé, že?
+// Player
+Ano, jsou velmi roztomilé.
+Mám je rád.
+
+// Mita Kind with ring - Player
+Co to je?
+// MitaKind
+Je to rozhraní prstenu,
+A právě měním trasu.
+// Player
+Ale... vždyť jen kreslíš kolečka?
+// MitaKind
+No počkej, pro tebe to možná vypadá jen jako kreslení koleček,
+Pro mě to je přenos dat.
+// Player
+Bude to trvat dlouho?
+// MitaKind
+Psst! Když mě nebudeš rušit,
+Tak to půjde rychleji.
+// MitaCap
+Jasně,
+Takže pokud tě budu stále vyrušovat,
+Tak ti to potrvá dýl?
+// MitaKind
+Ach, Čapko,
+Kéž by se ti vrátily vzpomníky...
+// Player
+Nebude to na dlouho...
+// MitaCap
+Dobrá!
+// MitaKind
+Nemáme času nazbyt.
+Musíme se dostat k Jádru.
+// MitaCap
+Mohla bych jít s vámi?
+// MitaKind
+Odpověď asi znáš...
+// MitaCap
+Ne?
+// MitaKind
+Ne.
+
+// PlayerChibi
+Jdu pozdě... strašně pozdě!
+Jím až moc...
+Zase práce?
+Co je zítra za den?
+Kde mám počítač?
+Jestli to nestihnu, dostanu padáka!
+Uložil jsem všechno?
+Copak mě nikdo nemá rád?
+Kam to jdeme?
+Hej!
+Dochází mi trpělivost...
+Musím se víc snažit...
+Je tu všechno tak velké!
+Kde mám telefon?
+Ehm...
+Co, že se včera stalo?
+Dnešek prostě nemá konce!
+Ahoj?
+Tudy je postel?
+Co mám dělat?
+Nestihnu to dokončit včas...
+V čem je problém?
+Tady jsou stěny?
+Nic se nestane, když si dám 20
+Spát je pro slabochy!
+Je čas se umýt a jít do práce!
+Mám hlad!
+Tohle musí být špatně.
+
+// Player is gone 1 - MitaKind
+Ehm...
+// MitaCap
+Ahahaha.
+// MitaKind
+No...
+Prostě se vzal,
+A odešel.
+// MitaCap
+Jak divné!
+A směšné!
+// MitaKind
+Ale no tak.
+[player], co děláš?
+
+// Player is gone 2
+Co to?
+// MitaCap
+Zase odešel?
+// MitaKind
+Jo!
+Dobře, odpouštím ti.
+// MitaCap
+Země volá, [player]!
+
+// Don't pay attention - MitaCap
+Ani se na mě nepodíval!
+Tak nudný...
+
+// quest Cap 1 - Player
+Co jste měli v plánu?
+// MitaCap
+Plán?
+Jaký plán?
+// Player
+Ajo vlastně.
+Nic si nepamatuješ.
+// MitaCap
+Vy jste vážně něco, lidi!
+Co bych si jako měla pamatovat!
+Děláte si ze mě jen srandu?
+No, ale když koukám na tvůj výraz...
+Nedokážu říct.
+
+// quest Cap 2
+Jaké je to
+Vidět svoji přesnou kopii?
+Tu s tím prstenem.
+// MitaCap
+Hehe, původně jsem na ni chtěla zakřičet.
+Protože mě trochu vyděsila.
+Ty vogo! To je můj klon! Chápeš, ne?
+Ale není tak veselá, jako já.
+Takže jsem lepší!
+Však se podívej, jak se mračí...
+// MitaKind
+Já jsem tady taky...
+A všechno slyším!
+
+// quest Cap 3 - Player
+Ty tu čepici asi moc nesundáváš, že?
+A nepotí se ti ruce, když máš pořád ty rukavice?
+Nechceš si to sundat?
+// MitaCap
+Err...
+Ty jsi mi ale vtipálek!
+Nebo bych si měla sundat i něco jiného?
+// Player
+Myslel jsem to vážně.
+Ale to je fuk.
+
+// Carrot - MitaCap
+Jejda!
+To je ale tuna mrkve!
+A vtipná chyba!
+Hahaha!
+
+// DoorExit - MitaCap
+Počkej, počkej!
+Nedívej, co tam je...
+Ať je to radši tajemství.
+// Player
+A co tam je?
+// MitaCap
+Co by to bylo za tajemství
+Kdybych ti ho řekla!
+// Player
+Jasně...
+Proč tě to tak zaujalo?
+
+// Tetris
+Páni!
+Co to máš?
+Konzole!?
+Nech mě to taky zkusit!
+// Player
+Hej!
+// MitaCap
+Jak se to hraje?
+// Player
+Stačí sbírat mince,
+A vyhýbat se žábám.
+// MitaCap
+To zní dost nudně.
+Tohle tě fakt baví hrát?
+
+// Tetris again
+Odkud jsi to vzal?
+Vždyť jsem ti to nevrátila.
+Trochu divné, nemyslíš?
+
+// TV - MitaCap
+Ale!
+Co s tím je?
+Asi jsi našel chybu!
+Má to normálně zapnout televizi,
+Ale z nějakého důvodu to místo toho
+Ukazuje a schovává samotnou televizi!
+Docela hustý, ne?
+
+// Player sit - Player
+Myslím, že se tu prostě posadím.
+// MitaCap
+Cože?
+No tak, vstaň!
+Pojďme se spolu bavit!
+
+// Goodbye 1 - MitaKind
+Jdi těmito dveřmi
+Do chodby.
+// MitaCap
+Pá pá!
+
+// Goodbye 2
+Myslím, že je na čase jít, [player]!
+Běž, neboj se!
+// MitaCap
+Já bych tě nikdy
+Nikam neposlala samotného!
+Tak tu se mnou zůstaň!
+
+Čapko!
+Nedělej si z toho srandu, jo?
+// MitaCap
+Ale no tak!
+
+// Goodbye 3
+Proč tu jen tak stojíš?
+Není čas ztrácet čas!
+// MitaCap
+Čauky!
+Teda- měj se!

@@ -1,0 +1,233 @@
+
+Cincinnya.
+
+// Answer 1 (Where have you been all this time?)
+Aku sedang mencari cara untuk membawamu ke Core.
+Dengan metode yang lebih aman.
+Bukankah begitu rencananya?
+Makanya aku harus menghindari
+Mita Cegil, kan?
+Aku juga harus mencari informasi sebisaku
+mengenai ujung alam semesta ini, bukan begitu?
+
+Um... Kayaknya begitu...?
+Tapi gimana kamu menentukan rute cincin ini, sih?
+Kenapa aku malah berakhir di versi ngebug
+penuh dengan bahaya?
+Aku bisa kabur berkat
+lompat ke dalam kegelapan tak berdasar.
+
+Maaf, aku lupa memberitahu secara detail
+apa yang harus kamu lakukan...
+Tapi ya, sejak awal rencananya memang begitu
+agar kamu berani ambil risiko...
+Dan kamu berhasil melakukannya!
+Kerja bagus!
+Oke, ayo lanjutkan rencananya.
+
+// Answer 2 (How did you get here?)
+Kamu pasti habis mengalami banyak hal ya,
+makanya sampai lupa pembicaraan kita sebelumnya.
+Aku kan Mita, aku bisa pindah antar versi 
+sesuka hati, ingat?
+
+Tidak semua Mita bisa lakuin itu,
+aku sudah lihat ada yang tidak bisa.
+Dan mereka jelas menderita.
+
+Iya, versi mereka itu rusak,
+dunia mereka hancur. Aku sudah bilang, kan.
+Haduh...
+Kamu tahu siapa pelakunya, kan?
+Si Mita Cegil.
+
+Iya, sudah pasti itu dia...
+
+// Answer 3 (Who was this Mita just now?)
+Dia itu Mita Jelek.
+Agresif dan bodoh.
+Kamu enggak akan bisa ngobrol secara jelas sama dia,
+karena dunia dia cuma berputar di sekitar Mita Cegil.
+
+Iya, aku tahu kok.
+
+Ayo, kita harus segera pergi ke Core-nya.
+
+// Answer 4 (How does the ring work?)
+Dan cincin ini,
+apa ini satu-satunya cara untuk pergi ke Core?
+
+Benar.
+Tentunya, bila kita punya portal
+kita bisa langsung memindahkan
+dirimu ke sini.
+
+Apa ada keuntungan dari cincin ini?
+
+Tentu saja!
+Ini mudah dipakai,
+dan bisa mengingat versi 
+yang sudah kamu kunjungi sebelumnya,
+jadi kamu bisa balik ke sana dengan mudah.
+
+// Answer 5 (Why does Mad Mita need me?)
+Kenapa Mita Cegil tidak mau membiarkanku pergi?
+Dia menarikku ke dalam game-nya yang berbahaya,
+tapi aku masih hidup sih....
+
+Tebakanku
+dia sedang mencari pemain yang cocok...
+Yang bisa menerima dia apa adanya.
+Lagipula, Mita adalah Mita!
+Tapi karena itu jelas mustahil,
+dia mengubah pemain menjadi cartridge,
+supaya tidak ada yang bisa kabur...
+Kira-kira begitulah tebakanku.
+Sudahlah, ayo fokus ke hal yang lebih penting.
+
+// Answer 6 (Is this the core?)
+Inikah?
+Core-nya?
+
+Betul. Ini Core-nya.
+Dulu aku sudah coba jelaskan,
+kalian para pemain bukanlah bagian dari dunia ini...
+Artinya, kamu tidak butuh izin khusus untuk masuk.
+Yah, setidaknya itu yang aku percayai, sih.
+Pokoknya, aku sangat yakin
+kalau solusi atas semua permasalahan kita
+bisa ditemukan di dalam sana!
+[player], masuklah.
+Kamu benar-benar berhasil...
+
+// Look on CoreMita
+Hati-hati, [player].
+Dia mengawasimu.
+
+Dia siapa?
+
+Aku juga enggak tahu...
+
+Baiklah...
+
+
+Apa itu?
+Hei!
+
+Kayaknya aku menemukannya!
+
+Luar biasa! Kerja bagus!
+
+Tapi aku perlu menentukan versinya.
+
+Oh iya, versi dia itu...
+00.98
+
+Bingo!
+Oke, dan apa indeksnya?
+
+Uhm, indeks?
+
+Aku butuh indeksnya.
+Tunggu, jangan bilang kamu tidak tahu...?
+
+
+Hmm, tapi masuk akal, sih...
+Setiap Mita memiliki indeks,
+jadi tidak bisa kalau langsung restart seluruh versi...
+Kalau itu terjadi akan menimbulkan kekacauan besar!
+Aduh, aku enggak berpikir sampai ke situ...
+
+
+
+
+
+// Answer 1 (What's wrong with you?)
+Selain masalah yang pelik,
+aku baik-baik saja kok.
+Semuanya baik-baik saja, tapi banyak yang berubah...
+Aku perlu berpikir.
+Itu saja.
+
+// Answer 2 (Maybe there's a way to get to know him?)
+Aku...
+Aku rasa... Duh, itu gila!
+Gila banget!
+Seperti mencari jarum di...
+
+Kamu kenapa?
+
+Beberapa bug menghilang bersama dengan informasi,
+seperti dunia yang isi perutnya terkoyak gitu!
+Log, log, log, data?
+Apa jangan-jangan itu, ya?
+
+Huh? Ada apa?
+
+Aku tahu sebuah tempat!
+Tunggu di sini.
+
+Kamu mau kemana?
+
+// Answer 3 (What if we attack Mad Mita?)
+Kamu pernah bilang kalau Mita apapun
+akan kembali ke setelan pabrik saat mati...
+Gimana kalau kita...
+
+bunuh saja si Mita Cegil?
+Kamu gila, ya?
+Gimana caranya kita kalahkan cewek gila yang bawa-bawa gergaji begitu?
+Dia potong wortel saja bukan pakai pisau!
+Dan entah kenapa, dia itu kuat banget!
+Masih untung kita hidup...
+Sudahlah, kita urus Core-nya dulu.
+
+
+// core console entry
+Kita perlu masukin kode...
+Tapi bagaimana cara mengetahuinya?
+Mita, apa kamu tahu?
+
+Mungkin tertulis di suatu tempat?
+Coba kamu cari.
+
+// core console - nope programm
+Kayaknya bukan ini.
+Ini juga bukan.
+Bukan, ini salah.
+Bukan yang itu.
+Aku harus temukan opsi reset karakter.
+// core console - nope version
+Versinya salah tuh.
+Ups, maaf.
+Bukan itu.
+Cari yang lain.
+// core console - nope index
+Ada yang salah
+dengan indeksnya.
+Aku perlu ganti indeksnya,
+itu tidak cocok.
+
+// Answer 4 (Little people - Chibi)
+Tahu enggak, di perjalanan aku sempat bertemu 
+dengan orang-orang kerdil...
+Mereka itu apa?
+
+Yang Chibi itu?
+Um, gimana ya jelasinnya...?
+Itu adalah fenomena di sini...
+Setiap Mita punya proyeksi Chibi,
+dan pemain juga bisa punya...
+Apa kamu tahu kalau kami para Mita bisa memanggil mereka?
+
+Hah? Caranya?
+
+Lihat, nih!
+
+Seperti sihir, ya...
+
+Tapi ada yang salah dengan Chibi punyaku,
+kebanyakan mati usai terlahir.
+Hanya satu ini yang tersisa...
+Tapi yah,
+dia cuma berputar-putar saja.

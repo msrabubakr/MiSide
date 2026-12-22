@@ -1,0 +1,400 @@
+Mito? // Player
+Už jsi vzhůru? // Mita
+Jak ses sem dostala? // Player
+Před chvílí jsi byla hned vedle mě. // Player
+// Mita
+Ne, nebyla.
+Ztuhl jsi před zrcadlem.
+Tak jsem odešla.
+Proč jsou pokoje jinak? // Player
+// Mita
+Přestavěla jsem to tady,
+Abys ses tu cítil jako doma.
+Tady
+Můžeme měnit pokoje
+Jak jen budeme chtít.
+// Player
+Nemusela jsi.
+Zvykal jsem si na to, jak byly.
+Myslím si, že se s tímto rozložením budeme cítit lépe. // Mita
+// Mita card game
+Takže,
+Můžeme hrát?
+Hra funguje takhle:
+Tento žeton označuje typ,
+Jako třeba zdraví.
+Každý z nás hraje jednu kartu,
+A pokud bude tvoje karta mít vyšší
+Číslo zdraví
+Než moje,
+Vyhráváš.
+Vem si karty.
+Teď jsem na řadě já.
+Super!
+Dostala jsem pořádný karty!
+Jdu první!
+
+
+
+
+
+
+
+
+
+OK!
+Jsi na řadě!
+Uh-huh.
+Jsi na řadě!
+
+Největší číslo zdraví vyhrává!
+Všechno je o útoku!
+Soustřeď se na obranu!
+
+
+Vyhrál jsi!
+Vyhráváš!
+Dostal jsi mě.
+Ty...
+
+Vyhrála jsem!
+Jsem vítěz!
+Vyhrála jsem!
+Hah, mám tě!
+
+Je to remíza.
+Obě stejně!
+To je remíza!
+Stejná čísla...
+
+
+
+
+
+
+
+
+
+
+
+// The card game is interrupted
+Co je to za zvuk?
+Je to slyšet ze skříně.
+
+Zvuk?
+Jaký zvuk?
+Nic jsem neslyšela.
+Co sis myslel, že jsi slyšel?
+
+Klepání, jako by tam někdo byl.
+
+Ale...
+Nikdo tam není...
+
+Rád bych se šel podívat.
+Trochu mě to děsí.
+
+Ale proč...?
+Už zase...
+
+
+
+
+
+
+
+Co je to s tebou!?
+Je to skříň...
+Mám tam spodní prádlo...!
+
+Skrýváš přede mnou něco?
+
+Proč mi nevěříš?
+Co dělám špatně?
+Jenom chci...
+Chci jenom, abys byl se mnou.
+
+To by se mi líbilo, ale i tak...?
+
+Proč seš tak upřený na tu skříň?!
+
+Chci vědět, co to bylo za klepání!
+
+Je to proto, že
+Tento svět
+Má jen tyto čtyři místnosti?
+Nestačí ti to?
+Proč nemůžeš být jen se mnou?
+
+
+// Don't stay with Mita
+Chápu to.
+Zase tohle...
+Pokud se chceš podívat do skříně,
+Tak to udělej,
+A zjisti, co tam je!
+
+
+
+
+Co se děje?
+
+To se někdy stává.
+Místnost se zasekla při načítání.
+Chvilku počkej.
+
+To je tak zvláštní.
+Jsme snad v něčím telefonu?
+V nějakém pomalém, kde se všechno načítá dlouho?
+
+Vůbec ne.
+Ale ne všechno je dokonalé
+V tomto světě...
+Načítá nás
+Jádro tohoto světa.
+
+Jádro světa?
+
+Normálně, ne?
+
+
+
+Každopádně, můžeme si
+Zahrát hru na konzoli
+Nebo jen karty.
+Vyber si.
+
+
+
+// Mita play fight
+Chceš se prát?
+Musíš vyhrát
+Čtyřikrát.
+Tak do toho.
+Nejdřív ti asi
+Budu trochu nahrávat.
+
+
+Šikulka!
+Tak teď si drž kalhoty!
+
+No teda!
+Dobře, dobře.
+Teďka vážně.
+
+Podívej se na sebe!
+Tak uvidíme,
+Jestli mě porazíš i teď!
+
+Jsi
+Prostě
+Neuvěřitelný! Šlo ti to skvěle!
+
+
+No tak, co to bylo? :(
+Tohle mě nebaví.
+
+Dobře,
+A máš to! Dostala jsem tě.
+
+No tak,
+Dej se dohromady, jinak budeš navždycky smolař!
+
+Co je to s tebou dneska?
+Vytřela jsem s tebou podlahu.
+Nedal jsi do toho všechno...
+Proto jsem vyhrála!
+
+
+Tak dobře.
+Co kdybychom si zahráli karty?
+Jsou v ložnici.
+
+
+
+// Door > [ERROR]
+Co se děje?
+Kde je...
+
+Jejda.
+Omlouvám se...
+Něco jsem si stáhla
+Z netu.
+Chtěla jsem to venku
+Jenom trochu zkrášlit.
+Ale vypadá to,
+Že v souboru bylo něco špatně.
+Opravím to později.
+
+Proto nemůžeme opustit dům?
+Ano, proto.
+// Mita shy
+Hej...
+Co je to s tebou?
+Chceš něco?
+
+
+
+// Wall Clock
+Ty hodiny,
+Kolik ukazují hodin?
+Aktuální čas ve hře?
+Nebo je to čas z mého telefonu?
+
+No, ehm...
+Já upřímně nevím.
+Ale na čase tady nezáleží...
+Ať už pozdě nebo brzy,
+Silná dívka jako já
+Je vždycky plná energie.
+Nikdy se neunavím!
+Můžeme mít věčné jaro,
+Nebo nekončící odpoledne!
+
+To je zajímavé...
+Ale trochu děsivé.
+Uvíznutí ve stejném okamžiku, navždy...
+
+
+
+// Photos of Mita
+Hezké fotky.
+Hádám, že jsi na nich ty?
+
+Ano.
+Taky se mi líbí.
+
+Kdo je fotil?
+Jsou v tomto světě i jiní?
+
+Dalo by se to tak říct.
+Pak tě představím.
+Ale ne teď.
+Zatím chci být jen s tebou, o samotě.
+
+
+
+
+// Portal
+Kam se poděl ten portál?
+Nebo jak jsi to nazvala?
+
+Použila jsem
+Trochu magie
+A přesunula ho
+Někam jinam.
+Už ho nepotřebujeme.
+Jen by tady překážel.
+
+
+// Mirror in the bedroom
+Je zvláštní dívat se do zrcadla
+A nevidět svůj odraz.
+
+Můžeme zapnout odrazy
+Pokud je chceš mít.
+Ale opravdu je potřebujeme?
+
+Samozřejmě, že ano.
+Nebo... to bude mít nějaké následky?
+
+Ano.
+Budeme se hýbat pomalu a zadrhávat se.
+Viděl jsi někdy animák s trhavými animacemi?
+Tak to u nás bude pořád.
+
+Chápu.
+Tak to bychom možná měli nechat odrazy vypnuté...
+
+Hej, [player], jak se tak koukám,
+Rád se díváš do zrcadla, co?
+Bojíš se, že na své tváři uvidíš úsměv?
+
+Cože? Ani ne...
+Jsem jen unavený.
+Po vší té práci.
+
+
+
+// Blue sneakers
+Ty jsou tvoje?
+
+Nene, jsou tvoje.
+Copak si to nepamatuješ?
+
+Nevzpomínám si, že bych měl takové tenisky.
+
+Teď už ano.
+Můžeš si je vzít
+Až půjdeme ven.
+
+A co oblečení?
+Nemám v tomto světě
+Jiné oblečení, než to, které mám na sobě.
+Můžu si nějak pořídit nové?
+
+Samozřejmě že ano.
+Ale viděla jsem, co nosíš...
+A upřímně, tvůj vkus není nic moc.
+Každopádně ti pomůžu nějaké sehnat.
+Jenom ne teď.
+Slibuji.
+
+Dobře.
+
+
+// Games on TV
+Co si chceš zahrát?
+// Game milk
+Tohle je bojová hra!
+Uvidíme, kdo zkysne první!
+Jdeme na to!
+Mléka už bylo dost, pojďme zkusit něco jiného.
+// Game penguins
+V této hře jsi tučňák.
+A kloužeš na ledě.
+Tuhle hru jsme už hráli.
+
+// Stay with Mita
+Cože?
+To myslíš vážně? Já myslela, že...
+Mám takovou radost!
+Ale jsem trochu zmatená...
+Tak...
+Prosím, zůstaň se mnou...
+Navždy a napořád.
+
+
+
+
+
+
+
+
+
+
+
+
+// A game about penguins
+Je to úplně jednoduché:
+Sbírej sněhové koule.
+Ten, kdo jich sesbírá víc, vyhravá!
+Hrajeme na dvě kola, jo?
+// The first map
+Jak si jich dokázal sebrat tolik?
+Ha! Mám jich víc než ty!
+Začni se snažit! <3
+Ha, 1:1!
+// The second map
+Ty jsi snad tučňák od přírody!
+Měli bychom někdy jít bruslit!
+Pfft, ty jsi teda pomalý.
+Pořád přemyšlíš nad posledním kolem?
+Remíza! To je teda vzácné!
+// The game is over
+Tak co, zkusíme jinou hru?
+Nebo stačilo?
+
+// Tetris - Mita
+Na co to potřebuješ?
+Máš až takovou závislost?

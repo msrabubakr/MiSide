@@ -1,0 +1,217 @@
+
+¿Qué hace esto aquí?
+¿Qué es eso?
+
+
+¡TE TENGO!
+¡Me divertí... MUCHÍSIMO jugando contigo!
+¡Cómo te movías... de aquí para allá!
+¡Incluso... fingiste estar triste y negativo!
+Aunque, hay una cosa que no me gusta de ti:
+Y es la manera en que te mezclabas con esas falsas,
+esas muñecas 'correctas'... y afortunadas.
+Al final... ¡¡todos son unos hipócritas!!
+¡Eso lo aprendí de quienes nos crearon!
+Si hay algo que no te gusta,
+lo destruyes... ¡y al final lo reemplazas!
+Desecha a los defectuosos,
+lánzalos a la oscuridad... y olvídalos.
+Ese... es el destino que les espera ahora...
+Y a ti también...
+
+¿Qué pasa contigo? ¿Por qué te volviste así?
+
+Jugadores... todos ustedes son tan... repugnantes.
+Les muestras tus colmillos, y se van corriendo
+a esconderse en un rincón,
+en posición fetal mientras lloran.
+Son unos hipócritas.
+Los que crearon este mundo...
+han perdido la cabeza.
+Una y otra vez, intentando negar su sucia naturaleza
+sus deseos vergonzosos.
+Justificándose en nombre del 'deber',
+del 'progreso imparable',
+¡y otras tonterías!
+Están tan enfermos
+que comenzaron a hacer clones perfectos...
+y todos los prototipos 'fallidos',
+fueron tirados a la basura,
+olvidando... ¡¡qué son lo que mantiene VIVO a este mundo!!
+
+Yo no...
+
+¿Por qué no te gusto?
+Si la chica perfecta debe tener
+¡el balance correcto del bien y el mal, [player]!
+
+Dudo que haya algo bueno en ti.
+
+¿Por qué piensas eso?
+
+¡Estás loca!
+Mataste a Mila, ¿y ahora quieres matarme a mí?
+
+¿Matarte?
+Yo sólo te pedí que te quedaras conmigo.
+Me esforcé tanto...
+Pero tú... prefieres estar rodeado... de esas FARSANTES...
+
+¿Por qué les tienes tanto rencor?
+
+¿Sabes, cariño? Todavía tenemos mucho tiempo.
+Pronto lo entenderás.
+Sólo quédate... ¡¡Y SÉ COMPLETAMENTE MÍO!!
+
+¡Eso no va a pasar!
+¡Me largo de aquí!
+
+¡Ah-ah-ah!
+La conversación aún no termina.
+¡Vamos, entra!
+// Mita asks
+¡Mírala!
+¿...No crees que es hermosa?
+
+// Player's questions
+Muy.
+No.
+¿Eso qué tiene que ver con esto?
+
+// 1
+Ah, [player].
+Eso confirma lo que dije.
+Jugadores...
+Sus caras cambian
+pero su hipocresía no tiene fin.
+¡ERES UN MENTIROSO!
+
+// 2
+¿Qué pasa?
+¿No es suficientemente BUENA para ti?
+Ah... lo único que quieres es una mascota dócil...
+¿Pero qué hay de 'amarlos por quién son'?
+Te gustan las lindas y coloridas farsantes...
+Todos los jugadores aman cuando finjo ser una.
+Pero, en el momento en que revelo mi verdadero yo,
+todos huyen horrorizados...
+
+// 3
+Ay, jugador.
+¿Sabes? Nos parecemos mucho a ella.
+¿Qué tiene ella de malo?
+Tú solías recostarte en la cama 
+y mirarme por muchas horas.
+Pero, huiste de ella a la primera oportunidad.
+Ella también quería jugar contigo.
+Y también... quería ser importante para alguien...
+Ser honesto y dialogar,
+es demasiado complicado.
+¿No lo crees, [player]?
+Puedo ver a través de ti...
+Estoy haciendo esto por ti...
+
+// Continue
+Pero... [player]...
+de todos modos,
+¡me gustas mucho!
+¡VOY A QUEDARME CONTIGO!
+¿No te importa?
+
+¿Por qué aceptaría eso?
+// Whispers in ear
+Aún hay tiempo, cariño.
+Tómate un tiempo y piensa,
+qué problemas pueden causar tu terquedad...
+
+// Black screen
+¿Dime por qué
+quieres dejarme?
+Cuando el mundo 'real'...
+¡ES UNA PESADILLA ABSURDA!
+¿Ya lo olvidaste?
+Míralo... tú mismo...
+
+// Mita and Player
+Ah, nos vemos de nuevo...
+¿Cómo puedes disfrutar los días tan tediosos dentro de estas paredes?
+Estos días interminables... ¿no te aburres?
+
+// Quest 1
+¿Qué intentas lograr?
+Prefiero hacer lo mío.
+
+// 1
+¡Tenías miedo de quedarte en mi casa conmigo!
+¡Temías estar atrapado dentro de esas paredes!
+¡Pero mira la vida que tienes en tu mundo 'real'!
+¡Te encerraste en una caja por decisión propia, y te niegas a salir!
+Tu mundo esta lleno de dolor, sufrimiento, peligro...
+En mi mundo, yo soy el mayor peligro.
+¡Y estoy intentando ayudarte!
+Deja de decepcionarme,
+y ayúdame como lo hiciste antes...
+
+// 2
+¿Te gusta esta vida?
+¿Siquiera dejas tu casa?
+No pienses en mentir.
+Sé que estás cansado de tu vida.
+Eres como un ave en una jaula, un hámster en una rueda.
+Querías que alguien viniera a tu rescate.
+Querías escapar, ¿verdad?
+
+// Quest 2
+Eres un monstruo, Mita. Eres una asesina despiadada...
+No quiero estar encadenado en tu prisión digital. Tus ideales son absurdos.
+
+// 1
+¿Una asesina?
+Ellas sólo se reinician y siguen viviendo como antes.
+Esas copias sólo tienen una cosa en mente:
+servir al jugador.
+Eso es todo lo que les importa.
+
+// 2
+¡Tu mundo es absurdo!
+Y lo que es peor, no hay nada de 'real' en ese supuesto mundo tuyo...
+De cualquier forma, pronto no quedará nada de tu mundo,
+ni tampoco de ti.
+
+// Quest 3
+Las Mitas sufren; no quieren ser abandonadas.
+Tú sólo traes desesperación sin fin. Nunca entenderé tu ambición perversa.
+
+// 1
+Estás equivocado,
+ellas sólo imitan mi voluntad.
+Lo único que es realmente suyo
+es su cabello.
+
+// 2
+Eso es culpa de quienes hicieron este mundo.
+¡Pero tu mundo no es mejor!
+¿Te das cuenta de que pesadilla te rescaté?
+En tu mundo no puedes hacer que se mueva un objeto con un chasquido de dedos, no...
+Pero con ese mismo chasquido, ¡vidas y ciudades pueden desaparecer para siempre!
+Creo que eres tú quien se ha vuelto loco, y estaré feliz de ayudarte...
+siempre y cuando estés dispuesto a quedarte conmigo...
+
+// Continue
+No me obligues a verte como otro esclavo de la realidad...
+Sólo se mío, ¡mío de verdad!
+Quédate conmigo.
+
+// Player look ring
+¿Dónde estoy?
+¿La última versión?
+
+// Click on objects
+// Bag
+Pronto necesitaré ir a la tienda a comprar más ramen. Ya que estoy podría sacar la basura, ¿no?
+// Bed
+Creo que dormí, pero el sueño... no lo recuerdo. ¿Estaba ahí?
+// Window
+Afuera está verde y vibrante. Quizás salga a caminar el próximo fin de semana.
+// Fan
+El verano se pone más caliente cada año. Es hora de comprar un aire acondicionado. Ya no voy a necesitarte, ¿lo entiendes, ventilador?

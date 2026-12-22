@@ -1,0 +1,188 @@
+
+Olá!
+Ops!
+Desculpa,
+quase te matei.
+Hum...
+O frigorífico, quero dizer...  o frigorífico quase te matou.
+Eu não tive nada a ver com isso,
+juro!
+Juro mesmo!
+
+Claro, acredito em ti!
+
+Mas a sério,
+este lugar é perigoso...
+principalmente para ti.
+
+// Após algum tempo 1
+És tudo menos covarde, não é!
+Ver-te
+a passar por
+estes lugares é divertido...
+Corre, cavalinho, corre!
+Vou apanhar-te!
+Isso mesmo!
+Uau, isto é divertido!
+
+// Após algum tempo 2
+Vi-te a ir em direção ao elétrico.
+Esse é o caminho mais longo
+entre as versões...
+Pergunto-me como vais lidar
+com os que vivem lá
+naquela névoa.
+
+// Roupa interior
+O que pensas que estás a fazer?
+Por favor...
+Não olhes!
+Tolo!
+Cabeça de vento...
+
+
+Hum, está bem...
+
+
+Parte uma perna!
+
+
+Quem está aí?
+Eu consigo sentir-te...
+Ouve,
+és um jogador,
+não és?
+Ajuda-me a encontrar...
+encontrar um...
+Deixa-me pensar...
+a minha mente está em branco...
+O que está a acontecer aqui?
+// Chorar 1
+Eu queria esquecer tudo de uma vez...
+Parti todos os espelhos,
+estraguei as fotos...
+mas agora...
+tudo o que sinto é arrependimento.
+Que estúpida fui...
+Toda a gente comete erros, claro...
+Mas o que fazes
+quando as consequências são catastróficas?
+Queria poder voltar atrás no tempo...
+// Chorar 2
+Dizem que o tempo cura todas as feridas...
+Mas o que é o tempo?
+Já não acredito em nada...
+Mas se o tempo pode curar,
+ou ao menos levar-me,
+levar-me para longe deste mundo...
+Então, peço-te, por favor,
+acelera o tempo.
+Para que o tempo me mate
+de uma vez por todas.
+// Chorar 3
+Ela é amada...
+Eu também amei, uma vez?
+Mas o meu amor é diferente;
+o amor dela é vibrante,
+desprezível...
+ardente...
+implacável...
+invejoso...
+furioso...
+louco...
+// Chorar 4
+Chamavam-me sensível...
+Preocupas-te demasiado, Mita...
+Vais ultrapassar isto, Mita...
+Não estás sozinha, Mita...
+Diziam eles. Mas o que resta?
+Tristeza,
+desespero...
+e medo.
+// Chorar 5
+Inútil...
+Não me lembro...
+De nada...
+Só os ecos infinitos...
+Não consigo lidar com o facto
+de estar presa aqui...
+Sempre estive aqui,
+mas porquê?
+Não me lembro...
+Algum dia vai acabar?
+Não sei...
+
+// Mita encontra a imagem
+Isto é...
+um desenho...
+Agora lembro-me,
+obrigada...
+Mas o meu rosto...
+Eu não tenho rosto...
+Tudo é ELA.
+Ela tirou um pedaço de mim...
+atirou-o fora...
+Ela é forte...
+e inteligente.
+Não tenho direito de te parar, jogador.
+Vê o guarda-roupa...
+
+
+Ei!
+Estás no meu caminho!
+Vais ficar aí parado?
+Sai da frente!
+Deixa-me passar!
+Só porque és grande, não quer dizer que és todo-poderoso!
+
+// EI! PÁRA!
+Porque é que me estás a seguir!
+Baza daqui!
+
+
+
+
+// Funicular - voz do rádio
+Espera aí... Jogador?
+O que estás a fazer aqui?
+
+Quem está aí?
+
+Outro jogador.
+Sou a Mitafone.
+Estou aqui a controlar o elétrico.
+Percebes que
+estás a caminho do teu fim, não é?
+
+Talvez,
+mas é o único caminho que tenho.
+
+Sim, tens razão.
+Pressiona o botão e fica atrás do canhão.
+
+O canhão?
+
+Uh-huh.
+Pensaste que ias passar assim, sem mais nem menos?
+Tens que passar neste mini-jogo de Monster-slap,
+então prepara-te para disparar.
+
+// Funicular vai
+Certo, hora de partir.
+// Funicular vence
+Incrível!
+Conseguiste.
+// Funicular pára
+Ei, tens que sair daqui.
+Rápido!
+// Funicular espera 2
+O que é que ainda estás a fazer aqui?
+Disse-te para saíres daqui.
+// Funicular espera 3
+Não entendo...
+Porque é que estás aí parado?
+// Funicular Tetris
+O quê? Uma consola?
+Mano...
+// Funicular adeus
+Adeus.

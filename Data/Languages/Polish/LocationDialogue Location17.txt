@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Będę potrzebował czyjejś pomocy.
+Mam nadzieję, że ta Mita nie gryzie...
+
+Marnuję swój czas...
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, wstawaj!
+Mita!
+
+Mita, pobudka!
+Potrzebuję twojej pomocy.
+
+Kim ty jesteeeeeś?
+
+Musisz mi pomóc z dźwigniami.
+
+Jakimi dźwigniami?
+Daj mi spać...
+Albo przynieś mi kawę.
+
+Przecież są niedaleko...
+Mita?
+Mi-taa!
+
+
+
+// Player gives away the coffee
+Mita,
+masz swoją kawę.
+
+
+
+// MitaDreamer exercise
+Dźwignie...
+powiadasz...
+
+Tak.
+
+Skąd o nich wiesz?
+W sumie głupie pytanie...
+Patrząc na to,
+ile już tu jesteś... 
+
+Poczekaj chwilkę,
+muszę usiąść.
+
+Dobra, to..?
+
+Nie wiem co powiedzieć...
+Muszę iść dalej,
+pierścień wskazuje mi drogę.
+
+Masz jej pierścień?
+No to nie dziwię się,
+że znalazłeś to miejsce.
+
+Dokładnie.
+Więc, pomożesz mi?
+No wiesz, z dźwigniami?
+
+Spoko.
+Pomogę.
+Już... idę...
+
+
+Mita, no dawaj...
+Chodźmy już.
+
+Huh?..
+Dobrze.
+Chodźmy.
+
+
+// MitaDreamer fall
+Wstawaj.
+Jesteś aż tak senna?
+
+// MitaDreamer again sleep
+Obudź się.
+Już prawie jesteśmy.
+
+
+// Switches
+Dobra,
+jestem gotowa.
+
+Też jestem gotów.
+
+Dobra.
+Zacznę
+odliczać.
+I pociągniemy je razem.
+Okej?
+
+Po prostu nie zaśnij, okej?
+Zaczynaj.
+
+
+3
+2
+1
+
+// Player lose 1
+Zasypiasz?
+No dawaj,
+jeszcze raz...
+
+// Player lose 2
+Znowu?
+No weź,
+zas...
+Ja tu zasypiam...
+
+// Player lose 3
+Zaraz... usnę...
+
+
+
+Wspaniale,
+dziękuję, Mita.
+
+Mm-hmm.
+
+
+Drzwi...
+takie...
+wolne...
+
+
+Idę spać...
+
+// Why kitchen?
+Po co przyszliśmy do kuchni?
+Jak zasnę na zimnej podłodze,
+to będzie twoja wina.
+
+// Why bathroom?
+Nie rozumiem...
+Za jaką dźwignię mam tu pociągnąć?
+
+// Put button
+Nic się nie stało?
+Do czego w ogóle ten przycisk?
+
+// Cofee
+Jeszcze kawy?
+Czy znowu mi zaśniesz?
+
+Coo?
+Nieeee...
+Ta kawa jest okropna...
+Wszystko jest w porządku...
+
+// Button
+Mita? Przycisk nie działa... Słyszysz mnie?
+Haloo?

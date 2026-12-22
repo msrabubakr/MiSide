@@ -1,0 +1,837 @@
+﻿
+Végre itt vagy!
+
+Mi ez a hely?
+
+Mutasd a gyűrűt.
+Látom...
+Ez megteszi!
+Itt az idő tisztázni a dolgokat, nem gondolod?
+// If the player did not approach the good Mitya and decided to play a race - Mita Kind
+Egész végig itt vártalak,
+te meg nekiállsz játszani?
+Na mindegy, gyere ide.
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Ügyi vagy, nyertél!
+Én is játszottam vele!
+Sőt, az összes érmét begyűjtöttem,
+és így a teljesítményt is elértem hozzá!
+Nem volt könnyű, de tényleg.
+Komolyan, olyan nehéz az irányítása!
+
+// Quest 1 (Should I trust you?)
+Legalább nekem nem mentek el otthonról,
+nem úgy mint egyeseknek...
+És őszintén,
+én vagyok a legmegbízhatóbb errefelé, macikám.
+Ha akarod se tudod feladni az egészet.
+Meg kell állítanunk őt. Ő tényleg nincs magánál.
+
+// Quest 2 (How did I get here?)
+A gyűrű hozott téged ide.
+Remek találmány.
+Csak a játékosokkal kommunikál,
+és tereli el őket különböző verziókba.
+
+// Quest 3 (What is this place?)
+Ez a folyosó
+össze van kötve különböző játékverziókkal.
+Elég üres a hely, tudom.
+És hallottam olyan Mitáról,
+akinek a házát nem sikerült archiválni.
+A háza
+megszűnt létezni.
+Állítólag ezeket
+a folyosókat járja a mai napig.
+Szegény lélek...
+
+// Quest 4 (How did you end up here?)
+Tudod,
+sok idő eltelt a találkozásunk óta.
+Meg szeretném köszönni, hogy végre
+megszabadulhattam attól a tébolyult nőtől,
+a tébolyult ketrecével együtt.
+És csak hogy tudd,
+én könnyen tudok verziószámok között utazni,
+sajnos veled ellentétben.
+
+// Quest 5 (What did you do with the ring?)
+Megváltoztattam a célállomást,
+hogy oda vigyen téged, ahová lenned kell.
+Megpróbáltam úgy beállítani,
+hogy a legrövidebb utat válassza.
+Úgy működik, hogyha egy ajtót kinyitsz,
+a gyűrű azt az ajtót megváltoztatja, így az ajtó másik oldalán
+egy másik verzióba kötsz ki.
+
+// Quest 6 (Are the passages dangerous?)
+Amióta megérkeztem a játékba,
+sok fura dologba
+belebotlottam már.
+Ez a hely most csendesnek tűnik,
+de ettől a folyosótól...
+rossz érzésem van.
+
+Ez igaz. Ez a hely kezd
+nap mint nap kiszámíthatatlan lenni.
+De ne aggódj!
+Mindenre gondoltam.
+A legrövidebb, és legelhagyatottabb
+helyeken keresztül fogsz odaérni.
+
+Nagyon remélem, hogy igazad van.
+Mik élnek a folyosón?
+
+Hát,
+Játékhibák, anomáliák...
+és még élnek.
+Van olyan veszélyes, ami egy szempillantás alatt meg is támadhat.
+
+Őmm...
+És talán más, ellenséges Miták.
+Van nála tébolyultabb?
+
+Ismerek egyet...
+Rusnya-Mita.
+De nem én neveztem el így!
+Ő egy...
+nagyon kezdetleges verziója Mitának.
+Sok a baj vele,
+mert ő okozza a legnagyobb, játéktörő hibákat.
+Félek, hogy beléfutunk majd.
+Ő van a legközelebb a nullás verzióhoz.
+
+// Quest 7 (Will you help me get out?)
+Igazából most szövögetek még egy tervet.
+És nézd,
+a segítségemmel sikerült ide találnod, nem?
+Gondolj csak bele,
+van más választásod?
+Segítőkész vagyok!
+Ezzel nem vitatkozom.
+
+// Quest 8 (You were talking about some kind of plan...)
+Igen, el kéne érnünk a Maghoz.
+Az az érzésem, hogy majd ott
+fogunk megoldást találni a problémánkra.
+
+És te nem tudsz odamenni? Mire kellek én?
+
+Valamiért a Miták nem léphetnek
+be a Magba.
+Én is csak kintről láthattam.
+De ti, játékosok, mások vagytok.
+Szerintem te könnyen
+be tudsz majd oda menni.
+Akkor beszéljük meg részletesebben a tervünket.
+Oké.
+Kiváló.
+Tényleg...
+Itt az idő, hogy bemutassalak
+Vagány-Mitának.
+Ő az a Mita, aki vagány sapkát hord magán.
+Emiatt ki is találtam neki egy ari becenevet!
+Sapi.
+Részletesen átbeszéltem vele is a tervet,
+ami Téboly-Mita ellen irányulna.
+Erre, [player]!
+
+
+Halihó!
+Te vagy az... én játékosom?
+Hogy hívnak?
+[player]...
+
+Na egy pillanat...
+Sapi...
+nem emlékszel rám...?
+
+He'?
+Ki a fene vagy te?
+
+Ajjaj, ez nem jó...
+[player],...
+Szerintem itt volt...
+Téboly-Mita...
+Sapi, hegyezd a füled.
+Próbálj meg emlékezni, kérlek!
+
+Mégis mire?
+Úgy nézel ki, mint én.
+
+Ezzel nem megyünk sokra.
+Úgy látszik, [player],
+a dolgok sajnos
+nem a terv szerint haladnak...
+A portál segítségével
+seperc alatt odaértünk volna a Maghoz,
+de sajnos Sapi nélkül nem tudjuk üzembe helyezni a gépet.
+Még alkatrészek is hiányoznak.
+Sapi lehet, hogy nyafka, de az agya munkálkodik, ha kell.
+Most akkor mi lesz?
+Kitalálok valamit.
+Mégis mit tett Téboly-Mita vele?
+
+Azt... azt hiszem...
+hogy megölte őt.
+Megölte??
+
+És mivel meghalt,
+Sapi újraindult.
+Az emlékét elvesztette,
+így természetesen
+a tervünkről is
+megfelejtkezett.
+
+Ez tényleg nem jó...
+Bár jobb, mintha örökre eltűnne, nem?
+De ki tudja.
+És velünk, játékosokkal mi lesz?
+Ha meghalunk, mi is újraindulunk?
+
+Az emlkékeidet vissza lehet állítani,
+ha kazettává válsz.
+De azt tőlem már ne kérdezd, mi lesz,
+ha meghalsz.
+
+Kazetta, hát persze.
+És azt honnan tudom, hogy kazetta vagyok?
+
+Gyere ide,
+megvizsgállak.
+// MitaKind check
+Ne aggódj,
+még nem vagy kazetta.
+Élsz és virulsz, mint egy ember.
+
+Hurrá...
+
+Na most mitévők legyünk...
+Hadd gondolkozzak...
+Teljesen át kell írnunk a tervet...
+Hmm...
+Na egy pillanat...
+Szerintem kitaláltam!
+Add ide a gyűrűdet!
+
+Remek.
+A célállomást átírom.
+
+Hová irányítasz engem?
+
+Gyermekem, most hallgass ide.
+Ahhoz, hogy elérd a Magot,
+különböző verziókon kell majd átvészelned magad.
+Semmi másra ne koncentrálj, csak előre.
+
+Egyedül kell mennem?
+Fogalmam sincs, hogy fogok egyedül odatalálni.
+
+Amíg a jelenlegi szituáció engedi,
+mindent megteszek, hogy segítsek neked.
+Majd én mutatom mit kell csinálnod,
+és hogy hová kell menni.
+Aztán majd még beszélünk.
+Nagyjából 10 percre lenne szükségem.
+Addig szórakozzatok Sapival egy kicsit.
+
+// MitaKind ready, if player near
+Na,
+kész van!
+// MitaKind ready
+[player],
+végre kész!
+// MitaKind ring
+Húzd ezt fel.
+Rossz hírem van, [player].
+Tényleg egyedül kell elindulnod.
+Nekem még ki kell derítenem, mi folyik itt.
+Pedig olyan hibátlan volt a tervem...
+És most egyre csak rosszabbodik minden.
+Így talán megjavíthatjuk a portált...
+Csak meg kell keresni a hiányzó részeket...
+Megkeresem, és talán
+megjavíthatjuk...
+De most sürget az idő.
+Téboly-Mita ismeri ezt a helyet,
+és ha sokáig maradsz, egyre kockázatosabb lesz minden.
+Sok sikert, [player]! Majd még találkozunk!
+
+Értem.
+Remélem addig még életben maradok.
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Miért?
+Ki vagyok?
+Haza akarok menni!
+Hogyan?
+Miért?
+
+Mi a...?
+
+// LimpingPerson
+Te...
+igazi vagy?
+
+Szasz!
+Új vagy?
+Új?
+Te nem a játék része vagy, igaz?
+
+Nem...
+Mondd, te jól vagy?
+
+Ez csak egy kis karcolás.
+Már egy éve vagyok itt,
+és imádom ezt a helyet!
+Értem... Mi ez a hely?
+Valami verziókat összekötő tér.
+És hogyan juthatok ki innen?
+
+Passz!
+Nem akarom tudni.
+Én nem akarok innen elmenni.
+...Miért nem?
+Elég, nincs időm. Sietnem kell.
+Mita drágám csak énrám vár.
+Meg kell őt keresnem...
+Ég veled.
+Várj...!
+Kopj már le!
+
+
+Mindent hallottam!
+Nem értettem semmit belőle,
+de olyan vérpezsdítőnek hangzik!
+Azt hiszem
+már ismersz engem, nemde?
+Mita vagyok!
+Egyértelműen más vagyok, mint az a Mita.
+Tudod miért?
+Mert nekem van egy...
+tádááám!
+Vagány sapim!
+És bumm!
+Csúcsszuper kesztyűm!
+És ez még nem minden!
+Nézd ezt a baró gitárt!
+Hát nem gyönyörű?
+Játsszak rajta valamit?
+
+// MitaCap Guitar Yes
+Ezaz!
+Hadd vegyelek kézbe!
+Csapassuk!
+Hát, ennél boldogabbat is tudnék játszani.
+Na mindegy.
+// MitaCap Guitar No
+Ajj, jól van.
+
+
+Hű,
+olyan cserfes vagy.
+
+Ugye?
+De még mennyire!
+Miért ne
+menjünk
+játszani?
+
+// GAME HUMMER
+
+Milyen nagy ez a piros gomb...
+Annyira meg akarom nyomni...
+Megnyomhatom?
+
+Nyugalom, mindjárt erre is sor kerül,
+szóval ne türelmetlenkedj!
+Foglalj helyet.
+// Player sit
+Na,
+és most?
+Megnyomhatom?
+
+Haha!
+Imádom ezt a játékot!
+De valami hiányzik...
+Biztos itt van az eszköztárban...
+Egy pillanat...
+Hopszi!
+Hát...
+Legalább tudd,
+ez a játék úgyis korhatáros.
+
+Mi volt a kezedben?
+
+Nem tudod?
+Azzal tömítem be azokat a lyukakat...
+
+Lyukakat?
+Nem láttam semmilyen lyukat a falon...
+
+Milyen falon?
+Á, na mindegy,
+csak játsszunk már!
+
+Lassan elmegy a kedvem...
+
+Naaaa...!
+Tudod hogy kell játszani?
+
+
+// How play hammer game
+Látod azt a számot?
+Az egy időzítő.
+Ha letelik az idő,
+az azt jelenti,
+hogy üthetsz a gombra.
+Ha túl lassú vagy,
+vagy előbb nyomod meg a gombot,
+akkor lekeverek egyet az ütővel!
+
+Várj, meg fogsz ütni?
+
+Ne aggódj,
+majd meglátod.
+
+// Kick player 1
+Áú!
+Nem fogtad vissza magad.
+Fájt?
+Nem.
+Akkor minden rendben!
+
+// Kick player 2
+Na,
+kezdem megszokni!
+Csak nézd!
+Ez tetszeni fog!
+
+// Kick player 3
+Ezt nem nekem találták ki!
+Haha!
+Király vagyok!
+Szuper vagyok!
+És ari!
+
+// Kick MitaCap 1
+Te kis...!
+Vigyázz,
+ez fájni fog!
+
+// Kick MitaCap 2
+Megint vesztettem!
+Nem fájt?
+Persze, hogy nem. Ez nem igazi!
+Nyertél.
+
+// Kick MitaCap 3
+Nem is rossz ez a játék, heh.
+Mókás, nem?
+Nekem is tetszik!
+Mostantól ellenségek vagyunk!
+
+// GameHammer End
+Ennyi?
+Igen, ennyi!
+Jó játék volt!
+
+
+
+
+
+
+
+// GAME DANCE
+Ez a táncparkett?
+Olyan kicsi...
+
+
+Juhé!
+Táncoljunk!
+A kezdők választanak
+zeneszámot!
+
+Legyen ez!
+
+Rendicsek!
+Én kezdek!
+Megmutatom, hogy kell ezt csinálni!
+
+// MitaCap StopDance 1
+Huhh!
+Szerinted
+meg tudod dönteni a rekordom?
+Bizonyítsd be!
+
+// MitaCap StopDance 2
+Na,
+hogy tetszik?
+Most te jössz!
+
+// MitaCap StopDance 3
+Psszt psszt psszt psszt!
+A színpad
+most már csak a tiéd!
+
+// MitaCap = Lose 1
+Haha!
+Na ki a királynő?
+
+// MitaCap = Lose 2
+Huhh!
+Mi olyan nehéz ebben?
+Csak három gomb!
+
+// MitaCap = Lose 3
+Mi a gond? Ez csak három gomb,
+mégis úgy játszasz,
+mint egy nyugdíjas, haha!
+
+// MitaCap = Win 1
+Atomkirály!
+Nem tudtam,
+hogy neked is megy!
+
+// MitaCap = Win 2
+Azta!
+Tudsz te mozogni!
+Szép munka!
+
+// MitaCap = Win 3
+Váó!
+Te érzed ám a ritmust!
+Született tánclábú!
+
+// MitaCap = Draw 1
+Te,
+én!
+Remek csapat!
+
+// MitaCap = Draw 2
+Fantasztikus
+páros lennénk!
+
+// MitaCap = Draw 3
+Ha ezt
+elszúrtad volna,
+vesztettél volna!
+
+// MitaCap Next? 1
+Na,
+kövi menet?
+
+// MitaCap Next? 2
+Szép munka!
+Jöhet az utolsó menet?
+
+// MitaCap Endgame
+Szép volt, szép volt,
+jól kitáncoltuk magunkat!
+
+// Just talk
+// Photo
+Csodásan festesz a képeken.
+Te aztán tényleg merész vagy.
+
+Haha, ilyen vagyok én!
+Tudják meg, errefele hogy kell élni!
+
+Ő... kik tudják meg?
+
+Tőlem kérdezed?
+Az mindegy! A káprázatos szépségemtől úgyis mindenki megvakul!
+
+// CutBoard
+Azta...
+Sok van belőlük...
+Minek?
+
+Mit gondolsz, minek?
+Sok csodás dolgot lehet vele csinálni!
+Mint például...
+Répát szeletelhetsz...
+és...
+répát szeletelhetsz...
+és még...
+
+Értem, értem.
+
+Azért van belőlük sok...
+mert valami történhetett, és pukk...
+egyszer csak megsokszorozódott...
+
+// Books
+Sokat olvasod őket,
+mert ennyire unatkozol?
+
+Utálom a könyveket!
+Én inkább cselekszem!
+
+Így is lehet mondani.
+De így belegondolva...
+
+Mozgok, cselekszek, érintek!
+Ezeket könyvekkel nem lehet visszaadni!
+Ha velem lennél,
+sok mindent csinálhatnánk együtt!
+Ja, biztos.
+
+// Fruits
+Olyan szépek az almák.
+Ez dekoráció?
+Vajon lejárnak?
+
+Az almák?
+Megeszem mind,
+mielőtt lejárnának.
+Aztán... visszatérnek valahogy...
+
+// Photo and cat
+Milyen aranyos macska!
+
+Ugye milyen zabálnivaló?
+
+Zabálnivaló?
+Ugye nem zabálod őket?
+
+Persze hogy nem,
+te butuska!
+Úgy értem,
+sose láttam
+igazi macskát.
+Csak képeket láttam az interneten.
+Annyira arik!
+
+Igen, aranyosak.
+Imádom őket.
+
+// Mita Kind with ring
+Mit csinálsz?
+
+Ez a gyűrű interfésze.
+Jelenleg az útitervet változtatom meg.
+
+De csak körbe és körbe mész.
+
+Számodra csak úgy néz ki,
+de én jelenleg adatokat továbbítok.
+
+Sokáig tart még?
+
+Csak! Hagyj békén,
+és seperc alatt készen leszek.
+
+Frankó!
+hogyha továbbra is zavarunk,
+akkor nem leszel seperc alatt készen?
+
+Ó, Sapi,
+bár vissza tudnánk szerezni az emlékeidet...
+
+Minden rendben lesz majd...
+
+Jupi!
+
+Nincs vesztegetni való időnk.
+El kell jutnunk a Maghoz.
+
+Veletek mehetek?
+
+Hát, nem is tudom...
+
+Akkor ez egy nem?
+
+Attól tartok.
+
+// PlayerChibi
+Kések... elkések!
+Túl sok kaját ettem.
+Á, megint munka?
+Milyen nap lesz holnap?
+Hol a számítógép?
+Ki fognak rúgni, ha nem fejezem be időben!
+Mindent elmentettem?
+Valaki szeret egyáltalán?
+Hová megyünk?
+Hé!
+Kevés a türelmem...
+Többet kellene dolgoznom...
+Nem tudom befejezni!
+Hol a telefonom?
+Jaj...
+Mi történt tegnap?
+Sose ér véget ez a nap!
+Helló?
+Van szabad ágyad?
+Most mitévő legyek?
+Ma biztos nem fogom tudni befejezni!
+Nem tudom mi lehet a gond!
+Melyik falba verhetem a fejem?
+Húsz perc simán elég a pihenésre.
+Ugyan, az alvás béna!
+Ideje fürödni, aztán vár a munka.
+Éhes vagyok.
+Ez... nagy probléma...
+
+// Player is gone 1
+Őmm...
+
+Hahahah...
+
+Hát,
+igen...
+elszelelt innen.
+
+Érdekes,
+és vicces is! :D
+
+Jaj, most komolyan.
+[player], mit csinálsz?
+
+// Player is gone 2
+Most meg?
+
+Megint elmész, [player]?
+
+Rendben van!
+Sajnálom!
+
+Csak kérlek, gyere vissza, [player]!
+
+// Don't pay attention
+Rám se hederített...
+Uncsi...
+
+// quest Cap 1
+Hogy szólt a terv?
+
+Terv?
+Milyen terv?
+
+Ó, tényleg.
+Az emléked kámforrá vált.
+
+Nagyon vicces!
+Mire kéne emlékezzek?
+Ez valami vicc?
+Az arcodat nézve...
+Komolyan nem tudom eldönteni!
+
+// quest Cap 2
+Mit érzel, amikor meglátod,
+hogy van rólad egy tökéletes másolatod?
+Mint például az, aki most a gyűrűvel babrál.
+
+Már majdnem rásikítottam.
+Tudod, hogy meglepjem őt.
+„Aztapaszta! Ez az én klónom!”
+De én sokkal jobb vagyok!
+És sokkal vagányabb is. :)
+Nézd morcikirálynőt!
+
+Hallak titeket,
+nem vagytok annyira messzire!
+
+// quest Cap 3
+Nem megy tönkre a hajad a sapkától?
+A kesztyűktől nincs meleged?
+Soha nem veszed le őket?
+
+Na na!
+Kontrolláld magad!
+Vegyek le valami mást is? :)
+
+Komolyan mondtam.
+Jaj...
+
+// Carrot
+Hoppá!
+De sok répa!
+Micsoda hiba!
+Haha!
+
+// DoorExit
+Na na, várj csak!
+Szerintem nem akarod látni, mi van ott.
+Maradjon titok! :)
+
+Mi van az ajtó mögött?
+
+A titkok titkosak,
+és titokban tartják őket!
+
+Jaj,
+nyugalom!
+
+// Tetris
+Váó!
+Mi ez?
+Videójátékozol?
+Játszhatok?
+
+Aham.
+
+Mi a játék lényege?
+
+Érmét gyűjtesz,
+a békákat meg megkerülöd.
+
+Uncsiiiii!
+Ez milyen unalmas játék már!
+
+// Tetris again
+Ezt meg honnan szerezted?
+Pedig eldobtam előled...
+Furcsa, nem?
+
+// TV
+Ó!
+Gratulálok!
+Találtál egy hibát!
+Gombnyomásra be kellett volna
+kapcsolnia a tévének,
+de ehelyett eltűnt!
+Ugye milyen baró?
+
+// Player sit
+Szerintem leülök.
+
+Na, mit csinálsz?
+Felkelés!
+Inkább szórakozzunk!
+
+// Goodbye 1
+Azon az ajtón keresztül
+éred el a folyosót.
+
+Sok sikert!
+
+// Goodbye 2
+Nem kell félni, [player]!
+Indulás!
+
+Én nem hagynálak
+itt sose!
+Szóval maradj még!
+
+Sapi!
+Elég a viccelődéssel!
+
+Bleh!
+
+// Goodbye 3
+Mit állsz még itt?
+Kifutunk az időből!
+
+Jó napot!
+Akarom mondani viszlát!

@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Ćao, ja sam Mita!
+Kako se ti zoveš?
+Drago mi je, [player]!
+Hej... [player],
+Bila sam u žurbi i nisam stigla pa pospremim...
+Možeš li mi pomoći?
+Uh..
+Puno ti hvala!
+
+[Player], krče mi creva...
+Veoma sam gladna...
+Možeš li mi pomoći da nabavim sastojke za supu?
+Jej! To je sve što mi treba!
+Hoćemo zajedno da je spremimo?
+
+
+Razmišljala sam da danas kupim prenosni televizor—
+mali televizor sa antenom. Idealan za šetnje, slažeš li se?
+Usput, možeš da igraš igre kako bi zaradio novac.
+Oh! Jesi li znao da možeš zaraditi novac igrajući igre?
+
+Jej! Uspeo si! Sada imaš dovoljno da mi kupiš prenosni televizor!
+Upravo taj! Mali, prenosiv i jeftin—baš kakvog želim.
+Hvala ti!
+
+Ćao, [player]! Baš si mi od pomoći, iskreno.
+Ali... onaj televizor? Bio je kul, ali se već pokvario.
+Kakogod, možeš li mi pomoći da pomerim ovaj ormar?
+Mnogo je težak... >.<
+Hvala ti, dragi! <3
+
+Oh, [player]! Prošao je samo jedan dan, ali već si mi puno nedostajao!
+Volela bih da možeš češće da me posećuješ.
+
+Je l' ovo za mene?
+Hvala ti puno, puno!
+
+Hej, [player]! Razmišljala sam...
+Želela bih da možemo da se upoznamo uživo.
+Frustrirajuće je što to ne možemo.
+Uvek mi pomažeš, svakog dana si dobar prema meni...
+Želim da mogu i ja nešto za tebe da učinim.
+...
+Oh, imam ideju!
+Sada smo zajedno.
+Sada spusti telefon.
+
+
+// T-shirt on the bed
+Šta će ovo ovde?
+// Rubik's Cube
+Pa, nije kao da mi je bila od koristi...
+Rešio sam je jednom i više je nisam ni pipnuo.
+Možda sam shvatio da neću uspeti da je rešim ponovo?
+// Computer
+Da vidimo...
+Da napravim listu zadataka...
+Da skriptujem reakcije karaktera,
+I možda da malo programiram.
+// The airplane
+Stvoren je za let!
+// Trash in the corner
+Uf, nikad nemam vremena da izbacim smeće...
+Ali uradiću to sad, stvarno!
+Nego, kad je beše dan za čišćenje?
+// Photo of a cat on a watermelon
+Ona je bila najbolja…
+Mačka koja se izležava na lubenici.
+// Photo with a girl
+Moja sestra i ja
+uopšte ne ličimo.
+Ona non-stop izlazi,
+dok ja sve vreme čamim u kući.
+// Photo with people
+Hm...
+Kancelarijski život nam je zaista usadio
+svoje manire, zar ne?
+I dalje osećam neku čudnu povezanost.
+Ali
+hoću li ih ikada
+videti još jednom?
+Čekaj, što sam uopšte i okačio ovu sliku na zid?
+
+
+
+
+
+
+
+
+// Nope name
+...
+Oh, ne.
+Oh ne, tako nećemo moći.
+
+// Name Developer
+Jesi li siguran da želiš da iskoristiš ime developera?
+Meni se sviđa, ali...
+
+// Bad name
+Cenila bih ako ne bi koristio takvo ime.
+Uopšte ne zvuči lepo.
+
+// Go restart
+Ne, ne radi se to tako. Hajmo ispočetka.
+
+// Name with numbers
+Oh, koristićeš brojeve? Gde je tu kreativnost?
+Kakogod, tvoj izbor!
+
+// Name Mita
+Mita?
+Zaista hoćeš da koristiš moje ime?
+Ili... je to zaista tvoje ime?
+Bez uvrede, ali volela bih da budem jedina Mita ovde ♪
+
+// Day 10
+Oh, vratio si se!
+Hej, izgubila sam četku za kosu…
+Možeš li mi pomoći da je nađem?
+Prvo proveri stočić pored kreveta—mislim da sam je tu ostavila.
+// Looked in the bedside table
+Hm, nije tu...
+Možda je negde drugde?
+Samo nemoj da gledaš u rerni, važi?
+Već sam proverila tu.
+// Looked into the stove
+Hej! Rekla sam ti da ne gledaš tu!
+Okreni se—počistiću ovo!
+...Evo ga, gotovo. Pogledajmo negde drugde.
+Oh, i, ovaj... zaboravi šta si upravo video, u redu?
+// Found a hairbrush
+Pronašao si je! Dobar posao!
+Šta ćemo dalje da radimo?

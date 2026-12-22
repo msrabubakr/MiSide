@@ -1,0 +1,9 @@
+// Player start
+Kde to som?
+Vyzerá povedome.
+Počkať... Ja som v tej hre?
+// Player try open the door
+Zamknuté?
+// Player in dark
+Je tu tma.
+Nič nevidím.

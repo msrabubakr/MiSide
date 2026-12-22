@@ -1,0 +1,84 @@
+// The first meeting
+Kto si?
+Čo sa deje?
+Nevieš rozprávať?
+
+
+Počkať...
+Chceš odísť, však?
+
+Áno.
+Potrebujem sa dostať
+do predchádzajúcej verzie.
+
+Do predchádzajúcej verzie?
+Prečo odísť a ísť
+niekde inde?
+Prečo nezostať tu
+a byť môj
+druhý kamarát?
+
+// Skipping all dialogs
+Okej...
+
+// Standing by the window (Random)
+Nenájdeš cestu von dverami.
+Zdá sa, že sa ponáhľaš...
+Beh v kruhoch ťa nezachráni.
+Tak túžiš po úteku?
+Skontroluj okno.
+
+
+// Quest 1 (Nie si Mita?)
+Hráč... ty si hráč, však?
+Môžeme hrať spolu.
+Ak nájdem silu,
+určite si zahráme.
+
+// Quest 2 (Čo sa ti stalo?)
+Nie som si istá, alebo len neviem...
+Myslím, že sa nič zlé nestalo...
+Ale v poslednej dobe sa nič dobré nedeje...
+Aj keď, aspoň mám priateľa.
+Prečo ma všetci ostatní hráči opustili?
+Nestačila som?
+Bojím sa...
+
+// Quest 3 (Stať sa druhým priateľom?)
+Priatelia...
+Teraz mi ich zostalo tak málo.
+Zostáva len jeden...
+Som smutný, hráč.
+Budeš môj priateľ?
+
+Rád by som,
+ale musím isť dalej...
+
+Bolí ma srdce...
+
+// Quest 4 (Je toto tvoj dom?) - MitaLittle
+Domov?
+Hráč... Vyzeráš inak...
+Tvoje ruky sú kratšie a tvoja tvár nevyzerá tak nahnevane...
+Hráč, stal si sa mäkším, láskavejším.
+
+Nie som si istý...
+čo to znamená.
+
+To je v poriadku...
+veď mi už nikto neublíži, nie?
+
+// Quest 5 (Ako to tu môžem opustiť?)
+Naozaj ma opúšťaš?
+Je to snáď len môj...
+osud?
+
+ja...
+
+Dvere vám nepomôžu.
+
+// Hold player (Random)
+Prečo odchádzaš?
+Zostaň tu...
+Hraj so mnou!
+Hráč...

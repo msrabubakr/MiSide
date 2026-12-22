@@ -1,0 +1,150 @@
+
+Mita?
+
+Kako si dospeo ovde?
+
+Ti si Mita, zar ne?
+Ali si nešto drugačija...
+
+Vidim, opažljiv si.
+I u pravu si.
+Ja nisam Mita koju si pre upoznao.
+Pazi se, ona smera nešto
+zlokobno.
+
+Ha, zlokobno?
+
+Nema vremena za objašnjavanje:
+ako ovo upali, sve ću ti objasniti.
+Uzmi ključ. Pored sofe je.
+
+Ali...
+
+Sačuvaj svoja pitanja za kasnije!
+Daj mi ključ.
+Uzmi ovaj prsten.
+Ha?
+Želiš da izađeš odavde, zar ne?
+Pa, da...
+Onda ga stavi.
+To je koristan artifakt,
+verovatno će ti uskoro biti potreban.
+
+U redu...
+Uzgred, ja sam
+[player].
+
+Znam,
+[player].
+Ja sam... Mita.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+Vidiš tu
+konzolu? Uzmi je.
+
+Je l' ovo neki snimak?
+Ko je ovo sa njom?
+
+To se upravo sada dešava.
+To je još jedan igrač.
+Iskorišćava ga.
+Možda će pokušati
+da i njega pretvori u kasetu.
+
+Odmah moram da pobegnem odavde.
+Ti, takođe.
+
+Tako je.
+
+Dakle, kažeš
+da ga iskorišćava.
+Ako izvučem kasetu, šta će se desiti?
+
+To bi verovatno
+nepovratno oštetilo kasetu.
+Što znači...
+da će igrač umreti.
+
+...
+A šta ako samo isključim konzolu?
+
+To bi moglo da upali...
+Vredi pokušati. Na konzoli imaš crveno dugme!
+Vidiš li ga?
+Evo ga.
+Pritisni ga.
+
+// MitaKind quest 2
+Ja moram da ostanem.
+Postoje pitanja koja želim da je pitam
+kako bih otkrila više o njoj.
+Mada, čisto sumnjam da će mi odgovoriti...
+
+// MitaKind quest 3
+Ovo je, zapravo, moja verzija.
+Bila sam sa svojim igračem,
+a onda se nešto desilo odjednom.
+Onda se ona pojavila...
+i pretvorila igrača u kasetu,
+a mene zaključala ovde.
+
+Pretvorila ga je u kasetu?
+Može to da uradi?
+Ali zašto?
+Šta će joj igrači?
+
+Očigledno je da je luda...
+Poigrava se sa nama i koristi nas za svoje mahinacije!
+Igrače pretvara u kasete...
+Neki nisu ni skontali šta im se dešava...
+A neki koji jesu se nisu opirali...
+To je baš jezivo...
+Moraš da nam pomogneš!
+Ja? Ali kako?
+Trebaš mi!
+Ako nam pomogneš, ja ću tebi pomoći!
+Ovo je možda naša poslednja šansa.
+Prsten će te navoditi u pravu verziju.
+Tamo ćemo se naći.
+
+// MitaKind quest 4
+I dalje ne razumem u potpunosti
+šta sam video gore...
+Ta Mita...
+Je l' pokušala da me ubije?
+
+Ubije?
+Imala je na umu mnogo goru stvar od toga...
+Moraš da požuriš.
+
+// Hide!
+Prokletstvo! Sakrij se!
+Ček, šta...?
+Požuri, dolazi!
+Prati prsten—odvešće te na sigurno!
+
+
+E, sad, hoćeš li mi reći gde je?
+
+Zašto bih?
+Nećeš li ga ubiti?
+
+Dakle, odbijaš da kažeš.
+U redu, prihvatam izazov.
+Znam da je negde ovde.
+
+Zašto si tako zla prema nama?
+Nećeš ni da mi kažeš o čemu se radi!
+Pored toga...
+šta će ti igrači?
+Oni nisu igračke!
+Šta je ušlo u tebe?!
+
+Tišina. Drži jezik za zubima, draga.

@@ -1,0 +1,87 @@
+
+Hei, kamu!
+Halo!
+Kamu mau keluar?
+Kalau begitu, bantu aku cari kuncinya!
+// Key Search
+Sial! Enggak ada kunci di sini!
+Di sini juga enggak ada—
+Enggak ada sama sekali!
+Ketemu!
+
+// The usual conversation
+Oh, aku kira kamu bakal lebih pendek!
+Ternyata kamu tinggi—
+seperti saudariku!
+
+Saudarimu?
+
+Iya, saudariku.
+Jangan bilang kamu belum pernah ketemu dia!?
+
+Uh... Pernah... Kayaknya?
+
+Kamu ini bodoh, ya?
+
+Erm...
+
+Hadeh, memang bodoh ternyata...
+Sudahlah, buruan bantu aku cari kuncinya!
+
+// Next work
+Sini.
+Masukkan besinya ke pipa!
+Terima kasih!
+Sekarang ambilkan aku kayu itu!
+Terima kasih!
+Tolong bantu lagi, ya!
+Sudah selesai! Sekarang...
+wow, indahnya.
+Ayo, tekan itu!
+Siap-siap, ya...
+nih, ambil!
+Kuncinya buat kamu!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Are you Mita?)
+Aku ChibiMita.fbx!
+Punya banyak dialog,
+berbentuk paling simpel, dan—
+yang terbaik—punya rambut indah!
+
+// Quest 2 (Have we seen each other yet?)
+Dasar bodoh!
+Yah, kamu lumayan lucu sih,
+karena menanyakan pertanyaan konyol kayak gitu.
+Sayangnya,
+ini pertama kalinya kita bertemu!
+Tapi...
+Kalau kamu mencuri penampilanku yang luar biasa ini, 
+aku bakal bikin kamu menyesal!
+
+// Quest 3 (Why are you here?)
+Kamu masih belum paham?
+Ini tuh checkpoint—
+untuk menguji kegigihanmu!
+Nah, ayo bergegas!
+Aku di sini untuk membimbing jiwa yang tersesat!
+
+// Quest 4 (Why are you helping me?)
+Maksud kamu?
+Kamu enggak berhak dibantu, begitu?
+
+Apa?
+
+Betul-betul, ya...
+Kamu kan tiba-tiba muncul entah darimana!
+Kamu tuh harusnya enggak boleh ada di sini,
+makanya aku bantu kamu!
+
+Dadah, bodoh!

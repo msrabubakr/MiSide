@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Olá, eu sou a Mita!
+Qual é o teu nome?
+Prazer em conhecer-te, [player]!
+Hum... [player],
+Eu talvez tenha saído apressada mais cedo, e agora isto está uma confusão...
+Podias ajudar-me a arrumar um pouco?
+Uau...
+Muito obrigada!
+
+[player], o meu estômago está a roncar...
+Estou com tanta fome...
+Achas que poderias ajudar-me a arranjar os ingredientes para uma sopa de frango?
+Yay! Conseguiste tudo!
+Que tal cozinharmos juntos?
+
+
+Estava a pensar em comprar uma TV portátil hoje—
+uma pequenina com antena. Perfeita para passeios, não achas?
+A propósito, podes jogar jogos para ganhar dinheiro.
+Oh! Sabias que podes jogar jogos para ganhar dinheiro?
+
+Yay! Conseguiste! Já tens dinheiro suficiente para me comprar essa TV portátil!
+É essa! Pequena, portátil e barata—justamente o que eu queria.
+Obrigada!
+
+Olá, [player]! És uma grande ajuda, honestamente.
+Mas, hum... aquela TV? Era fixe e tal, mas já se estragou.
+Enfim, poderias ajudar-me a mover este armário?
+É super pesado... >.<
+Muito obrigada, querido! <3
+
+Oh, [player]! Só passou um dia, mas senti tanto a tua falta!
+Eu gostava que pudesses visitar-me mais vezes.
+
+É para mim?
+Muito obrigada, mesmo!
+
+Olá, [player]! Estive a pensar...
+Gostava tanto que nos pudéssemos encontrar pessoalmente.
+É tão frustrante que não consigamos.
+Estás sempre a ajudar-me, a ser tão amável todos os dias...
+Gostava de poder fazer algo por ti também.
+...
+Ah, tenho uma ideia!
+Agora estamos juntos.
+Pousa o telemóvel.
+
+
+// T-shirt na cama
+O que estás a fazer aqui na cama?
+// Cubo de Rubik
+Bem, não posso dizer que lhe tenha dado muito uso...
+Resolvi-o uma vez e nunca mais lhe toquei.
+Acho que pensei que não seria capaz de o resolver uma segunda vez?
+// Computador
+Vamos ver...
+Configurar uma lista de tarefas...
+Configurar reações das personagens,
+E talvez meta um bocadinho de código.
+// Avião
+Feito para voar!
+// Lixo no canto
+Ugh, sempre tão ocupado para levar o lixo...
+Mas vou fazê-lo desta vez, sem desculpas!
+...Agora, quando é que é o dia de limpar tudo?
+// Foto de um gato numa melancia
+Ela era a maior...
+Uma gata, a descansar numa melancia.
+// Foto com uma rapariga
+Não nos parecemos nada,
+eu e a minha irmã.
+Ela está sempre aqui e ali,
+E eu fico só em casa.
+// Foto com pessoas
+Hmm...
+A vida de escritório realmente impinge-nos
+esta forma de viver, não é?
+Ainda me sinto estranhamente agarrado a ela
+Mas
+será que algum dia
+os verei de novo?
+...Espera, porque é que eu sequer pus esta foto aqui?
+
+
+
+
+
+
+
+
+// Nome não encontrado
+...
+Ah, não.
+Oh não, isso não vai funcionar.
+
+// Nome do Desenvolvedor
+Tens a certeza de que queres usar o nome do desenvolvedor?
+Fico lisonjeada, mas...
+
+// Nome ruim
+Preferia mesmo que não te chamasses assim.
+Não é nada fixe.
+
+// Reiniciar
+Não, não é assim que se faz. Vamos começar de novo.
+
+// Nome com números
+Ah, então vais com números? Onde está a criatividade nisso?
+Bem, é a tua escolha!
+
+// Nome Mita
+Mita?
+Nomeaste-te mesmo depois de mim?
+Ou... esse também é o teu nome?
+Sem ofensa, mas acho que deveria ser a única Mita por aqui ♪
+
+// Dia 10
+Ah, voltaste!
+Ei, perdi a minha escova do cabelo...
+Poderias ajudar-me a encontrá-la?
+Tenta verificar a mesa de cabeceira primeiro—acho que a deixei lá.
+// Verificou na mesa de cabeceira
+Hmm, nada de escova lá...
+Que tal noutro lugar?
+Só não olhes no forno, está bem?
+Eu já verifiquei lá.
+// Verificou no forno
+Ei! Eu disse para não olhares lá!
+Vira-te—eu vou limpar isso!
+...Pronto, já está. Vamos continuar a procurar noutro lugar.
+Ah, e, hum, esquece o que viste, está bem?
+// Escova do cabelo encontrada
+Encontraste! Bom trabalho!
+Então, o que devemos fazer a seguir?

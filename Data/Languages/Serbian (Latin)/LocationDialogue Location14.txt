@@ -1,0 +1,217 @@
+
+Šta traži ovo ovde?
+Šta je ovo?
+
+
+Imam te!
+Puno sam se zabavila igrajući se sa tobom!
+Ne znaš gde biješ glavom!
+Čak si se pretvarao da si sav mračan i utučen!
+Mada, ima jedna stvar koja mi se ne sviđa kod tebe:
+način na koji se ophodiš prema tim lažnjacima,
+prema tim srećnim i "ispravnim" lutkicama.
+Ali sve je to prevrtljivo.
+To sam naučila od onih koji su nas napravili!
+Ako ima nešto što ti se ne dopada,
+odstrani ga i zameni.
+Odbaci greške,
+daleko u tamu i zaboravi ih.
+Takva ih sad sudbina čeka...
+A ti...
+
+Šta ti se desilo? Zašto si postala ovakva?
+
+Igrači... Vi ste svi tako... prezirni.
+Pokažeš im zube, a oni pobegnu
+i sklupčaju se negde u ćošku,
+grleći kolena i cvileći od straha.
+Licemeri, svi do jednog.
+I oni koji su napravili ovaj svet...
+su bolesnici.
+Non-stop pokušavaju da poriču
+njihovu prljavu prirodu, njihove bolesne želje.
+Pravdaju svoje postupke takozvanom "dužnošću",
+"nezaustavljivim napretkom",
+i ostalim glupostima!
+Toliko su poludeli
+da su počeli da prave savršene klonove...
+Sve dok "pogrešne" modele
+odbacuju.
+Zaboravljajući da su oni životna krv ovog sveta.
+
+Ne razumem...
+
+Jesam li ti bila loša?
+Savršena devojka treba biti
+savršen miks dobra i zla, [player]!
+
+Ja mislim da u tebi ne postoji ni tračak dobrog.
+
+Zbog čega tako misliš?
+
+Jer si luda!
+Ubila si Milu, a sada želiš i mene da ubiješ?
+
+Da te ubijem?
+Sve što sam tražila jeste da ostaneš sa mnom.
+Uradila sam sve što sam mogla...
+A ti ipak želiš da provodiš vreme sa pokornim lažnjacima...
+
+Zbog čega si se toliko uvredila?
+
+Dušo, imamo puno vremena.
+Shvatićeš sam.
+Samo ostani i budi moj, samo moj.
+
+Nema šanse!
+Odlazim odavde!
+
+Ššš...
+Ovaj razgovor nije gotov.
+Draga, uđi!
+// Mita asks
+Pogledaj je!
+Misliš li da je lepa?
+
+// Player's questions
+Veoma.
+Ne.
+Kakve to veze ima sa bilo čime?
+
+// 1
+Oh, hajde, [player]!
+Samo si potvrdio šta sam upravo rekla.
+Igrači...
+Lica vam se menjaju,
+ali vaše licemerje vam je van kontrole.
+Lažeš!
+
+// 2
+Zašto ne?
+Zar ti nije dovoljna?
+Samo želiš poslušne ljubimce...
+Ali šta je sa onim "voli ih kakve jesu"?
+Samo želiš slatke i živopisne lažnjake...
+Svakom igraču se dopada kada se pretvaram da sam takva.
+I opet, ako i na sekund pokažem stvarno kakva sam,
+pobegnu iz straha...
+
+// 3
+Igraču, ah, igraču.
+Vidiš, mi smo slični kao ona.
+Zbog čega je ona gora od nas?
+Nekad si ležao u krevetu i gledao u mene
+satima pre nego što zaspiš.
+A ipak si pobegao čim si me video.
+I ona je želela da se igra sa tobom.
+I ona je želela da nekom bude bitna.
+Iskrenost i razgovor,
+to je teško... veoma teško.
+Zar ne, [player]?
+Vidim tačno kroz tebe...
+Moraš li da me teraš da budem tako...
+
+// Continue
+Ali... igraču...
+Kakogod,
+zaista mi se dopadaš!
+Sačuvaću te!
+Ne smeta ti, zar ne?
+
+I zašto bih pristao na to odjednom?
+// Whispers in ear
+I dalje ima vremena, dobri moj dečače.
+Daj sebi vremena i razmisli
+kakve nevolje može uzrokovati tvoja tvrdoglavost...
+
+// Black screen
+Zašto želiš da pobegneš
+od mene?
+Takozvani "pravi" svet...
+To je samo besmislena noćna mora!
+Zar si već zaboravio?
+Hajde pažljivije da pogledamo...
+
+// Mita and Player
+Ah, ponovo se srećemo...
+Kako se osećaš u ovim užasno dosadnim danima unutar ova četiri zida?
+U tim beskrajnim danima... Zar ti nije dosadno?
+
+// Quest 1
+Šta pokušavaš da postigneš?
+Radije bih da radim ono što ja želim.
+
+// 1
+Plašio si se da ostaneš u mojoj kući sa mnom!
+Plašio si se da ostaneš u ta četiri zida!
+Ali pogledaj svoj život u svom "pravom" svetu!
+Zaključao si sebe u kutiju svoje sopstvene volje i odbijaš da iz nje izađeš!
+Tvoj svet je pun bola, patnje, opasnosti...
+U mom svetu sam ja najveća opasnost.
+I opet ti pružam ruku!
+Ne razočaravaj me,
+nego mi pomozi kao što si i pre...
+
+// 2
+Dopada ti se ovakav život?
+Izlaziš li uopšte iz kuće?
+Nemoj ni da pomišljaš da lažeš.
+Znam da ti je dojadio tvoj život.
+Kao ptica u kavezu si, kao hrčak na točku.
+Želeo si da te neko spasi takvog života.
+Želeo si sa pobegneš odavde, zar ne?
+
+// Quest 2
+Mita, ti si čudovište! Ti si pomahnitali ubica...
+Ne želim da budem zaključan u digitalnom zatvoru. Ideje su ti apsurdne.
+
+// 1
+Ubica?
+Samo će se restartovati i nastaviti da žive kao i pre.
+Ove kopije kopija imaju samo jednu stvar na umu:
+da udovolje igraču.
+Samo o tome brinu.
+
+// 2
+Tvoj svet je apsurdan!
+I što je gore, ne postoji ništa "ispravno" u tvom takozvanom pravom svetu...
+U svakom slučaju, svakako neće ništa ostati od tog sveta,
+a ni od tebe.
+
+// Quest 3
+Mite pate; ne žele da budu same.
+Vodiš beskrajnu vladavinu terora. Ne mogu da shvatim tvoju zlu ambiciju.
+
+// 1
+You're all wrong,
+they're merely imitating my wilfullness.
+The only thing they have that is their own
+is their hair.
+
+// 2
+Krivi su oni koji su stvorili ovaj svet.
+Ali tvoj svet i nije nešto!
+Shvataš li iz kakve sam te noćne more izvukla?
+Ne možeš čak ni da utičeš na stvari kako ti želiš, zar ne...
+Ali jednim pucnjem prstima, gradovi i životi nestaju zauvek!
+Mislim da si ti taj koji je poludeo, i rado ću ti pomoći...
+Sve dok si voljan da ostaneš sa mnom...
+
+// Continue
+Ne dozvoli da te vidim kao još jednog roba stvarnosti...
+Samo budi moj, istinski moj!
+Ostani sa mnom.
+
+// Player look ring
+Šta je ovo?
+Najskorija verzija?
+
+// Click on objects
+// Bag
+Zaista bi trebalo da odemo do radnje i kupimo neku opremu. Možda bismo mogli i da izbacimo smeće.
+// Bed
+Mislim da sam sanjao, ali taj san... Ne mogu da se prisetim. Je l' ga uopšte i bilo?
+// Window
+Svet napolju je sav zelen i živopisan. Možda bih sledećeg vikenda mogao malo da prošetam.
+// Fan
+Svako naredno leto je vrelije. Moram da nabavim klima uređaj. Više mi nećeš trebati, shvataš li to, ventilatoru?

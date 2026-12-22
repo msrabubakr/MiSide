@@ -1,0 +1,605 @@
+
+Šta... Vratio sam se!?
+
+O, Bože!
+Prepao si me!
+Čoveče.
+Oh ne—nisam sačuvala!
+Ne razumem...
+gde je igra?
+Uništio si mi rutu!
+Šta hoćeš?
+
+Treba mi verzija...
+
+Ha?
+
+Moram nekako da se vratim u staru verziju.
+
+Dobro, razumem!
+Previše sam zauzeta
+da bih te zabavila, budalo!
+
+Čime? Igračkama?
+
+Čuj ti njega! Kakav kreten!
+Neće biti prijateljstva između nas koliko vidim.
+
+Slušaj, moram da stignem do Jezgra.
+
+Ti si kriv što sam se povredila.
+Čoveče.
+Šta bre?
+
+...Moram da dođem do Jezgra i zaustavim Mitu!
+
+Mitu?
+Molim te!
+Ona me ne interesuje!
+Zato mi je ne pominji!
+
+Ali, zar nisi i ti Mita...?
+
+Ja sam Mila.
+
+Mila?
+
+Tako je! One su sve Mite,
+Mita ova, Mita ona, svuda ima neka Mita!
+
+Dakle, ti si Mila?
+
+Rekla sam ti već! Treba li da ti crtam?
+
+Srećno ti bilo onda, Mila...
+
+Gde misliš da ideš?
+Misliš da tek tako možeš da odeš?
+
+// Player check exit
+Mislio si da ćeš nešto naći tamo?
+
+Ma nek ide sve dođavola!
+Šta je bre ovo?
+
+Šta si očekivao—
+Zemlju čuda?
+
+Kako da odem odavde?
+Mora da ima način da odem odavde.
+
+Nema načina da se ode odavde.
+
+U kojoj sam verziji onda?
+Mislim da sam na pravom putu.
+
+// Glitch kitchen
+Je l' ovo tvoje?
+
+Udalji se!
+Ne znam šta je to...
+neki glič!
+
+Prsten mi iz nekog razloga vibrira.
+
+Kakav je to prsten?
+Verenički?
+
+Ne, dala mi ga je jedna od Mita—jedna od hiljade njih.
+Prsten koji mi možda može pomoći da odem iz ovog sveta.
+
+I šta ćeš sad sa gličem?
+Ako mi se kuća digne u vazduh, i ti ćeš umreti!
+
+// Bathroom - Mila is washing
+Alo!
+IZLAZI!
+Zar ne vidiš da sam u kupatilu?!
+// The player continues to stand 1
+Šta stojiš tu?!
+Izlazi napolje!
+// The player continues to stand 2
+Ne nerviraj me!
+Izađi već jednom!
+// The player continues to stand 3
+Jesi si gluv ili šta?
+Tuširam se!
+
+// Mila came out and swears
+Šta je ono bilo?
+Stidi se, perverznjačino...
+
+Zašto si odjednom otišla da se tuširaš?
+Mogla si da sačekaš
+dok ne odem!
+
+Nisam znala koliko će ti trebati.
+Usput, koliko još misliš da se mlatiš sa tim gličevima?
+
+Gličevima?
+Ima ih još?
+
+Pa da...
+Pošto vidim da mi je kuća čitava,
+onda pretpostavljam da si rešio onaj u kuhinji?
+
+Valjda jesam.
+
+Okej. Onda imaš dozvolu
+da uđeš u kupatilo.
+
+Hvala lepo.
+
+// Mila hides under the table
+Mila?
+Šta radiš tu?
+
+Jao!
+Aman, ponovo si me prepao!
+Šta hoćeš?
+
+Jesi li videla još gličeva?
+
+Aha, znači tvoji problemi bi trebalo
+da budu izgovor da me sprečiš da završim ovu knjigu?
+Nisam ih videla!
+
+U redu, sam ću ih potražiti.
+
+Čekaj,
+imam pitanje...
+želiš da ideš tamo,
+zar ne?
+
+Tako je.
+Želim da odem iz ove igre.
+
+Ovo će možda zvučati čudno...
+ali što ne bi ostao da čitamo zajedno?
+
+Prvo se dereš na mene, pa me posle teraš da ostanem?
+I to da čitam knjige?
+Možda i bih,
+ali moram da nastavim dalje.
+
+U redu!
+Idi i traži te tvoje gličeve...
+Ovo je drugi put da sam se povredila
+zbog tebe!
+// Player saw a glitch
+Ah, evo ga.
+
+// Mila stands with a sword
+Gledaš?
+Boji me se!
+Vidi šta umem!
+Vidiš koliko sam opasna!
+A nisi ni trepnuo.
+
+Jesi ozbiljna?!
+
+Šta je?
+Nije ti bilo dovoljno uverljivo?
+
+Ne baš...
+
+Dakle, video si sve dok si rešavao te gličeve,
+je l' da?
+Znao si da je kamen unapred presečen,
+je li?
+
+Ne.
+Samo... ovo je igra.
+Ovde je sve moguće pucnjem prsta.
+
+Uf,
+stoko!
+Pucnjem prsta, a?
+Šta misliš zbog čega sam čitala sve te knjige?
+Da bih mogla pucnjem prsta da rešavam stvari?
+Radije bih sve sama radila,
+baš onako kako piše u knjizi.
+
+// Mila is doing push-ups
+Majko mila, šta sad radiš?
+
+Imaš li oči!?
+
+Imam, ali zašto to radiš?
+
+Da ojačam kako bih mogla da te odalamim!
+
+Šta nije u redu sa tobom?
+Ponašaš se čudno.
+
+Okej!
+To oko odalamanja—
+nisam ozbiljno mislila.
+I nisam čudna!
+Jedinstvena sam!
+Želim da se što više razlikujem od drugih.
+
+Ne moraš toliko da se trudiš.
+Veruj mi—već si dosta drugačija.
+
+Znam!
+Vidi šta umem!
+Vidiš?
+I sad—bez ruku!
+
+Znam da je ovo igra,
+ali ovo je toliko nerealistično...
+
+Jao!
+Čoveče!
+Glupa fizika...
+Govoriš o realizmu,
+i onda
+bum! Desi se ovo!
+I posle MENE nazivaš čudnom?
+Budalo!
+
+// Last glitch ready - player exit
+Evo prolaza.
+Uspeli smo, Mila!
+
+
+Svaka čast,
+heroju!
+
+Jao!
+
+Oh!
+Izvini—Nisam htela jako.
+
+U redu je, Mila. Sada mogu da idem.
+
+Vidi, znam da moraš da ideš...
+ali možeš li ostati
+makar još malo?
+
+Ne mogu da čekam.
+Luda Mita nije baš strpljiv tip osobe.
+
+Mrzim tu ludaču!
+
+Mrzim je, mrzim je!
+
+Mila, slušaj...
+
+Zašto sam uopšte ovde?
+Ne razumem!
+Zašto ne razumem?!
+I nikad neću moći da pobegnem odavde!
+
+Razumem kako se osećaš, Mila.
+Hoćeš li da se vratim kad budem završio sve?
+Ako budem uspeo?
+
+Igraču, molim te, ostani ovde...
+Sa tobom mi je zabavnije umesto da sam sama...
+Šta ako ne uspeš?
+
+Uspeću. Samo mi treba malo vremena.
+// If the player clicks on the computer
+Upravo sam se vratio iz te 2D verzije,
+i sada sam... ponovo ovde.
+Jedva čekam da se vratim u pravi svet...
+
+Ha-ha-ha! :)
+Oh,
+"pravi" svet, a?
+To je neka urbana legenda?
+Nikada ga nisam videla.
+
+Mislim...
+da postoji nalun da se vratim.
+
+Ala si samouveren!
+Smešno!
+
+// Ask about books
+Zašto uopšte čitaš knjige
+kad postoji internet?
+
+Internet? Ima puno romana na njemu!
+Ali bih radije
+da čitam knjigu.
+Zahvaljujući njima
+zapravo počinjem
+da učim o...
+ovom svetu.
+
+// Ask about the paintings
+Jesu li ove slike prave?
+Ima ih i u ostalim verzijama,
+ali su skoro pa previše napadne.
+
+Ja sam Mila, shvataš? Nisam kao druge.
+Što se slika tiče...
+To su crteži
+koji se pretvaraju da su nešto više.
+Znaš, videla sam druge Mite
+kako stoje ovako.
+
+Mila?
+Zemlja zove Milu!
+// Mila.
+Nakon svega toga...
+ne želim da budem takva.
+Odvratno!
+
+// Ask about the butterfly painting
+Jesi li videla nekad prirodu?
+Prave ovakve leptire i tako to?
+
+Nisam,
+ali imam knjigu o tome negde.
+Čak ima i mala krila napravljena u njoj...
+Ova slika,
+doduše...
+malo je iskrivljena.
+I ima neku fleku...
+Evo ga, super.
+
+Da li bi volela da vidiš pravog leptira? Da se prošetaš u prirodi?
+
+Kako blesavo pitanje!
+Naravno
+da bih volela!
+
+// Make long eye contact 1
+U šta bleneš?
+Okreni se!
+
+// Make long eye contact 2
+Dosta više!
+Prestani već jednom!
+Budalo...
+
+// Make long eye contact 3
+Aman!
+Zašto toliko buljiš u mene?
+Ja sam devojka, kapiraš?!
+
+Zar uopšte nemaš manira?
+Beži!
+
+// Whispers 1
+Zašto mi uvek šalju
+neke beznadežne likove
+i očekuju da budem fina?
+Kakve mini-igre?!
+Kao glupi Tamagoči!
+
+// Whispers 2
+Samo luta unaokolo...
+zabadalo.
+
+// Whispers 3
+Jesi li rekao nešto?
+Ova muzika u pozadini će me izludeti!
+
+// Whispers 4
+Kako da mu kažem
+da sam zauzeta?
+Ne treba mi društvo...
+Šta ako ode? Ne, zašto bi me interesovalo?
+
+// Whispers 5
+Mama... Tata...
+Zašto mi te reči zvuče poznato?
+
+// Whispers 6
+Jednom je ovde pao sneg... ali zašto?
+
+// Whispers 7
+Samo se pojavio niotkuda! Jezivo.
+Šta ako... tamo nema ničega?
+
+// Nearby 1
+Evo nas sada,
+stojimo...
+u tišini...
+Zašto samo stojiš tu?
+Imaš li jezik?
+Ili
+samo ne znaš šta da kažeš?
+
+// Nearby 2
+Odričem se šargarepa!
+Ozbiljno, proglašavam rat.
+Znaš li šta ta stvar radi
+savršenoj, snežno-beloj koži devojke?
+
+// Nearby 3
+Knjige mi ne pomažu za ovo, ali, ako budem imala sreće,
+možda ću konačno doći do dna...
+Ove beskonačne šargarepe koje se
+stvaraju iza mene mi stvaraju
+jezu!
+
+// Nearby 4
+Ne volim čudake!
+Ljubitelje šargarepa, ljubitelje mačaka...
+I eto tebe, skupljaš gličeve.
+Iskreno, ti si najčudnija osoba koju sam upoznala!
+
+// Nearby 5
+Hoćeš da znaš šta najviše volim?
+...Pa, malo me je sramota da kažem.
+
+// Nearby 6
+Kažu da je borba
+protiv sopstvene prirode IZAZOV.
+Ja radim na disciplini, ali ti
+nemaš pojma koliko želim
+da sednem i da imam čajanku sa tobom!
+
+// Nearby 7
+Čak ni sa naočarima
+ne mogu videti kroz tvoju otkačenost,
+nepokolebljiva odlučnost.
+
+// Nearby 8
+Čitao sam da je sudbina poput nekog unapred napisanog
+scenarija koji čak određuje
+kako ćeš provesti dan.
+Ha! Ko je pisao takve gluposti?
+Jesi to bio ti?
+
+// Nearby 9
+Nerviraju me budale, ali one lude?
+Mrzim ih.
+
+// Nearby 10
+Neke Mite su
+zapravo slatke na neki način...
+Volela bih bolje da ih upoznam iako su samo
+klonovi klonova.
+
+// Nearby 11
+Ali ima jedna koja je malo drugačija.
+Toj fali neka daska u glavi.
+
+// Nearby 12
+Bez konjskih repića!
+Posekla bih ih da mogu!
+Tako su blamantni!
+Znaš šta hoću da kažem—ošišao si glavu!
+
+// Nearby 13
+Šta ako nema ničega iza tih vrata?
+Da li ova kuća, ti i ja—postojimo
+bez ikakvog razloga?
+Zašto si onda tako siguran?
+Jesi li ikada čuo za hipotezu od pet minuta?
+
+
+
+// Last glitch ready - player exit
+Taj hodnik deluje jezivo...
+Stvarno ćeš da ideš tamo?
+
+Da.
+
+// FaceStone
+Oh, "sigma" gospodin.
+Šta će ti ovo?
+
+Saznaćeš
+vrlo uskoro.
+Zašto stalno praviš ovu njegovu facu?
+Samo zadrži jednostavan izraz lica.
+
+Uh...
+u redu.
+
+// Katana
+Je l' ovo igračka?
+
+To NIJE igračka!
+Pipneš li sečivo,
+poseći ćeš se.
+Za razliku od tebe, ja sam iskusna sa katanom!
+Bolje se čuvaj—
+ne bi voleo da posečeš sam sebi prst.
+
+// Mirror
+Ogledalo...
+i nema odraza?
+
+Izgledaš
+razočarano.
+Znaš, čitala sam o odrazima
+u knjigama!
+Ali ne mogu ih stvoriti u svojoj verziji.
+Ne mogu, okej?
+
+// Switch light
+Ta stvar ne funkcioniše.
+Svetla ovde se pale i gase automatski...
+kao da su skriptovana!
+Ali!
+Iz nekog razloga, prekidač u kupatilu
+zapravo radi.
+Čudno!
+// Switch light off
+I dalje ima svetlosti ovde?
+
+// Little carrot
+Šargarepa?
+Čekaj, gde je otišla?
+
+Uf, muka mi je više od šargarepa!
+Kao da su žive!
+Kad god ih vidim,
+teleportuju se negde drugde.
+
+// Little carrot
+Oh, evo one šargarepe...
+i opet nestade!
+Možemo li nešto da uradimo povodom ovoga?
+
+Ne.
+Veruj mi,
+pokušala sam!
+Samo ignoriši. Mislim da je
+ovo neka kosmička šala.
+
+// Tetris
+'Alo!
+Na šta ti ličim ja ovde?
+// Tetris
+Više ti je ne vraćam.
+Nikada!
+
+// Soap.
+Je l' ovaj sapun pravi?
+Ili samo još jedna dekoracija?
+
+Šališ li se?
+Većina stvari ovde su zapravo
+prave stvari! Iskreno...
+
+// BagWall
+Gde si otišao!?
+
+Mogu li da prođem tu?
+
+Jesi li pronašao novi bag ili šta?
+Šta je to?
+
+Izgleda kao...
+ništa.
+
+Ah, vratio se.
+
+// Quest 1 Glasses
+Je l' ti vid loš?
+Zašto koristiš naočare?
+
+Šta—ne sviđaju ti se?
+To se zove stil!
+Vid mi je odličan, hvala na pitanju.
+
+// Quest 2 Name miLa
+Mila?
+Zašto ne...
+Mika?
+Ili Misa?
+
+Zovem se Mila. Tako je kako je.
+
+Dobro, dobro.
+
+// Quest 3 Evening
+Sviđa mi se veče.
+Kada će pasti noć?
+
+Noć?
+Nema ovde noći.
+Samo neprestani dani...
+jedan za drugim,
+samo se ponavljaju.
+Uf...

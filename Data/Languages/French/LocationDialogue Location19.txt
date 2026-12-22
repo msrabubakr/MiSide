@@ -1,0 +1,605 @@
+// Player
+Je... Je suis revenu ?
+// Mila
+Oh mon Dieu !
+Tu m'as fait peur !
+Oh non
+Ma sauvegarde ! // (Stay up)
+Je ne comprends pas...
+Le jeu s'est fermé ? // (Turns around)
+T'as ruiné ma route !
+Qu'est-ce que tu veux ?
+// Player
+Je dois rejoindre la version...
+// Mila
+Hein ?
+// Player
+Je cherche un passage vers une ancienne version.
+// Mila
+C’est ça !
+Je suis bien trop occupée
+pour m'occuper de toi, imbécile !
+// Player
+Occupée à quoi ? Jouer ?
+// Mila
+Non mais, de quoi je me mêle !
+On ne va pas bien s'entendre toi et moi !
+// Player
+Écoute, je dois atteindre le Cœur.
+// Mila
+En plus je me suis fait mal...
+Bon sang.
+Et donc ?
+// Player
+Je dois me rendre au Cœur pour arrêter Mita !
+// Mila
+Mita ?
+Alors là, non merci !
+Je n'ai rien à voir avec celle-là !
+Ni de près, ni de loin !
+// Player
+Tu as l'air d'être une Mita, toi aussi...
+// Mila
+Mon nom est Mila.
+// Player
+Mi... Ta ? La ?
+// Mila
+C'est toujours Mita par-ci, Mita par-là,
+le monde entier tourne autour d'elle !
+// Player
+Et tu es... Mila ?
+// Mila
+Oui, oui ! Quel genre d'idiot es-tu ?
+// Player
+Bon, bonne chance alors, Mila...
+// Mila
+Et tu comptes aller où ?
+Tu penses juste pouvoir sortir d'ici, comme ça ?
+
+// Player check exit - Mila
+Dis, tu pensais trouver quoi derrière ?
+// Player
+Mais quel enfer !
+C'est quoi ça ?
+// Mila
+Tu t'attendais à quoi ?
+Le Pays des Merveilles ?
+// Player
+Comment je fais moi alors ?
+Il devrait y avoir une sortie quelque part.
+// Mila
+Il n'y a pas de sortie !
+// Player
+Voyons voir, on est dans quelle version ?
+Je suis sur le bon chemin pourtant.
+
+// Glitch kitchen - Player
+C'est à toi ça ?
+// Mila
+Recule !
+Je ne sais pas ce que c'est !
+Une sorte de glitch !
+// Player
+Mon anneau semble être attiré pour une certaine raison.
+// Mila
+C'est quel genre d'anneau ?
+Une bague de fiançailles ?!
+// Player
+Non, une des Mitas me l'a confié.
+Il est supposé me guider vers la sortie.
+// Mila
+Ne me dis pas que tu comptes toucher ça ?
+Tu sais que si ma maison explose, tu es un homme mort !
+
+// bathroom - Mila is washing - Mila
+Hé !
+Non mais SORS D'ICI !
+Tu vois pas que c'est occupé ?!
+// The player continues to stand 1 - Mila
+Qu'est-ce que tu fais encore là ?!
+Sors d'ici IMMÉDIATEMENT !
+// The player continues to stand 2 - Mila
+Ne me cherche pas !
+Ouste !
+// The player continues to stand 3 - Mila
+T'es complètement SOURD ou quoi ?!
+Je suis en train de prendre une douche !
+
+// Mila came out and swears - Mila
+C'était quoi ça ?
+Quel culot ! Tu devrais avoir honte !
+// Player
+Pourquoi tu es soudainement partie te doucher ?
+Tu aurais pu attendre deux minutes
+que je finisse ce que j'ai à faire.
+// Mila
+Qu'est-ce que j'en sais moi,
+combien de temps tu vas encore jouer avec ces glitches ?
+// Player
+Ces glitches ?
+Il y en a d'autres ?
+// Mila
+Hm hm...
+Enfin, vu que ma maison est encore intacte,
+c'est que tu t'es occupé du glitch dans la cuisine ?
+// Player
+Je pense, oui.
+// Mila
+Bien, dans ce cas tu as ma permission
+pour aller dans la salle de bain.
+// Player
+Merci.
+
+// Mila hides under the table - Player
+Mila ?
+Qu'est-ce que tu fais ?
+// Mila
+A-a-aïe ! // Mila (hurt yourself)
+C'est la deuxième fois que tu me fais peur ! // Mila (Looks out)
+Qu'est-ce que tu veux encore ?
+// Player
+Tu as vu d'autres glitches quelque part ?
+// Mila
+Oh, tu crois que tes problèmes sont une bonne excuse
+pour m'empêcher de finir mon livre ?
+Non, je n'en ai pas vu !
+// Player
+Très bien, je vais les chercher moi-même.
+// Mila
+Attends !
+Je voulais te demander...
+Tu cherches un passage pour sortir d'ici ?
+C'est bien ça ?
+// Player
+C'est ça.
+Je veux sortir du jeu.
+// Mila
+Ça va te sembler bizarre...
+Mais tu ne voudrais pas rester lire des livres avec moi ?
+// Player
+D'abord tu me cries dessus, et après tu me demandes de rester.
+Et tout ça pour lire des livres ?
+Je pourrais rester si ça ne tenait qu'à moi,
+mais je n'ai pas de temps à perdre ici.
+// Mila
+D'accord, très bien !
+Cherche-les tout seul tes bidules.
+C'est la seconde fois que je me fais mal
+à cause de toi !
+// Player saw a glitch - Player
+Ah, en voilà un.
+
+// Mila stands with a sword - Mila
+Es-tu bien attentif ?
+Crains ma présence !
+Regarde ce dont je suis capable !
+Voilà à quel point je suis dangereuse !
+Tu n'auras même pas eu le temps de cligner des yeux.
+// Player
+Sérieusement ?!
+// Mila
+Ben quoi ?
+C'était pas convaincant ?
+// Player
+Pas vraiment...
+// Mila
+Ne me dis pas que tu as tout vu
+depuis l'intérieur du glitch ?
+Tu savais depuis le début
+que la pierre était prédécoupée ?
+// Player
+Non.
+C'est juste que, on est dans un jeu.
+Et tout est possible en un claquement de doigts.
+// Mila
+Oh, toi alors !
+Idiot !
+C'est ça, en un claquement de doigts !
+Et pourquoi j'ai lu tous ces livres, moi ?
+Tout ça pour faire les choses en claquant des doigts ?
+Je préfère me servir de mes propres mains.
+Comme c'est écrit dans mes bouquins.
+
+// Mila is doing push-ups - Player
+Qu'est-ce que tu fais encore ?
+// Mila
+Ça se voit pas ?!
+// Player
+Si, mais pourquoi tu fais ça ?
+// Mila
+Pour pouvoir te mettre une raclée !
+// Player
+Qu'est-ce qui te prend ?
+T'es un peu bizarre.
+// Mila
+Bon, d'accord !
+Quand je disais vouloir te mettre une raclée,
+je n'étais pas sérieuse.
+Et je ne suis pas bizarre !
+Je suis juste individuelle !
+J'essaye le plus possible de me distinguer des autres.
+// Player
+Ne t'en fais pas.
+Tu es déjà suffisamment différente comme ça.
+// Mila
+Je sais.
+Regarde ce que je sais faire !
+T'as vu ça ?
+Et sans les mains maintenant !
+// Player
+Je sais qu'on est dans un jeu...
+mais c'est vraiment pas réaliste.
+// Mila
+Aïe !
+Ouh.
+Foutue physique !
+À peine tu en parles,
+que soudainement —
+Boum !
+Et te voilà à parler de réalisme,
+idiot !
+
+// Last glitch ready - player exit - Player
+Le passage est apparu.
+On l'a fait, Mila !
+// Mila
+
+C'est tout toi !
+Un vrai héros !
+// Player
+Aïe, tu fais mal !
+// Mila
+Oups.
+Pardon, j'ai pas fait exprès...
+// Player
+C'est pas grave, Mila. Je peux enfin continuer mon chemin.
+// Mila
+Je sais, je comprends que tu dois continuer...
+Mais pourquoi ne pas rester ici ? // (Show place)
+Juste un peu plus longtemps ?
+// Player
+Je ne peux pas m'attarder ici. // Player (Down hands)
+Il y a un risque que la Mita Folle me rattrape.
+// Mila
+Je la déteste...
+// Fall - Mila
+Je la déteste, je la déteste tellement !
+// Player
+Mila, écoute-moi...
+// Mila
+Qu'est-ce que je fais ici ?
+Je ne comprends pas ! // (Drop glasses)
+Et je ne comprends pas pourquoi je ne comprends pas !
+Et je ne pourrais jamais sortir d'ici !
+// Player
+Je te comprends, Mila. // Player (sit)
+Je pourrais peut-être revenir plus tard ?
+Si c'est possible...
+// Mila
+Reste avec moi, joueur...
+C'est amusant avec toi, pas comme quand je suis seule...
+Et si ton chemin ne mène nulle part ?
+// Player
+Ça va marcher, je n'en suis plus très loin...
+// Clicking computer with up to 4 glitches - Player
+Je sors tout juste d'un monde en deux dimensions,
+et maintenant je suis à nouveau ici...
+J'ai hâte de retourner dans le monde réel...
+// Mila
+Ah ah ah !
+Mais où est-il ?
+Ton fameux monde "réel",
+je commence à croire que c'est une légende urbaine !
+Moi je ne l'ai jamais vu, ce monde "réel".
+// Player
+Je pense qu'il y a un moyen
+d'y retourner, dans ce monde.
+// Mila
+Tu as l'air bien sûr de toi,
+un vrai clown ambulant !
+
+// Ask about books with over 4 glitches - Player
+Pourquoi tu lis encore des livres ?
+Tu as Internet, non ?
+// Mila
+Les gens racontent n'importe quoi sur Internet !
+Et en général, j'aime bien lire allongée,
+avec un vrai livre entre les mains...
+Et puis ces bouquins...
+C'est uniquement à travers eux
+que je peux me faire une idée
+de ce à quoi ressemble le monde réel...
+
+// Ask about the paintings - Player
+Ces photos, elles sont réelles ?
+Dans les autres versions...
+Il y en a aussi, mais elles sont bien plus colorées.
+// Mila
+Pour rappel, moi c'est MiLa. Je ne suis pas comme les autres...
+Et d'où tu sors que ces photos sont réelles ?
+Tu vois bien que ce sont des dessins.
+Pourquoi prétendre qu'ils existent ?
+Tu sais, une fois j'ai vu une pièce pleine de Mitas.
+Elles se tenaient toutes comme ça.
+// Player
+Mila ?
+Allo ?
+// Mila
+Après avoir vu ça...
+J'ai décidé d'être différente.
+Mais ça me hante toujours !
+
+// Ask about the butterfly painting - Player
+Tu as déjà été dans la nature ?
+Tu as vu des papillons comme ça en vie ?
+// Mila
+Non.
+Mais j'ai un livre quelque part,
+avec de vraies ailes de papillon dedans.
+Elles sont tellement douces...
+Hmm...
+Ce tableau est un peu de travers.
+Et il y a une tache dessus...
+C'est mieux comme ça. // Clear picture
+// Player
+Tu aimerais te promener dans la nature ?
+// Mila
+Quelle question bête !
+C'est évident...
+J'aimerais bien !
+
+// make long eye contact 1 - Mila
+Pourquoi tu me dévisages comme ça ?
+Regarde ailleurs !
+
+// make long eye contact 2 - Mila
+C'est bon maintenant !
+Quoi, tu veux ma photo ?
+Idiot...
+
+// make long eye contact 3 - Mila
+Oh... toi alors !
+Qu'est-ce que t'as à me fixer ?
+On t'a pas appris les bonnes manières ?
+// Player
+Tu n'aimes pas qu'on te regarde dans les yeux ?
+Laisse-moi tranquille ! // Mila
+
+// whispers 1 - Mila
+Pourquoi est-ce qu'ils m'envoient constamment
+des espèces d'idiots bons à rien.
+Et moi je dois leur faire les beaux yeux ?
+Avec des mini-jeux en plus...
+Comme un vulgaire Tamagotchi !
+
+// whispers 2 - Mila
+Il tourne en rond... la truffe en alerte.
+Il se prend pour une fouine ?
+
+// whispers 3 - Mila
+Tu as dit quelque chose ?
+Cette musique de fond me rend dingue !
+
+// whispers 4 - Mila
+Comment lui faire comprendre
+que je n'ai pas le temps pour ses bêtises
+et que je ne veux pas d'invités surprises ?
+Hmm, et s'il s'en va ? Alors tant pis ! En quoi ce serait mon problème ?
+
+// whispers 5 - Mila
+"Maman", "papa"...
+Ça veut dire quoi ? J'ai déjà entendu ça, mais où ?
+
+// whispers 6 - Mila
+Il a neigé ici une fois. Qu'est-ce qui a bien pu provoquer ça ?
+
+// whispers 7 - Mila
+Il est apparu d'un coup, comme par magie ! Du jamais-vu...
+Il va peut-être disparaître si je ne le regarde pas ?
+
+// nearby 1 - Mila
+On est l'un à côté de l'autre,
+et pourtant...
+On ne dit rien.
+Pourquoi on ne dit rien ?
+Tu as perdu ta langue ?
+Ou quoi ?
+Tu ne sais pas de quoi parler ?
+
+// nearby 2 - Mila
+Je fais un régime strictement sans carottes.
+Je ne toucherai plus jamais à ce fruit du démon !
+J'ai lu dans un livre qu'en manger trop rend la peau orange...
+Tu imagines les dégâts sur la délicate peau d'une fille comme moi ?!
+
+// nearby 3 - Mila
+Il y a un phénomène étrange qu'aucun de mes livres n'explique,
+j'espère pouvoir résoudre le mystère un jour,
+car il me donne vraiment la chaire de poule !
+Ces foutues carottes apparaissent dans des endroits improbables.
+C'est insupportable !
+
+// nearby 4 - Mila
+Je savais qu'il existe des fétiches bizarres pour tout et n'importe quoi.
+Et je pensais avoir tout vu avec les amoureux des carottes...
+Mais te voilà toi et ton apparent fétiche pour les glitches.
+On aura décidément tout vu !
+
+// nearby 5 - Mila
+Tu veux savoir ce que je désire le plus au monde ?
+C'est trop embarrassant, laisse tomber.
+
+// nearby 6 - Mila
+La nature humaine rend difficile de se refuser
+à ses idées intrusives, parfois IRRÉSISTIBLES !
+Mais alors, il faut apprendre à se contrôler.
+Si seulement tu savais à quel point je meurs d'envie
+de te faire découvrir le plaisir d'une tasse de thé !
+
+// nearby 7 - Mila (volontarily written as a poem)
+Malgré mes lunettes je ne puis discerner
+l'origine de votre énergie effrénée,
+tapie derrière les rideaux d'intentions égarées.
+
+// nearby 8 - Mila
+J'ai lu que le mot destin n'est qu'un synonyme de scénario,
+où chacun de nous serait préprogrammé
+à passer sa vie d'une certaine façon.
+Ah ! Quel genre d'idiot a écrit ça, franchement ?
+Pas toi, quand même ?
+
+// nearby 9 - Mila
+Les idiots ça va encore, mais ceux qui perdent la raison...
+Je ne les supporte pas !
+
+// nearby 10 - Mila
+Parmi toutes ces Mitas,
+il y en a qui ont l'air sympa, en fait.
+Et puis, je ne serais pas contre me faire des copines...
+Même si techniquement, ce sont des clones les unes des autres.
+
+// nearby 11 - Mila
+Il y en a bien une qui, bien sûr, n'est pas comme les autres.
+Mais elle n'est clairement pas bien dans sa tête.
+
+// nearby 12 - Mila
+Aucune queue-de-cheval !
+Et je couperais même celles des autres !
+Comment peut-on supporter une coupe si inconfortable ?!
+Tu me comprends toi, avec tes cheveux coupés courts !
+
+// nearby 13 - Mila
+Et s'il n'y avait rien derrière cette porte ?
+Et si c'était juste toi et moi, dans cette pièce...
+réunis pour une raison inexplicable.
+Comment tu peux être si sûr de toi ?
+Tu as entendu parler de l'hypothèse des cinq minutes ?
+
+
+
+// Last glitch ready - player exit - Mila
+Quel couloir terrifiant.
+Tu comptes vraiment aller là-dedans ?
+// Player
+Oui.
+
+// FaceStone - Player
+Quel bonhomme pensif.
+Qu'est-ce qu'il fait là ?
+// Mila
+Ah ça tu vas voir !
+Tu le sauras bien assez tôt.
+Au fait, pourquoi tu fais toujours la même tête que lui ?
+Relâche un peu ton visage.
+// Player
+Oh, euh...
+Ok.
+
+// Katana - Player
+C'est un jouet ce katana ?
+// Mila
+Ce n'est pas un jouet !
+Le moindre contact avec sa lame
+te ferait saigner !
+Je suis une épéiste émérite !
+Quant à toi, fais gaffe où tu mets les doigts.
+Tu aurais vite fait de les perdre !
+
+// Mirror - Player
+Un miroir ?
+Mais sans réflexion.
+// Mila
+Toi alors !
+Jamais content.
+J'ai lu plein de choses à propos
+des réflexions dans mes bouquins.
+Mais dans ma version, il n'y en a pas.
+Et crois moi, j'ai tout essayé.
+
+// Switch light - Mila
+Ce truc ne marche pas.
+La lumière s'allume et s'éteint toute seule,
+c'est scripté !
+Mais !
+Pour une certaine raison, dans la salle de bain,
+le bouton fonctionne.
+Va savoir pourquoi !
+// Switch light off - Player
+C'est toujours éclairé ici ?
+
+// Little carrot - Player
+Une carotte ?
+Hein ? Elle a disparu ?
+// Mila
+Cette carotte me rend folle !
+C'est comme si elle était vivante !
+Dès que je la trouve,
+elle se téléporte ailleurs.
+
+// Little carrot - Player
+Oh, la carotte !
+Et elle disparaît encore...
+Il n'y a pas moyen de faire quelque chose pour ça ?
+// Mila
+Non.
+Rien.
+Tu penses que j'ai pas essayé ?
+Bref, ne perds pas ton temps avec ça.
+Ça doit être une sorte de blague.
+
+// Tetris - Mila
+Hé !
+Tu te fiches de moi c'est ça ?
+// Tetris - Mila
+Je ne te la rendrais pas.
+Jamais !
+
+// Soap - Player
+Il y a du savon là-dedans ?
+Ou c'est pour décorer ?
+// Mila
+Et toi t'es idiot, non ?
+Ici, la plupart des choses
+fonctionnent comme pour de vrai !
+
+// BagWall - Mila
+T'es passé où ?!
+// Player
+Il y a un passage ici ?
+// Mila
+Alors, tu as trouvé un nouveau bug ?
+Qu'est-ce que tu vois ?
+// Player
+On dirait...
+Rien du tout.
+// Mila
+Oh, te revoilà !
+
+// Quest 1 Glasses - Player
+Tu n'as pas une bonne vue ?
+Pourquoi tu portes des lunettes ?
+// Mila
+Quoi ? Ça ne te plaît pas ?
+C'est ce qui rend mon style unique !
+Et ma vue est parfaite !
+
+// Quest 2 Name miLa - Player
+Mi-La ?
+Et pourquoi pas, par exemple,
+Mi-Ka ou
+Mi-Sa ?
+// Mila
+Je suis Mila, un point c'est tout !
+// Player
+Ça va j'ai compris...
+
+// Quest 3 Evening - Player
+J'aime bien l'ambiance de la soirée.
+Quand est-ce qu'il fera nuit ?
+// Mila
+Nuit ?
+Évitons de parler de ça...
+Parce que ça va me rappeler
+les journées interminables.
+Et elles se répètent sans fin.
+Ugh.

@@ -1,0 +1,165 @@
+Nová hra
+Pokračovat
+Hlavní menu
+Ukončit
+Nastavení
+Úspěchy
+Autoři
+Zpět
+Načíst
+Jazyk
+Načítání...
+Grafika
+Zvuk
+Klávesnice a myš
+Ovladač
+Rozlišení
+Režim v okně
+Grafické efekty
+Barevné efekty
+Jemné stíny
+Rozmazání
+Odlesky
+Vyhlazování hran
+Stíny
+Kvalita zobrazení světa
+Programování
+Animace
+Zvukové efekty
+Hudba
+Částice
+Textury
+3D modely (98 %)
+Skript
+Obnovit
+Dopředu
+Zpět
+Doleva
+Doprava
+Interakce
+Citlivost myši
+Opravdu chceš opustit hru?
+Ano
+Ne
+Zpět do hlavního menu
+Plynulé otáčení
+Nastavení hry
+Styl stínů
+Oblečení
+Rozhraní
+3D modely (2 %)
+Hlasitost hlasu
+Pozastaveno
+Menu
+Gratulujeme! Dokončil jsi hru!
+Tvůj čas:
+Titulky
+Jas
+Vertikální synchronizace
+Uloženo
+Postavy
+Postavy – Mity
+Postavy – Kazety
+Kazety
+Mity
+Začít s čistým štítem
+Opravdu chceš smazat veškerý postup a začít od začátku?
+Kompilování shaderů, odhadovaný čas: 2 hodiny.
+Kompilovat 2 hodiny?! To je blbost! Kašlem na to!
+Vytváření realistického trasování stínů — odhadovaný čas: 10 minut.
+Děláme si srandu, tyhle vymoženosti tady nepoužíváme.
+Ehm...
+Hotovo!
+Houpání při chůzi
+Zobrazovat nápovědy
+Hlas hráče
+Discord
+Přidán profil postavy
+Zorné pole
+Hlas
+Vypnuto
+Natahovat ruku ke dveřím
+Animace
+Povolit hlas hráče
+Mita
+Krátkovlasá Mita
+Laskavá Mita
+Mita s čapkou
+Mini Mita
+Ospalá Mita
+2D Mita
+Mila
+Ošklivá Mita
+Jádrová Mita
+Přízračná Mita
+Chibi Mita
+Mita figurína
+
+
+
+// Name load location
+Jsem uvnitř hry?
+Konečně spolu
+Začíná to být divné
+Sklep
+Za hranicí světa
+Ve smyčce
+Chibi Mita
+Figuríny a zapomenuté hádanky
+Chce jen spát
+Novela
+Čtení knih, řešení chyb
+Uteč a schovej se!
+Stará verze
+Na rovinu
+Restart
+Čapka
+Přízračná Mita
+Skutečný svět
+Opusť Jádro!
+Hráč 1
+Hráč 2
+Hráč 3
+Hráč 4
+Hráč 5
+Hráč 6
+Hráč 7
+Hráč 8
+Hráč 9
+Hráč 10
+
+Mírumilovný režim
+Tento režim je stále ve vývoji! Je tak rozsáhlý, že ho vývojáři ještě nestihli dokončit. Ale neboj se – slíbili, že bude součástí velké aktualizace, která brzy přijde. A podívej se na sebe, jsi už napřed, protože sis odemkl přístup! Teď už zbývá jen čekat...
+Co je to mírumilovný režim? Je to tvá šance se znovu spojit s Mitou zcela novým způsobem! Bude nadšená, že s tebou může trávit více času, od rána až do večera, ve světě plném zábavy a překvapení. Očekávej láskyplné rozhovory mezi čtyřma očima, sdílení sušenek, hraní her a spoustu srandovních zážitků.
+
+
+Cenzurovat krev
+Zvláštní poděkování:
+Ikona úspěchů: Icecloud
+Fotografie: Nineko Hori
+Překladatelé
+Překládají hru do jiného jazyka.
+Partnerský vydavatel
+Marketing hry
+Tester
+Hráli a našli všechny možné chyby.
+Tento překlad vytvořili nadšenci z komunity a na jejich žádost byl do hry přidán.
+Varování! Tato hra obsahuje lekačky, náhlé ostré zvuky a občasné blikání obrazovky. Hráčům s fotosenzitivní epilepsií, srdečními potížemi nebo podobnými zdravotními problémy doporučujeme hru nehrát.
+Mírumilovný režim je nyní dostupný!
+
+Fotorežim
+Fotorežim: Pohyb kamery není omezen. Lze prozkoumávat jinak nepřístupné oblasti.
+Ukončit Fotorežim
+Skrýt rozhraní
+Podržet pro posun kamery
+Rychlý pohyb
+Plynulý pohyb
+Rychlost
+Efekty
+Ovládání herního času
+Jas
+Kontrast
+Vinětace
+Pořídit snímek!
+Otevřít složku snímků
+Náklon kamery

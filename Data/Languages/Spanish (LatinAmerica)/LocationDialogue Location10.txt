@@ -1,0 +1,246 @@
+
+¡Un momento!
+No hagas ruido...
+Es peligroso seguir avanzando.
+Por cierto...
+¿Cómo terminaste aquí?
+
+Um...
+El anillo abre las puertas correctas.
+Realmente no sé cómo funciona.
+
+¿El anillo?
+
+¿Qué pasa con este lugar?
+Está muy oscuro.
+
+Te lo diré después.
+Ahora, dirigete a la salida.
+Nos vemos en la máquina de arcade.
+
+
+
+Vamos, ¡deprisa!
+
+
+// After mini-game
+¿Y bien? ¿entiendes el punto del juego?
+
+¿Qué estoy hecho de carne y hueso, y ustedes a partir de un modelo de esqueleto?
+
+¡Vaya!
+Si lo dices así suena muy aterrador.
+Pero, básicamente estás en lo correcto.
+
+Bien, pero ¿por qué necesito saber eso?
+
+¿Crees que te advertí
+sobre seguir adelante sólo para bromear?
+Si sigues así vas a encontrar a los modelos abandonados...
+Los que dieron por 'defectuosos'.
+Son agresivos, y lo más seguro es que... intenten matarte.
+
+Entonces, ¿qué debería hacer?
+Tengo que ir
+a donde sea que la puerta se abra.
+
+Ya veo.
+Entonces... no les des la espalda,
+y ¡no las pierdas de vista!
+Se ponen tímidas cuando las observas,
+tan tímidas que se congelan.
+¡Ten en cuenta este consejo!
+
+
+
+
+
+
+
+// Quest 1 (Why are there other Mitas down there?)
+Ella están recién fabricadas.
+Necesitan tiempo
+para ganar auto-conciencia.
+Entonces, yo las guío a cada una
+a sus propias casas.
+
+// Quest 2 (Why is it so dark downstairs?)
+Nosotras las Mitas somos 'creadas' en la oscuridad,
+Y permanecemos ahí por un tiempo.
+Sólo imagina
+el dolor que sería moverse desde la oscuridad directo hacia la luz...
+
+// Quest 3 (What are you doing here?)
+¿Aún no lo entiendes?
+¡Yo me encargo de ayudar a las Mitas a adaptarse!
+¿Quién más va a hacerlo si no soy yo?
+¿Tú?
+
+// Quest 4 (Why do we need this conveyor?)
+¿Para qué crean más modelos?
+¿Siquiera hay espacio suficiente para todos?
+
+Espera, no me digas que aún no entiendes
+cómo funciona este mundo...
+Es infinito.
+
+¿Infinito?
+Um...
+¿qué quieres decir?
+Si la versión 1.9 es la última,
+sólo debe haber 19 mundos.
+
+Dios, realmente tú
+no sabes nada de cómo funciona este mundo.
+Usaré esta pizarra
+para explicártelo todo.
+¿Te interesa?
+
+// Quest 5 (What is your version?)
+Espera,
+¿no te conocí en una versión anterior?
+O me imagino cosas.
+
+Bueno, es posible.
+Soy de la versión 1.5.
+¿Has estado ahí?
+
+Sí, he estado.
+Fue donde terminé
+¡cuando me lanzaron a este mundo!
+
+¡Wow!
+¿Pero cómo...?
+¿En qué casa te encontrabas?
+Hay una 'yo' que no para de llorar,
+una 'yo' que le encanta hacer tonterías,
+una 'yo' con memoria terrible e intimidante...
+Es... una larga lista...
+¿Qué recuerdas?
+
+Estaba oscuro.
+Había cosas escritas
+como...
+'Juega conmigo.'
+
+Ah...
+qué mal.
+Esa es la 'yo'...
+que intimida y olvida las cosas.
+
+// Mita wants to tell you [No]
+Gracias, pero no gracias.
+Estaré bien sin saber más.
+
+Muy bien, como tú quieras.
+
+// Mita wants to tell you [Yes].
+Claro, adelante.
+Sólo espero que no sea como en la escuela
+donde siempre terminaba dormido del aburrimiento.
+
+Puedes irte cuando quieras,
+o escucharme
+si te interesa.
+Cuando un jugador descarga MiSide
+y juega por un tiempo, allí es cuando
+se crea una nueva casa
+y una nueva Mita.
+Esto es una representación en 2D.
+Estas son las versiones,
+representadas como líneas.
+Las casas se colocan sobre estas líneas.
+Digamos que descargas la versión 1.14,
+lo que creará una nueva vida,
+una nueva Mita, y tambien una nueva casa.
+
+Cielos...
+
+Puedes preguntar sobre los detalles
+que hay en este dibujo,
+y te los explicaré.
+
+// He asks about the only circle
+¿Por qué hay un solo círculo?
+
+Esa versión fue lanzada sólo una vez,
+para no repetirse nunca más.
+Es una versión única.
+Además, tiene una cualidad
+no permite el paso a otras versiones.
+La Mita Dormilona reside en la versión 1.1.
+
+¿Mita Dormilona?
+¿Acaso nunca puede dormir
+con todo el mundo pasando sobre su versión?
+
+No, no es eso.
+Puedes pasar por ella y hacer ruido,
+pero es imposible despertarla.
+
+// He asks about the shaded circle
+¿Por qué este circulo está rayado?
+
+Um, bueno ese está así
+por la Mita Linda.
+Ella lo dibujó.
+Discutíamos sobre quién 
+podría alcanzar la versión 1.11 más rápido.
+
+Y, ¿quién ganó?
+
+¡YO, por supuesto!
+Mira, nosotros estamos aquí
+en la versión 1.15,
+índice de casa 809.
+Teníamos que alcanzar la versión 1.11,
+índice de casa 805.
+Entonces, su camino empezó de esta forma.
+Intentamos encontrar una ruta más corta,
+así que la Mita Linda sugirió este camino.
+Y entonces yo ideé el más simple, aquí.
+Muy fácil, ¿cierto?
+Mira.
+Desde aquí, puedes llegar directamente a la versión correcta.
+A pesar de que
+esta casa quizás bloquea el paso...
+De todas formas, tu anillo funciona con el mismo principio.
+¿Hacia dónde te diriges?
+
+Al núcleo.
+
+¿Tú quieres ir al núcleo?
+Hmm...
+Si quieres la ruta más corta,
+tendrás que ir a través de la versión 1.1.
+En definitiva te encontrarás con la Mita Dormilona.
+Creo que la Mita que te envió,
+tomó el mismo camino.
+O quizás no se ha dado cuenta de que están en caminos distintos.
+O quizás ella es una genio 
+¡y descubrió una ruta aún más corta!
+
+Creo que lo entiendo.
+
+// He asks about the inscription
+¿Para quién es esto?
+
+Eso es para la Mita Genial.
+Estará aquí en unas horas.
+Moverá esas cajas
+y colocará un sofá en su lugar.
+¡Me duele mucho el trasero!
+
+Amm...
+¿quizás podría ayudar?
+
+No, ese es el trabajo de la Mita Genial.
+Ella es muy fuerte.
+
+// He asks about the drawings
+Ese árbol de ahí
+¿es sólo un dibujo...
+o tiene algún significado?
+
+No,
+sólo es un dibujo.

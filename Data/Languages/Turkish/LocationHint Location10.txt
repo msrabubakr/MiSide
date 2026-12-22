@@ -1,0 +1,4 @@
+Etrafı kontrol et.
+Oyun makinesine git.
+Bütün Mita modellerini kontrol et.
+Alt kata geri in.

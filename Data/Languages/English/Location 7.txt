@@ -1,0 +1,19 @@
+// Track names
+Cookie
+Bubble
+Balloon
+// Quest none
+Never mind.
+// Quest "Meeting Kind Mita"
+Can I trust you?
+How did I get here?
+Where are we?
+How did you get here?
+What did you do to the ring?
+Are the passageways dangerous?
+Will you help me get out?
+So, what is your plan?
+// Quest MitaCap
+Do you remember anything?
+What do you think of the other Mita?
+Do you always wear that cap?

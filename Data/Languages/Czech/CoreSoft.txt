@@ -1,0 +1,58 @@
+Aplikace se spouští
+
+Potvrdit přihlášení
+Nesprávné přihlášení
+Programy
+Zpět
+
+Správce virtuálních zařízení
+Správce serverů [Vyber verzi]
+Monitorování hlavního procesoru [Vyberte verzi]
+Monitorování grafického procesoru [Vyberte verzi]
+Kvadratika
+Ukončit hru
+
+
+Pokročilá správa systému
+Restartování postavy [Vyberte verzi]
+Restartování zařízení [Vyberte verzi]
+Aktualizace verze [Vyberte verzi]
+Přepočítání geometrie [Obecné]
+
+
+
+
+Obnovení systému
+Řešení potíží [Obecné]
+Antivirus [Obecné]
+Příkazový řádek [Obecné]
+
+
+
+
+Pokročilé funkce
+Smazat objekt [Vyberte verzi]
+Zobrazit kameru [Vyberte verzi]
+Zobrazit spouštěče [Vyberte verzi]
+Nastavení fyzikálního enginu [Vyberte verzi]
+Získat flash disk
+
+
+
+Vedlejší funkce
+Editor binárního kódu [Speciální přístup]
+Editor jednotkové matice [Speciální přístup]
+
+
+
+
+
+Zadejte verzi postavy
+Zadejte index postavy
+Potvrdit restart
+Použijte páku
+Spustit podprogram
+Restartování procesu probíhá!
+Příprava na restart
+Restartování...
+Potvrdit

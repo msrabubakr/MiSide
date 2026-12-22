@@ -1,0 +1,92 @@
+
+Mila! Ne! Ludačo!
+
+Ha-ha! ŠTA JE BILO?
+Kakav ti je to izraz lica?
+Hajde, daj da vidim!
+Gledanje jednog te istog izraza je dosadno!
+
+// Mita arena "Hello"
+Kako ide, moja mala nemirna lutalice?
+I dalje trčiš unaokolo? Još ti nije bilo dovoljno?
+
+Šta si uradila Mili?
+
+Oh, znači još uvek nisi umoran!
+Odlično! Hajde onda da igramo jednu igru!
+
+Ti...
+
+Započnimo sa malim testom!
+Testirajmo tvoju koordinaciju!
+I tvoja glumačka umeća!
+Šta ako nešto nije u redu sa tobom!?
+Šta ako ne zaslužuješ tu tvoju KOŽU
+koju tako ponosno nosiš!?
+
+// Show knifes
+Pogledaj...
+Koji ti se više sviđa?
+Desni?
+Ili
+levi?
+
+// Throw knifes
+Zezaš li me?
+Zar je uopšte i bitno?
+Samo te zezam!
+Klanje je svakako zastarelo.
+Štagod!
+Isplanirala sam mnogo zabavnije igre,
+kao na primer...
+// Show recorder
+Vidi ovo!
+Treba nam muzika!
+Sviđa li ti se ova melodija?
+Meni razbuđuje krv u živama!
+Počeću
+sa pravilima!
+// Show rules
+Dok muzika svira,
+možeš da se krećeš.
+Ali kada stane,
+NE MRDAJ!
+Inače si mrtav. Kapiraš?
+Jednostavno je: stigni do kraja
+pre nego što se pesma završi.
+Krenimo!
+I dalje stojiš?
+Trči, dragi, trči!
+
+// Ready recorder
+Oh!
+Vidi ti to! Kako si samo poslušan!
+Savršeno malo biće.
+Želim te samo za sebe!
+Ovo je bilo prelako, zar ne?
+
+Pusti me!
+
+Ne opuštaj se još!
+Imam još puno igara za tebe!
+Evo sledeće:
+Zatvoriću oči...
+A kada ih otvorim,
+bolje da te ne vidim!
+Kapiraš?
+Ako te budem videla, kazniću te!
+Odlično! Počnimo!
+
+Ovo je besmisleno...
+
+// Ready hide
+Uspeo si!
+Odlično ti ide—ovo postaje uzbudljivo!
+Ali sada će biti teže.
+MNOGO teže.
+Sakrij se, trči, beži—
+
+Prokletinjo!
+
+// Player falls
+Mislim da sam joj umakao...

@@ -1,0 +1,84 @@
+// The first meeting
+Cine ești?
+Ce s-a întâmplat?
+Nu poți vorbi?
+
+
+Stai...
+Vrei să pleci, nu-i așa?
+
+Da...
+Trebuie să mă întorc 
+la versiunea anterioară.
+
+Versiunea anterioară?
+De ce să pleci
+altundeva?
+De ce nu rămâi aici
+și să-mi fi
+al doilea prieten?
+
+// Skipping all dialogs
+Ok...
+
+// Standing by the window (Random)
+Nu vei găsi calea prin uși.
+Se pare că te grăbești...
+Alergând în cercuri nu te va salva.
+Atât de dornic să evadezi?
+Uite-te pe fereastră...
+
+
+// Quest 1 (Aren't you Mita?)
+Jucător... ești un jucător, nu-i așa?
+Ne putem juca împreună.
+Daca îmi pot aduna puterile,
+tot ce trebuie să facem este să ne jucăm.
+
+// Quest 2 (What happened to you?)
+Nu sunt sigură, și să fiu sinceră nu am nicio idee...
+Nu cred că s-a întâmplat ceva râu...
+Dar parcă toate lucrurile bune dispar...
+Totuși, măcar am un prieten.
+De ce m-au părăsit?
+Nu am fost de ajuns?
+Mi-e frică...
+
+// Quest 3 (Become a second friend?)
+Prieteni...
+Nu mai am mulți.
+Numai unul mai este...
+Sunt tristă, jucătorule.
+Vrei să fim prieteni?
+
+Mi-ar plăcea,
+dar trebuie să plec...
+
+Mă doare inima...
+
+// Quest 4 (Is this your house?) - MitaLittle
+Acasă?
+Jucătorule...te-ai schimbat...
+Mâinile tale sunt mai scurte, și nu mai ești atât de nervos...
+Jucătorule, ai devenit mai blând, mai amabil.
+
+Nu sunt sigur...
+ce înseamnă aia.
+
+E în regulă...
+pentru că nu voi mai suferi, nu-i așa?
+
+// Quest 5 (How do I leave this place?)
+Chiar mă vei părăsi?
+Poate că acesta este doar...
+destinul meu?
+
+Eu...
+
+Ușile nu te vor ajuta.
+
+// Hold player (Random)
+De ce să pleci?
+Stai aici...
+Joacă-te cu mine...
+Jucătorule...

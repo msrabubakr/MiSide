@@ -1,0 +1,35 @@
+Skeniranje neophodno!
+Potrebno
+Verzija
+Broj kostiju
+Nije pronađen nijedan entitet. Skeniranje neophodno!
+Skeniranje Završeno
+
+
+
+
+
+
+
+
+
+
+// Tutorial finish
+Ju-hu!
+Uspeo si!
+
+// Tutorial
+Šta sad?
+Moram da dođem do tvog ekrana...
+Sada...
+E sad!
+Moraš da se uveriš da je ovaj prototip ispravan.
+Prvo, skeniraj ga
+Sada, proveri verziju i broj kostiju.
+Uporedi podatke prototipa sa standardnom verzijom.
+Podudara se! Sada, proveri emocije.
+Prototip uspešno prikazuje emocije! Sada da testiramo ponašanje.
+Okej, proverili smo sve i sve se podudara! Sad povuci polugu.
+Jej! Sad ima kožu! Baci joj kutiju sa garderobom.
+To je to! Vidiš lampice na vrhu? Jedna zelena se upalila, što znači da smo tačno uradili!
+Na tebe je red! Vraćam se kad sve lampice budu bile zelene. Srećno!

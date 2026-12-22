@@ -1,0 +1,400 @@
+Mita?
+Ah, uyandın mı?
+Buraya nasıl geldin?
+Yanımda duruyordun.
+
+Durmuyordum.
+Aynanın önünde dondun.
+Ben de gittim.
+Odalar neden değişti?
+
+Evin gibi hissetmen için
+etrafı yeniden düzenledim.
+Burada,
+odaları dilediğimiz gibi
+değiştirebiliriz.
+
+Yapmana gerek yoktu.
+Etrafa alışmaya başlamıştım.
+Her türlü, böyle daha rahat edeceğini düşünüyorum.
+// Mita card game
+Tamam,
+oynayalım mı?
+Oyun şöyle oynanıyor:
+Çipteki sembol, oyun tipini gösterir,
+Örnek olarak Kalp:
+İkimiz de bir kart oynarız,
+senin kartının değeri
+benim kartımdan
+daha yüksek ise
+sen kazanırsın.
+Kartlarını al.
+Benim sıram.
+Vaay!
+Şu kartlara bir bak!
+İlk ben başlıyorum!
+
+
+
+
+
+
+
+
+
+İyi!
+Senin sıran!
+Hı hm.
+Sende!
+
+Gönlü bol olan kazanır!
+Saldırı odaklı oyna!
+Savunmaya aban!
+
+
+Sen aldın.
+Sen kazandın!
+Güzel hamle
+A sen var ya...
+
+Aldım.
+Bu elin galibi benim!
+Kazanmışım!
+Haha, bende!
+
+Berabere.
+Aynı kart!
+İşte şimdi berabere!
+Birebir aynısı.
+
+
+
+
+
+
+
+
+
+
+
+// The card game is interrupted
+O ses ne?
+Dolaptan geliyor.
+
+Ses mi?
+Ne sesi?
+Ben hiçbir şey duymadım.
+Ne duyduğunu düşünüyorsun?
+
+Tıklatma. Sanki birisi varmış gibi.
+
+Ama...
+Orada kimse yok....
+
+Açıp kontrol etmek istiyorum.
+Biraz ürperdim.
+
+Ama neden?
+Yine bu...
+
+
+
+
+
+
+
+Sana ne oldu ya?
+Bu bir dolap...
+İçinde iç çamaşırlarım var...!
+
+Benden bir şey mi saklıyorsun?
+
+Neden sadece bana güvenmiyorsun?
+Neyi yanlış yapıyorum?
+İstediğim şey sadece...
+Tek istediğim şey senin benimle olman.
+
+Ben de öyle isterim, ama yine de...
+
+Dolaba niye bu kadar taktın ki?!
+
+Sadece tıklatmanın sebebini merak ediyorum!
+
+Sadece...
+Bu dünyada
+dört oda olduğu için mi?
+Burası sana yetmiyor mu?
+Neden benimle kalamıyorsun ki?
+
+
+// Don't stay with Mita
+Anlıyorum.
+Yine bu.
+Dolabı kontrol mu etmek istiyorsun?
+O zaman et,
+bak bakalım ne varmış!
+
+
+
+
+Bu ne lan...
+
+Bazen öyle oluyor.
+Oda yüklemede kalmış.
+Sadece birkaç saniye bekle.
+
+Bu çok garip.
+Birinin telefonunda mıyız?
+Belki de yavaş, uzun yükleme süresi olan bir tane?
+
+Kesinlikle hayır.
+Bu dünyada hiçbir şey
+mükemmel değildir...
+Dünyanın çekirdeği ile
+birlikte yükleniyoruz.
+
+Dünyanın çekirdeği?
+
+Tipik, sence de öyle değil mi?
+
+
+
+Neyse, oynayabileceklerimiz:
+konsol oyunu
+ya da kart oyunu.
+Sen seç.
+
+
+
+// Mita play fight
+Dövüşmek ister misin?
+Dört kere
+kazanman gerek.
+Başlayalım.
+Korkma,
+başlarda seni çok ezmeyeceğim.
+
+
+İyi gidiyorsun...
+Sonrakine odaklansan iyi olur!
+
+Vay!
+Peki, tamam.
+Şimdi ciddileşiyorum.
+
+Peki!
+Bakalım şimdi
+beni yenebiliyor musun!
+
+Sen,
+tek kelimeyle,
+inanılmazsın! şu yeteneklere bak!
+
+
+N'oldu?
+Huh, işte şimdi sıkıcı olmaya başladı.
+
+Pekala,
+bu kadar. kadere inanır mıydın?
+
+O zaman,
+ aklını başına topla yoksa sonsuza kadar ezik kalacaksın!
+
+Sana ne oldu ya?
+Resmen zemini süpürdün.
+Çok da odaklanmadın gibi-
+Bu yüzden kazandım!
+
+
+Tamamdır o zaman.
+Kart oynayalım mı?
+Kartlar odamda.
+
+
+
+// Door > [ERROR]
+Ha, ne oluyor?
+Dışarıya ne...
+
+O...
+Pardon...
+İnternetten bir şey
+indirdim de.
+Dışarıyı biraz
+süslemek istemiştim.
+Ama anlaşılan
+dosyada bir şeyler sıkıntılı.
+Sonra düzeltirim.
+
+Bu yüzden mi evden çıkamıyoruz?
+Evet bu yüzden.
+// Mita shy
+Hey...
+Ne oldu?
+Bir şey mi istiyorsun?
+
+
+
+// Wall Clock
+Bu saat,
+hangi zamanı gösteriyor?
+Oyunun içindeki zamanı mı?
+yoksa zaman telefonum ile senkronize mi?
+
+Şey, hm...
+Bilmiyorum aslında.
+Ama burada zaman pek önemli değil...
+Geç de olsa erken de olsa,
+benim gibi güçlü kızlar
+her zaman enerji doludur!
+Ben asla yorulmam!
+Sonsuz baharımız,
+ya da bitmeyen bir akşamımız olabilir!
+
+İlginçmiş.
+aynı zamanda da biraz ürpertici.
+Sonsuza kadar aynı anda tıkılıp kalmak...
+
+
+
+// Photos of Mita
+Güzel fotoğraflar.
+Bunlar senin fotoğrafların sanıyorum?
+
+Evet.
+Onları ben de seviyorum.
+
+Bu fotoğrafları kim çekti?
+Bu dünyada başkaları da mı var?
+
+Öyle diyebilirsin.
+Sizi zaten tanıştıracağım.
+Ama henüz değil.
+Şimdilik sadece senle baş başa olmak istiyorum.
+
+
+
+
+// Portal
+Portal nereye gitti?
+Ya da ona artık ne diyorsan?
+
+Biraz
+büyü kullandım
+ve başka bir yere
+taşıdım.
+Artık ihtiyacımız yok.
+Sadece yolumuza çıkardı, o kadar.
+
+
+// Mirror in the bedroom
+Yansıma görmeden bir aynaya bakmak
+ne yalan söyleyeyim biraz gerici.
+
+Çok istiyorsan
+yansımaları açabiliriz.
+Ama gerçekten gerekli mi?
+
+Gerekli tabii.
+Yoksa... açınca bir şey mi oluyor?
+
+Evet.
+Takılır, daha yavaş hareket ederiz.
+Hiç eski tip çizgi film gördün mü?
+Bizim için de öyle olur, her zaman.
+
+Anladım.
+Belki de yansımaları kapalı tutsak iyi olur...
+
+Hey, [player].
+Aynaları seviyorsun değil mi?
+Yüzünde neşeye dair bir şey gözükür diye mi korkuyorsun?
+
+Ha? Hayır...
+Sadece iş yüzünden
+biraz yorgunum.
+
+
+
+// Blue sneakers
+Bunlar senin mi?
+
+Hayır, onlar senin.
+Hatırlamıyor musun?
+
+hayır, Böyle bir ayakkabımın var olduğunu hatırlamıyorum.
+
+Artık var işte.
+Dışarı çıktığımızda 
+bunları giyebilirsin.
+
+Peki ya kıyafetlerim?
+Üstüme giydiklerim
+dışında hiçbir şeyim yok.
+Bana başka kıyafet alma ihtimalimiz var mı?
+
+Tabii ki de var.
+Ki, ne giydiğini gördüm-
+ve dürüst olayım, tarzın çok da iyi değil.
+Yine de, sana kıyafet bulmakta yardımcı olurum.
+Şimdi değil,
+Ama söz.
+
+Tamam.
+
+
+// Games on TV
+Ne oynamak istiyorsun?
+// Game milk
+Bu bir savaş oyunu!
+İlk kimin ekşidiğini göreceğiz!
+Güzel oyun!
+Bu kadar süt şimdilik yeterli, şimdi başka bir şey yapalım.
+// Game penguins
+Bu oyunda etrafta kayan
+bir penguensin.
+Evet, oyun bu kadar.
+
+// Stay with Mita
+Ha, ne?
+Ciddi misin? Ben sandım ki...
+Çok mutlu oldum!
+Biraz da kafam karıştı...
+Ama...
+Lütfen benimle kal.
+Her zaman ve sonsuza kadar.
+
+
+
+
+
+
+
+
+
+
+
+
+// A game about penguins
+Oyun aşırı basit:
+Sadece kar topu topla.
+En çok toplayan kazanır!
+İki tur oynayalım, olur mu?
+// The first map
+Vay, o kadarı nereye sığdırdın?
+Tee-hee! En çok ben toplamışım!
+Yetişsen iyi olur!
+Ha, 1-1!
+// The second map
+Sen mükemmel bir penguensin!
+Seni gerçek buza çıkartmamız lazım!
+Pfft, çok yavaşsın.
+Halen geçen turu mu düşünüyorsun?
+Berabere! İşte şimdi oyun ilginçleşti!
+// The game is over
+Başka bir şey oynamak ister misin?
+Yoksa sana yeter mi?
+
+// Tetris - Mita
+Onu ne yapıyorsun?
+O kadar mı bağımlısın?

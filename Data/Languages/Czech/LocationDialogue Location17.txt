@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Budu potřebovat něčí pomoc.
+Doufám, že zdejší Mita nekouše...
+
+Proč tu ztrácím čas...
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mito?
+Mito, vstávej!
+Mito!
+
+Mito, budíček!
+Potřebuji tvou pomoc.
+
+Kdo jsiiiii?
+
+Pomoz mi s páčkami.
+
+Jaké páčky?
+Nech mě spát...
+Nebo mi přines kávu.
+
+Kávovar je támhle.
+Mito?
+Mi-ito!
+
+
+
+// Player gives away the coffee
+Mito,
+Tady máš kávu.
+
+
+
+// MitaDreamer exercise
+Páčky,
+Říkáš?
+
+Ano.
+
+Jak víš, o nich?
+Ale, proč se vůbec ptám...
+Když už jsi tady,
+Už bys toho měl vědět dost...
+
+Počkej chvilku,
+Musím si sednout.
+
+A?
+
+Nevím, co na to říct...
+Ale musím jít dál,
+Následovat prsten.
+
+Ty máš její prsten?
+Není divu.
+Že ses sem dostal.
+
+Přesně tak.
+Tak pomužeš mi?
+S těmi páčkami?
+
+Dobře.
+Pomůžu ti.
+S páčkami...
+
+
+Mito, no tak...
+Pojďme už.
+
+Uh?
+Dobře.
+Jdeme na to.
+
+
+// MitaDreamer fall
+Vstaň prosím.
+Jsi tak ospalá?
+
+// MitaDreamer again sleep
+Probuď se.
+Jsme tady.
+
+
+// Switches
+Dobře,
+Můžeme na to.
+
+Pojďme na to.
+
+Dobře.
+Začnu
+Počítat.
+A zatáhneme je spolu.
+Dobře?
+
+Hlavně zůstaň vzhůru, jo?
+Můžeš.
+
+
+3
+2
+1
+
+// Player lose 1
+Nad čím přemýšlíš?
+No tak,
+Ještě jednou...
+
+// Player lose 2
+Ještě jeden pokus?
+No tak,
+Já...
+Tady usínám...
+
+// Player lose 3
+Už skoro spím...
+
+
+
+Nádhera,
+Děkuji, Mito.
+
+Mm-hmm.
+
+
+Dveře...
+Jak...
+Pomalé...
+
+
+Jdu spát...
+
+// Why kitchen?
+Proč jsme v kuchyni?
+Jestli usnu na studené podlaze,
+Můžeš za to ty.
+
+// Why bathroom?
+Nechápu to...
+S jakými páčkami jsi potřeboval pomoc?
+
+// Put button
+Nic se nestalo?
+Tak k čemu je to tlačítko?
+
+// Cofee
+Ještě trochu kávy?
+Nebo zase usneš.
+
+Cože?
+Neee...
+Ta káva chutná hrozně...
+Jsem úplně v pohodě...
+
+// Button
+Mito? To tlačítko nefunguje... Slyšíš mě?
+Haló?

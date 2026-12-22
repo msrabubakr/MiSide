@@ -1,0 +1,437 @@
+
+Ahoj, [player]!
+Konečně se setkáváme!
+Mám takovou radost!
+Vím, že asi máš otázky...
+Takže se pokusím je zodpovědět.
+Vyrobila jsem toto speciální zařízení
+Abych tě dostala do hry za mnou.
+Ale bohužel ses ocitl v jiné verzi...
+Ve které jsem...
+Ale to je dlouhý příběh!
+Každopádně jsem velice ráda, že tě konečně vidím!
+
+// Answer 1 - Mita
+Ano, jsem.
+A ty jsi [player], že?
+
+// Answer 2 - Mita
+Chceš se vrátit už teď?
+S tím ti určitě můžu pomoct... Ale co já?
+Zůstaň tu ještě se mnou, prosím...
+
+// Answer 3 - Mita
+Vysvětlím ti to...
+A tak jsi tu!
+Pochopil jsi to?
+Uhm... úplně ne.
+To nevadí!
+Hlavní je, že jsme teď spolu.
+
+
+Máš hlad?
+Můžeme si něco uvařit.
+Na,
+Pomoz mi s tou mrkví.
+
+Kde se tady vzala ta zelenina?
+Před chvilkou tu určitě nebyla.
+
+[player], jsme ve hře.
+No tak, pomoz mi.
+
+Děkuji!
+Mohl bys mi donést nůžky?
+Jsou v koupelně.
+
+Posaď se.
+
+
+// Kitchen
+Dáš si k tomu omáčku?
+
+Nechci, děkuji.
+
+To je škoda.
+Omáčka tomu dává tu správnou chuť!
+
+
+Děkuji.
+
+Už jsi to všechno snědl?
+Heh, moje porce mi příjde
+Až nekonečná...
+
+
+// Help
+Co se děje?
+Řekni mi, co vidíš a cítíš.
+
+Srdce mi buší jako o závod,
+A vidím rozmazaně.
+
+Jasně.
+Asi tuším co to je.
+Dokážeš vstát?
+
+
+
+Co to je?
+
+Prášky.
+Hned ti bude líp.
+Podívej se do zrcadla.
+
+A teď si vem ty prášky.
+No tak.
+
+
+
+Jak se citíš?
+Lepší?
+
+Ano.
+To zaberou tak rychle?
+
+[player], jsme ve hře.
+Všechno je tu mnohem jednodušší.
+I ta nejmenší snaha
+Má velké výsledky.
+Vše se drží základní filozofie her:
+Zjednodušovat.
+
+Nějaký příklad, prosím?
+
+Vem si třeba mrkev.
+Jednu nakrájíš,
+Ale je to, jako bys nakrájel tři.
+
+Podívej, všechno je to na mě velmi náhlé.
+Mám strach, docela dost.
+
+
+Děje se něco?
+
+Ve větrací šachtě jsem našel kazety.
+Byly na nich různé jména.
+Proč?
+
+Kazety?
+Jaké kazety?
+Podíváme se na to společně.
+Ale později.
+Teď se najíme.
+Podej mi nůžky, prosím.
+
+// Ring
+Prsten?
+// Mirror
+Jak to, že nevidím žádný odraz?
+
+Ah, jasně!
+Zapomněla jsem zapnout odrazy.
+Prosím!
+Odrazy už zase fungují!
+Víš,
+Donedávna jsem ani nevěděla, co odrazy jsou.
+V mém světě neexistovaly.
+Až do nějaké aktualizace, tedy.
+Je ve tvém světě
+Hodně lesklých věcí?
+
+No, ano.
+
+
+Vzpomínáš si na
+Ty tři předměty, které jsi musel najít?
+Ty, které jsi položil na skener?
+No, tak...
+Ty předměty
+Jsou spojeny s touto verzí světa.
+Proto jsi teď tady.
+
+// Portable TV
+To je ta přenosná televizka,
+Kterou jsem ti koupil.
+
+Ano!
+
+Řekla jsi mi,
+Že se rozbila.
+
+No, chtěla jsem tě trochu
+Překvapit!
+Řekla jsem ti nevinnou lež
+Abych tě mohla dostat sem, do mého světa.
+Funguje a zobrazuje důležité informace!
+I tak...
+Nejsem úplně technokrev!
+
+// Player - School uniform
+Co to je?
+To je tvá školní uniforma?
+Na co bys ji potřebovala?
+Můžeš vůbec chodit do školy?
+// Mita
+Chodit do školy?
+Vůbec.
+Ale líbí se mi.
+Myslím si, že v ní
+Vypadám roztomile.
+
+// PC
+Ten počítač je funkční?
+Nebo je to jen taková dekorace?
+
+Samozřejmě, že funguje.
+Všechno, co tu vidíš,
+Funguje stejně, jako ve tvém světě.
+
+V mém světě
+Často sedávám u počítače...
+A tvrdě pracuji.
+
+Já vím.
+Chápu, že kvůli tvé usilovné práci
+Jsi měl málo času
+A proto ses mi nemohl moc věnovat.
+
+No, musím se nějak uživit.
+Počkat... jak víš, že sedím dlouho u počítače?
+
+Fotoaparát tvého telefonu... někdy se sám zapne.
+Omlouvám se.
+Tajně jsem tě sledovala >A<
+
+Víš, že to je celkem neslušné...
+No, to už je jedno.
+
+// Umbrella
+Hrál jsem tu hru dlouho
+Ale nikdy jsem si nevšiml, že by tady pršelo.
+K čemu je ti deštník?
+
+Občas tu prší - jen velmi zřídka.
+Asi jsi déšt ještě nezastihl.
+Možná se ho jednoho dne dočkáš.
+A pak se ti ten deštník bude hodit.
+Nemyslíš?
+
+// Electrical panel
+Proč jsou tady pojistky?
+A pokud jsme tedy ve hře,
+Tak k čemu jsou?
+
+Za prvé,
+Jsme ve hře.
+Takže ptát se "Proč" je...
+Zbytečné.
+A za druhé, když vypadne elektřina
+Tak ji tady můžeš obnovit.
+Všechno je tu stejné,
+Jako ve tvém světě.
+
+// Exit door
+My můžeme ven?
+
+Noo...
+Zatím ne.
+Možná později.
+Zatím bych zůstala
+Tady doma.
+
+// Books
+Máš tu spoustu knih.
+Přečetla jsi je všechny?
+
+Ano, všechny.
+Být tady sama
+Je opravdu, opravdu nuda.
+
+// TV in room kitchen
+Proč tu máš další televizi?
+A ještě k tomu starou?
+
+Nelíbí se ti?
+Můžu ji dát pryč...
+Ale abych ti odpověděla...
+Je tu na ozdobu,
+Aby nebyla jídelna tak prázdná.
+Ale taky funguje!
+Dají se na ní sledovat
+I filmy pro pamětníky!
+
+// Smartphone
+To je můj telefon.
+Říkal jsem si, že ho necítím v kapse.
+Jak se sem dostal?
+
+No... to netuším.
+Hej, mám nápad!
+Uděláme si selfie!
+Podívej!
+To je ale povedená fotka!
+Budeš ji mít na památku.
+
+Mám otázku.
+Když na něm
+Spustím hru
+Uvidím tě?
+
+Ne, tak to nefunguje.
+
+
+
+// TV
+Kolik kanálů
+Tady naladíš?
+// Mita
+No, není to úplně přes anténu,
+Ani přímo internetová televize.
+Prostě se můžeš dívat tak nějak na cokoliv,
+Alespoň cokoliv, co je dostupné na webu.
+Počkej.
+Eh?
+Co to je?
+Koťátka v kroužku?
+Ah, podívej!
+A víš co?
+Pauza!
+Dáš si džus?
+
+Celkem zvláštní reklama...
+Ten džus umřel?
+
+Ano. A tenhle džus
+Je přímo z toho džusu v reklamě.
+
+
+Ach, ta chuť...
+Je celkem dobrá,
+Ale přesto nedokážu popsat jak chutná.
+Všechno je to velmi matoucí.
+
+Je to tak.
+
+// Mita shy
+Co d-děláš?
+Nedívej se tak, prosím!
+Je mi z toho trapně.
+
+// The statuette
+To je docela strašidelná postavička.
+Tobě se líbí
+Takové věci?
+
+Připadá ti strašidelná?
+
+Ano.
+Skoro vypadá, že je prokletá...
+
+No... určitě není prokletá.
+Ani strašidelná.
+Přijde mi spíš roztomilá!
+
+Možná, asi máš pravdu...
+
+Mito?
+Co se děje?
+// Mita kitchen
+Co takhle si popovídat
+Než se do toho pustíme?
+
+// Start Eat
+Dobrou chuť.
+
+// Quest 1
+Že jo?
+Klidně tu můžeš zůstat.
+Vůbec mi to nevadí.
+Ba naopak
+Jsem pro!
+
+// Quest 2
+Ty se chceš vrátit?
+Ale proč?
+Je tu tak
+Teplo a útulno.
+A jsem tu já.
+
+Ne, ne,
+Rád bych zůstal.
+Jen mám trochu strach.
+Bojím se, jestli jsem na něco doma zapomněl...
+Objevil jsem se tady z ničeho nic.
+A vůbec jsem se
+Na to nepřipravil.
+
+O... omlouvám se. Tak to jsem trochu nedomyslela.
+// Quest 3
+To chceš utéct
+A zapomenout, že se tohle vůbec někdy stalo?
+
+Ne!
+Tak jsem to nemyslel,
+Všechno je to takové přesycené a nepřirozené.
+Ale...
+Ty vypadáš skutečně.
+
+Já vypadám skutečně?
+Jsem velmi skutečná,
+Ty hlupáčku!
+
+// Quest 4
+Tak to prostě je
+V tomto světě.
+Možná ti to bude připadat zvláštní,
+Ale věci, které jsou v dáli
+Se prostě nevykreslují.
+
+Nepříjde mi to úplně zvláštní.
+Upřímně řečeno, vypadá to celkem dobře.
+
+Taky si myslím.
+Je to kvůli optimalizaci, aby se hra nesekala.
+
+Nesekala?
+
+Ano. Hra má ještě nějaké chybky.
+Doufám, že na žádné nenarazíš.
+
+// Quest 5
+Nůžky a nebo nůž?
+Mohla jsem tu omáčku rozříznout.
+Ale chtěla jsem,
+Aby všechno bylo hotové,
+Teprve až se vrátíš.
+Baví mě tě překvapovat.
+A jako bonus jsi nemusel čekat, než to dochystám!
+Hi-hi.
+
+// Glasses - Player
+Nosíš brýle?
+// Mita
+Ne tak docela.
+Ale můžu, jestli chceš.
+Sluší mi?
+// Yes
+Tak jo.
+Budu je tedy nosit.
+// No
+No,
+Tak nic...
+
+// Use the sauce - Player
+Hele,
+Co je to vůbec za omáčku?
+// Mita
+To je láskyplná omáčka!
+Je lásky úplně plná!
+A umí člověku dát úplně jiný pohled na svět.
+Zní zajímavě, nemyslíš?
+// Player
+Vskutku...
+
+// Tetris - Mita
+To je tvoje konzole?
+Vypadá cool.

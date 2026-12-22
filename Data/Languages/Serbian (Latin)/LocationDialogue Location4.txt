@@ -1,0 +1,400 @@
+Mita?
+Ah, budan si?
+Kako si došla ovde?
+Do maločas si bila pored mene.
+
+Ne, nisam.
+Stojao si ispred ogledala.
+Pa sam otišla.
+Zašto su se sobe promenile?
+
+Preuredila sam prostorije
+kako bi ti bilo lakše.
+Ovde
+možemo da menjamo sobe
+kako god želimo.
+
+Nisi morala.
+Taman sam se navikao.
+Mislim da će ti ovako biti bolje.
+// Mita card game
+U redu,
+hoćemo li da igramo?
+Igra se ovako:
+Ovaj čip pokazuje vrstu,
+kao što je zdravlje.
+Oboje odigramo kartu
+i ako tvoja karta ima veći
+poen zdravlja
+od moje,
+ti pobeđuješ.
+Uzmi karte.
+Moj potez.
+Uhu!
+Dobre karte!
+Ja ću prva!
+
+
+
+
+
+
+
+
+
+U redu!
+Tvoj potez!
+Aha.
+Tvoj potez!
+
+Najveći poen zdravlja pobeđuje!
+Sve je u napadu!
+Fokusiraj se na odbranu!
+
+
+Pobedio si!
+Pobedio si!
+Sredio si me.
+Uf, ti...
+
+Pobedila sam!
+Pobeda je moja!
+Pobedila sam!
+Hah, sredila sam te!
+
+Nerešeno.
+Isti smo!
+Nerešeno!
+Isti broj poena...
+
+
+
+
+
+
+
+
+
+
+
+// The card game is interrupted
+Kakav je to zvuk?
+Dolazi iz ormara.
+
+Zvuk?
+Kakav zvuk?
+Ja ništa nisam čula.
+Šta si čuo?
+
+Kucanje, kao da je neko u ormaru.
+
+Ali...
+Tu nema nikoga...
+
+Otvoriću ga i pogledaću šta je.
+Uplašilo me je.
+
+Ali zašto...?
+Ponovo...
+
+
+
+
+
+
+
+Šta to radiš!?
+To je ormar...
+Tu mi stoji donji veš...!
+
+Kriješ li nešto od mene?
+
+Zašto mi ne veruješ?
+Šta radim pogrešno?
+Samo želim...
+Samo želim da budeš sa mnom.
+
+I ja bih to želeo, ali...?
+
+Zašto si toliko zacrtao da vidiš šta je unutra?!
+
+Hoću da vidim kakvo je to kucanje!
+
+Je l' zato što
+u ovom svetu
+ima samo četiri sobe?
+To ti nije dovoljno?
+Zašto samo ne možeš da budeš sa mnom?
+
+
+// Don't stay with Mita
+Shvatam.
+Opet ovo...
+Ako želiš da proveriš šta je u ormaru,
+onda to uradi
+i vidi šta je unutra!
+
+
+
+
+Šta...
+
+To se dešava s vremena na vreme.
+Soba se i dalje učitava.
+Samo sačekaj malo.
+
+Ovo je toliko čudno.
+Jesmo li u nečijem telefonu?
+U nekoj sporoj krntiji?
+
+Ne, ne.
+Nije sve tako savršeno
+u ovom svetu...
+Bivamo učitavani
+zajedno sa jezgrom ovog sveta.
+
+Jezgrom?
+
+Tipično, zar ne?
+
+
+
+Nego, mogli bismo
+da igramo neku igricu
+ili da igramo karte
+Ti biraj.
+
+
+
+// Mita play fight
+Hoćeš borbu?
+Moraš da pobediš
+četiri puta.
+Navali.
+Ne brini,
+pustiću te malo u početku.
+
+
+Dobar dečko.
+Bolje obrati pažnju!
+
+Uu!
+Dobro, u redu.
+Sad ću da se uozbiljim.
+
+Vau!
+Da vidimo možeš li me
+pobediti sada!
+
+Ti si
+jednostavno
+neverovatan! Baš si dobar u ovome!
+
+
+Šta je bilo?
+Pf, ovo je dosadno.
+
+Pa,
+to je to. Veruješ li u sudbinu?
+
+Onda
+se uozbilji ili ćeš ostati gubitnik zauvek!
+
+Šta je sa tobom danas?
+Obrisala sam pod tobom.
+Nisi dao sve od sebe—
+zato sam pobedila!
+
+
+U redu, onda.
+Šta misliš da igramo karte?
+U spavaćoj sobi su.
+
+
+
+// Door > [ERROR]
+Ha, šta se dešava?
+Gde je...
+
+O-o.
+Izvini...
+Skinula sam nešto
+sa neta.
+Htela sam malo
+da ulepšam spoljašnjost.
+Ali izgleda
+da je bila neka greška sa fajlom.
+Popraviću kasnije.
+
+Zbog toga ne možemo napolje?
+Da, zbog toga.
+// Mita shy
+Hej...
+Šta je sa tobom?
+Šta ti treba?
+
+
+
+// Wall Clock
+Ovaj sat ovde,
+koje vreme pokazuje?
+Trenutno vreme u ovoj igri?
+Ili je sinhronizovan sa mojim telefonom?
+
+Pa, ovaj...
+Iskreno, ne znam.
+Ali vreme ovde nije bitno...
+Bilo kasno ili rano,
+jaka devojka poput mene
+je uvek puna energije—
+Nikad se ne umaram!
+Ovde možemo da imamo beskonačno proleće,
+ili neograničeno popodne!
+
+Interesantno...
+ali ujedno i jezivo.
+Biti zauvek zaglavljen u jednom trenutku...
+
+
+
+// Photos of Mita
+Dobre fotke.
+Pretpostavljam da su ovo tvoje slike?
+
+Aha.
+I meni se sviđaju.
+
+Ko ih je uslikao?
+Ima li drugih ljudi u ovom svetu?
+
+Moglo bi se reći.
+Upoznaću te jednom.
+Ali ne još.
+Za sada želim da budem sama sa tobom.
+
+
+
+
+// Portal
+Gde je portal nestao?
+Ili kako god se to zvalo?
+
+Iskoristila sam
+malu magiju
+i pomerila ga
+negde drugde.
+Više nam nije potreban.
+Smetao bi nam.
+
+
+// Mirror in the bedroom
+Kad gledam u ogledalo
+bez odraza, bude mi malo jezivo.
+
+Možemo uključiti odraze
+ako zaista želiš.
+Ali, da li nam zaista trebaju?
+
+Naravno.
+Ili... hoće li biti posledica ako ih upalimo?
+
+Hoće.
+Bagovaćemo i kretaćemo se sporije.
+Jesi li ikada video crtać sa malo sličica po sekundi?
+To bi se i nama desilo.
+
+Razumem.
+Onda je možda bolje da ih ne palimo...
+
+Nego, [player],
+tebi se baš dopadaju ogledala, zar ne?
+Plašiš li se osmeha na tom tvom licu?
+
+Ha? Ne baš...
+Samo sam umoran
+nakon toliko posla.
+
+
+
+// Blue sneakers
+Jesu li ovo tvoje patike?
+
+Ne, tvoje su.
+Zar se ne sećaš?
+
+Ne pamtim da sam ikad imao ovakve patike.
+
+Sada ih imaš.
+Možeš da ih obuješ
+kada budemo izlazili napolje.
+
+Šta je sa odećom?
+Sve što imam u ovom svetu
+jeste odeća koju trenutno nosim.
+Mogu li nekako da nabavim novu?
+
+Naravno da možeš.
+Inače, videla sam šta oblačiš—
+i iskreno, nemaš neki ukus.
+Bilo kako bilo, pomoći ću ti u tome.
+Ali ne sada.
+Obećavam da hoću.
+
+U redu.
+
+
+// Games on TV
+Šta želiš da igramo?
+// Game milk
+Ovo je borilačka igra!
+Da vidimo ko će pobediti!
+Kakva igra!
+Imali smo dovoljno mleka, hajde da radimo nešto drugo.
+// Game penguins
+U ovoj igri, ti si pingvin
+koji kliza.
+U redu, to je ta igra.
+
+// Stay with Mita
+Ha, šta?
+Ozbiljno? Mislila sam da ćeš...
+Tako sam srećna!
+I malo zbunjena...
+Ali...
+Ostani sa mnom, molim te—
+uvek i zauvek.
+
+
+
+
+
+
+
+
+
+
+
+
+// A game about penguins
+Prosta je:
+samo prikupljaj grudve snega.
+Ko više skupi, pobeđuje!
+Igraćemo dve runde, u redu?!
+// The first map
+Vau, kako si prikupio toliko?
+He-he, ja sam skupila najviše!
+Bolje bi ti bilo da se fokusiraš!
+Ha, 1:1!
+// The second map
+Ti si prirodno pingvin!
+Mogao bi da probaš na pravom ledu!
+Pf, spor si.
+I dalje misliš o poslednjoj rundi?
+Uu, nerešeno! To je retkost!
+// The game is over
+U redu, hoćeš da igramo nešto drugo?
+Ili si gotov?
+
+// Tetris - Mita
+Šta će ti to?
+Nisi neki gejmer, a?

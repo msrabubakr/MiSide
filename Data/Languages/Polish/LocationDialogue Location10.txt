@@ -1,0 +1,246 @@
+
+Czekaj! Czekaj!
+Nie tak głośno...
+Droga przed nami jest niebezpieczna.
+Tak właściwie...
+jak się tu dostałeś?
+
+Emm...
+Pierścień otwiera właściwe drzwi.
+Szczerze mówiąc, nie wiem, jak to działa.
+
+Pierścień?
+
+Co jest nie tak z tym miejscem?
+Jest tu okropnie ciemno.
+
+Później ci powiem.
+Na razie zmierzaj ku wyjściu.
+Spotkajmy się przy maszynie do gier.
+
+
+
+Pośpiesz się!
+
+
+// After mini-gamę
+I jak, już rozumiesz sens gry?
+
+Że pod moją skórą są kości, a pod waszą - model szkieletu?
+
+Whoa!
+To dość niepokojące, kiedy przedstawiasz to w ten sposób.
+Ale mniej więcej tak to wygląda.
+
+Dobra, ale po co mi ta wiedza?
+
+Myślisz, że robiłam sobie jaja, kiedy mówiłam,
+że droga przed nami jest niebezpieczna?
+Natkniesz się na zapomniane modele...
+Te, których się pozbyto, te agresywne i "zepsute".
+Po co robić sobie "pod górkę"?
+
+Nie mam wyboru...
+Po prostu pójdę
+gdziekolwiek poprowadzą mnie drzwi.
+
+Wow!
+W takim razie nie odwracaj się do nich plecami.
+I pamiętaj - nie trać ich z zasięgu wzroku!
+Są nieśmiałe, kiedy na nie patrzysz,
+na tyle, że przestają się ruszać.
+Nie zapominaj!
+
+
+
+
+
+
+
+// Quest 1 (Dlaczego są tu inne Mity?)
+Są nowe. Prosto z fabryki.
+Potrzebują trochę czasu,
+wiesz, by zyskały "świadomość".
+A potem je odprowadzam,
+prościutko do ich domów.
+
+// Quest 2 (Dlaczego na dole jest tak ciemno?)
+My, Mity, jesteśmy tworzone w ciemności,
+więc musimy w niej przez jakiś czas zostać.
+Wyobraź sobie ból,
+kiedy z mroku zostałybyśmy wrzucone wprost do światła...
+
+// Quest 3 (A co TY tu robisz?)
+Nadal nie ogarniasz?
+Pomagam nowym Mitom się zadomowić!
+W końcu kto im pomoże, jak nie ja?
+No chyba nie ty?
+
+// Quest 4 (Po co to wszystko na taką skalę?)
+Po co to wszystko na taką skalę?
+Czy wystarczy miejsca dla wszystkich?
+
+Czekaj, nie gadaj, że nie rozumiesz,
+jak działa ten świat...
+Nie wiesz, że jest nieskończony?
+
+Nieskończony?
+Uhm...
+Co masz na myśli?
+Skoro 1.9 jest najnowszą wersją,
+to musi być tylko 19 światów.
+
+Boziu... Ty naprawdę nie ogarniasz,
+jak działa ten świat.
+Podejdźmy do tablicy.
+Spróbuję ci to wyjaśnić.
+Co ty na to?
+
+// Quest 5 (Jaką jest twoja wersja?)
+Czekaj,
+nie widzieliśmy się czasem w ostatniej wersji gry?
+A może mi się tylko wydaje?
+
+Tak... to możliwe.
+Jestem z wersji 1.5.
+Byłeś tam?
+
+Tak! 
+To właśnie tam się pojawiłem,
+kiedy wrzucono mnie do tego świata!
+
+Wow!
+Ale jak...?
+Czekaj, w której wersji domu byłeś?
+Jest wersja, w której "ja" nie potrafi przestać się mazać,
+wersja, w której "ja" lubi się bawić,
+wersja, w której "ja" ma słabą pamięć i lubi zastraszać innych...
+Długo by wymieniać...
+Powiedz mi, co pamiętasz?
+
+Było mrocznie.
+Na ścianach były napisy,
+na przykład...
+"Pobawimy się?"
+
+Ah,
+szkoda...
+To "ja",
+która zastrasza innych i ma sklerozę.
+
+// Mita wants to tell you [No]
+Dzięki, ale wolę nie wiedzieć.
+Dam sobie radę bez tego.
+
+W porządku, twój wybór.
+
+// Mita wants to tell you [Yes].
+Jasne, dawaj.
+Mam tylko nadzieję, że nie będzie, jak na lekcjach
+i nie zasnę z nudów.
+
+Wiesz, zawsze możesz wyjść,
+albo zostać i posłuchać,
+jeśli cię to ciekawi.
+Gracz pobiera MiSide.
+Siedzi zadowolony i gra.
+W ten sposób stworzył nowy dom
+i nową Mite.
+To dwuwymiarowa reprezentacja.
+To, są wersje gry,
+pokazane jako linie.
+Domy ustawione są na liniach.
+Powiedzmy, że pobierasz wersję 1.14,
+więc w tej wersji rodzi się:
+nowe życie, Mita i jej dom.
+
+Niebiosa...
+
+Jeśli czegoś nie rozumiesz,
+pytaj śmiało,
+a postaram się wytłumaczyć.
+
+// He asks about the only circle
+Czemu tu jest pojedyncze kółko?
+
+Ta wersja została wydana tylko raz,
+nigdy jej nie powtórzono.
+To jedyna unikalna wersja gry.
+Tego typu wersje są specjalne
+i nie da się ich pominąć.
+Śpiąca Mita przesiaduje właśnie w niej.
+
+Śpiąca Mita?
+Bo inni przechodzą przez jej wersje
+i nie dają jej się wyspać?
+
+Nie, to nie tak.
+Możesz przejść tuż obok niej,
+a ona nawet się nie zorientuje.
+
+// He asks about the shaded circle
+Dlaczego to kółko jest zamalowane?
+
+Umm, to tutaj?
+To dzieło Ślicznej Mity.
+Ona to narysowała.
+Kłóciłyśmy się,
+jak najszybciej dostać się do wersji 1.11.
+
+A więc? Kto wygrał?
+
+Oczywiście, że JA!
+Spójrz, jesteśmy tu
+w wersji 1.15,
+indeks domu 809.
+Musimy dotrzeć do wersji 1.11,
+indeks domu 805.
+Więc, jej droga prowadziła tak.
+Ale próbowałyśmy ją skrócić,
+i śliczna Mita zasugerowała nową ścieżkę.
+Ale ja narysowałam najprostszą drogę.
+To przecież oczywiste!
+Patrz.
+Stąd możesz przejść prosto do wybranej wersji.
+Nawet jeśli wydaje nam się, że dom stoi nam na drodze,
+to tak nie jest!
+Wracając, twój pierścień działa w ten sam sposób.
+Dokąd zmierzasz?
+
+Do Rdzenia.
+
+Rdzenia?
+Hmm... Pomyślmy...
+Jeśli chcesz najkrótszą drogę,
+będziesz musiał przejść przez wersję 1.11.
+A dalej na pewno spotkasz naszą śpiącą królewnę.
+Wydaje mi się, że Mita, która cię tam wysłała,
+kroczyła tą samą ścieżką.
+A może po prostu nie ogarnęła, że zmierzasz inną trasą.
+A może po prostu jest genialna
+I znalazła jeszcze krótszą drogę!
+
+Chyba rozumiem.
+
+// He asks about the inscription
+A to?
+
+Aa.. To jest dla fajnej Mity.
+Dotrze tu za kilka godzin.
+Niech przestawi te pudła
+i ustawi kanapę.
+Bo mnie już tyłek boli!
+
+Emm...
+Może pomóc?
+
+Nie. To zadanie fajnej Mity.
+Jest twarda.
+
+// He asks about the drawings
+To tylko rysunek,
+czy może
+ma to głębsze znaczenie?
+
+Coś ty,
+to tylko bazgroły.

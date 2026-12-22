@@ -1,0 +1,233 @@
+// MitaKind
+L'anneau !
+
+// Answer 1 (Where have you been all this time?) - MitaKind
+Je cherchais un moyen de te conduire au Cœur
+sain et sauf, sans blessures.
+C'était notre plan depuis le début, non ?
+Et pour ça je devais éviter de croiser
+la Mita Folle, n'est-ce pas ?
+Après quoi j'ai dû passer mon temps à enquêter
+sur le fonctionnement de ce foutu monde, tu vois ?!
+// Player
+Hmm... je crois, oui.
+Mais pourquoi avoir programmé l'anneau
+pour me mener vers une version buggée
+avec tout un tas de dangers ?
+Je n'ai réussi à m'en échapper
+qu'en sautant dans le vide.
+// MitaKind
+Désolé, j'ai complètement oublié
+de te dire ce que tu devais faire...
+Mais c'était bien ça le plan !
+C'était prévu que tu sautes dans le vide.
+Et visiblement, tu t'en es sorti !
+Je suis fière de toi !
+Tout ça faisait partie du plan, tu comprends ?
+
+// Answer 2 (How did you get here?) - MitaKind
+Tu as dû endurer bien des choses,
+jusqu'à en oublier notre conversation...
+Moi, Mita, je peux voyager entre les versions
+et ce sans problème, tu te souviens ?
+// Player
+Mais toutes les Mita n'en sont pas capables.
+Je l'ai vu de mes propres yeux !
+Et c'est évident qu'elles en souffrent.
+// MitaKind
+Soit. Leurs versions sont dysfonctionnelles.
+Je t'avais prévenu qu'il y aurait des bugs.
+Bon sang...
+Tu sais bien qui est derrière tout ça,
+la Mita Folle.
+// Player
+Oui, je le sais bien...
+
+// Answer 3 (Who was this Mita just now?) - MitaKind
+C'est la Mita Laide.
+Elle est agressive et stupide.
+Impossible de lui faire entendre raison.
+Son monde tourne autour de la Mita Folle.
+// Player
+Oui, j'ai remarqué ça.
+// MitaKind
+Allez, on doit s'occuper du Cœur.
+
+// Answer 4 (How does the ring work?) - Player
+C'est à cause de l'anneau
+que j'ai dû autant endurer pour accéder au Cœur ?
+// MitaKind
+Oui.
+Si on avait pu assembler le portail,
+tu aurais alors pu être
+instantanément transporté ici.
+// Player
+Il existe un avantage à utiliser l'anneau ?
+// MitaKind
+Bien sûr !
+Il est facile à transporter.
+Il se souvient aussi des versions
+que tu as visitées par le passé.
+Comme ça tu peux y retourner plus tard.
+
+// Answer 5 (Why does Mad Mita need me?) - Player
+Pourquoi la Mita Folle a besoin de moi ?
+Elle joue à des jeux dangereux,
+mais elle me garde en vie...
+// MitaKind
+Mon hypothèse,
+c'est qu'elle cherche un joueur capable
+de l'accepter telle qu'elle est.
+Après tout, une Mita reste une Mita !
+Mais de toute évidence, ça n'arrivera jamais.
+C'est pour ça qu'elle se sert des cartouches :
+Comme ça, personne ne peut s'enfuir loin d'elle.
+En tout cas, c'est ce que je pense.
+Revenons aux choses importantes.
+
+// Answer 6 (Is this the core?) - Player
+Donc c'est ça ?
+C'est le Cœur ?
+// MitaKind
+C'est bien le Cœur.
+Comme je te l'ai déjà expliqué,
+les joueurs ne font pas partie de ce monde.
+Ils n'ont donc pas besoin de permissions spéciales pour y entrer.
+Enfin... c'est juste mon intuition.
+Mais je suis certaine d'une chose,
+c'est à l'intérieur de cette pièce
+que se trouve la solution à tous nos problèmes !
+[player], essaye d'y entrer.
+En effet, ça fonctionne...
+
+// MitaKind
+Attention, [player] !
+Elle te surveille.
+// Player
+C'est qui ça ?
+// MitaKind
+Je n'en suis pas sûr moi-même...
+// Player
+Super...
+
+// MitaKind
+Alors, ça avance ?
+Hé !
+// Player
+Je pense avoir trouvé !
+// MitaKind
+Super ! Bon travail !
+// Player
+Je dois indiquer la version.
+// MitaKind
+Oui, oui, alors sa version est...
+00.98
+// Player
+Bingo !
+Ok, et quel est l'index ?
+// MitaKind
+L'index ?
+// Player
+Il faut entrer un index.
+Laisse-moi deviner, tu ne le connais pas ?
+
+// MitaKind
+Maintenant que j'y pense, c’est logique :
+Chaque Mita dispose d'un index unique.
+On ne peut pas juste réinitialiser toute une version...
+ça serait le chaos !
+Pourquoi n'y ai-je pas pensé plus tôt ?..
+
+
+
+
+
+// Answer 1 (What's wrong?) - MitaKind
+Moi je vais très bien.
+Si on met de côté tous nos problèmes.
+Tout va bien, mais on a pas avancé d'un pouce...
+Je dois y réfléchir.
+On est au point mort...
+
+// Answer 2 (Is there a way to find it?) - MitaKind
+Je...
+pense que... c'est absurde !
+De la folie pure, ah ça oui !
+Ce serait comme chercher une puce !
+// Player
+Alors on fait quoi ?
+// MitaKind
+Je connais des endroits glitchés qui regorgent d'information,
+comme si les entrailles du monde étaient à l'air libre !
+Registres, registres, registres, données ?
+Et si c'était ça ?
+// Player
+Ah, tu as une idée ?
+// MitaKind
+Je connais un endroit !
+Attends-moi ici.
+// Player
+Tu vas où ?
+
+// Answer 3 (What if we attack Mad Mita?) - Player
+Comme tu disais, les Mitas
+sont remises à zéro à la mort.
+Et si on...
+// MitaKind
+Et si on tuait la Mita Folle, c'est ça ?
+Tu es sérieux ?
+Et tu comptes faire quoi contre une fille avec une tronçonneuse ?
+Et attends, son couteau n'est pas là que pour couper les carottes !
+Et j'ignore pourquoi mais elle a une force phénoménale !
+C'est un miracle qu'on soit encore en vie...
+Allez, on doit s'occuper du Cœur.
+
+// core console entry
+// Player
+Je dois confirmer l'accès,
+mais comment faire ?
+Mita, tu as une idée ?
+// MitaKind
+Il y a peut-être une indication quelque part ?
+Tu peux regarder ?
+
+// core console - nope programm - Player
+Ça ne doit pas être ça.
+Ça ne correspond pas non plus.
+Nope.
+Ce n'est pas ce dont j'ai besoin.
+Je dois trouver la réinitialisation de personnage.
+// core console - nope version - Player
+Ce n'est pas la bonne version.
+Oh, je me suis trompé.
+Ce n'est pas ça.
+Je dois corriger ça.
+// core console - nope index - Player
+Ça ne va pas.
+L'index n'est pas bon.
+Je dois réécrire l'index.
+Ça ne correspond pas.
+
+// Answer 4 (Little people - Chibi) - Player
+Tu sais, j'ai rencontré sur mon chemin
+de toutes petites personnes.
+Que sont-elles ?
+// MitaKind
+Les chibi ?
+Je ne sais pas comment l'expliquer.
+C'est un phénomène présent dans notre monde.
+Chaque Mita dispose d'une projection chibi d'elle-même.
+D'ailleurs les joueurs aussi en ont des fois...
+Tu savais que les Mita peuvent les invoquer ?
+// Player
+Comment ça ?
+// MitaKind
+Tiens, regarde !
+// Player
+Sacré tour...
+// MitaKind
+Mais quelque chose ne va pas avec mes chibi :
+La plupart d'entre elles naissent déjà mortes.
+Au moins... il y en a une qui semble aller bien.
+Ou pas.
+Elle ne fait que courir en rond.

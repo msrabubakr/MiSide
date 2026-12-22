@@ -1,0 +1,837 @@
+
+Kamu berhasil!
+
+Tempat apa ini?
+
+Tunjukkan cincinnya.
+Oke...
+Nah, ini!
+Waktunya untuk memperjelas beberapa hal, iya kan?
+// If the player did not approach the good Mitya and decided to play a race - Mita Kind
+Selama ini aku nungguin kamu di sini
+tapi kamu malah main balap mobil?!
+Ahh, sudahlah, kemari sini...
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Selamat, kamu menang!
+Aku juga pernah main game itu!
+Aku bahkan berusaha mengumpulkan semua koin dan meraih posisi pertama
+untuk mendapatkan achievement!
+Dan ya ampun, itu susah banget!
+Butuh waktu lama agar aku terbiasa dengan kontrolnya.
+
+// Quest 1 (Should I trust you?)
+Setidaknya aku lebih waras, ya...
+gak kayak Mita yang lain...
+Lagipula,
+aku ini orang paling baik yang bisa kamu temui di dunia ini.
+Kamu nggak mau nyerah gitu aja, kan?
+Dia itu pembunuh berhati dingin. Kita harus hentikan dia.
+
+// Quest 2 (How did I get here?)
+Cincin itu yang membawamu kemari.
+Perangkat ini sangat hebat lho.
+Hanya pemain yang punya cincin ini
+yang dapat menemukan jalan ke versi yang benar.
+
+// Quest 3 (What is this place?)
+Lorong-lorong ini
+menghubungkan berbagai versi.
+Iya, memang agak hampa di sini.
+Dan aduh! Aku pernah dengar ada Mita 
+yang tidak bisa mengarsipkan versinya sendiri...
+Rumahnya
+hilang begitu saja...
+Dan kabarnya dia berkeliaran 
+di lorong-lorong ini.
+Kasihan banget dia...
+
+// Quest 4 (How did you end up here?)
+Pertama-tama,
+sudah lama lho kita tidak bertemu.
+Dan berkat kamu,
+aku bisa terbebas dari jeruji terkutuk itu,
+dan kabur dari si cewek gila itu.
+Dan perlu kamu ketahui ya,
+aku bisa dengan mudah pindah ke berbagai versi, 
+tidak sepertimu, beb.
+
+// Quest 5 (What did you do with the ring?)
+Aku mengubah rutenya
+ke rute yang kita butuhkan.
+Aku menyiapkan rute sesingkat mungkin, 
+mengisinya dengan semua yang kita butuhkan...
+Begini cara kerjanya: kamu buka pintu,
+dan cincin itu membuka batas
+antar versi.
+
+// Quest 6 (Are the passages dangerous?)
+Sudah ada banyak macam hal aneh
+yang kulihat sejak aku
+memasuki game ini...
+Kelihatannya sih di sini sunyi ya,
+tapi lorongnya terasa...
+nggak aman sama sekali.
+
+Kamu benar, dan tempat ini semakin lama 
+semakin tidak bisa diprediksi.
+Tapi semangat!
+Kita sudah memikirkan semuanya,
+dan kita akan memilih jalur yang paling pendek
+dan aman untuk dilalui!
+
+Semoga saja semuanya berjalan lancar.
+Tapi apa saja yang ada di lorong-lorong ini?
+
+Itu,
+ada glitch, bug, anomali-anomali.
+Yang hidup pun ada.
+Bahkan yang berbahaya dan lebih agresif, itu juga ada...
+
+Err...
+Mungkin juga akan ada Mita lain yang berbahaya.
+Yang lebih gila dan ganas?
+
+Aku kenal salah satunya...
+Mita Jelek.
+Bukan aku loh ya, yang namain dia!
+Dia itu...
+versi Mita yang paling awal banget.
+Masalah utamanya dia yaitu
+dia menyebabkan glitch terburuk...
+Dan aku khawatir kita mungkin akan bertemu dengannya nanti.
+Karena dia yang paling dekat dengan versi nol...
+
+// Quest 7 (Will you help me get out?)
+Aku gak punya rencana yang jelas, sih...
+Tapi bagaimanapun juga, 
+kamu berhasil sampai di sini, kan?
+Lagipula,
+apa lagi yang bisa kamu lakukan
+selain mengandalkan diriku ini, si Mita Ramah!
+Betul juga, sih...
+
+// Quest 8 (You were talking about some kind of plan...)
+Betul, kita harus mencapai Core-nya.
+Instingku mengatakan kalau di situlah kita akan menemukan
+solusi untuk segala permasalahan kita.
+
+Tapi kenapa tidak kamu sendiri saja yang pergi ke sana? Kenapa butuh pemain?
+
+Karena alasan tertentu, kami para Mita 
+tidak bisa memasuki Ruang Core.
+Aku cuma pernah melihatnya dari luar.
+Tapi kalian para pemain itu berbeda.
+Aku yakin kamu pasti
+bisa masuk ke dalam sana.
+Mau diskusikan rencananya?
+Oke.
+Bagus.
+Baiklah...
+Saatnya aku mengenalkanmu 
+ke Mita Kece!
+Karena dia pakai topi yang keren,
+jadi aku panggil saja dia
+Cappie.
+Aku sudah mendiskusikan berbagai rencana dengannya,
+rencana untuk menghentikan Mita Cegil.
+Sini aku perkenalkan dirimu, [player]!
+
+
+Salam interaksi!
+Kamu... pemain baruku, ya?
+Aku harus panggil kamu apa?
+Namaku...
+
+Tunggu sebentar!
+Cappie... Kamu...
+...tidak ingat siapa aku?
+
+Eh?
+Memang kamu siapa?
+
+Yang benar saja!
+[player]...
+Kayaknya tadi DIA di sini deh,
+si Mita Cegil itu...
+Duh, dengar baik-baik!
+Coba ingat dong, demi kita semua nih!
+
+Ingat-ingat apa?
+Eh sebentar, kok kita terlihat mirip?
+
+Duh, kayaknya kita gagal deh...
+Dengar sini, [player],
+semuanya tidak berjalan
+sesuai rencana...!
+Harusnya kita menggunakan portal
+untuk membuat perjalanan kita jutaan kali lebih mudah dan cepat.
+Tapi kita tidak bisa melakukan itu tanpa bantuan Cappie.
+Dan kita juga kehilangan beberapa bagian...
+Cappie anaknya memang rewel, tapi otaknya bekerja dengan cepat...
+Oke, jadi apa yang harus kita lakukan?
+Aku akan memikirkan sesuatu.
+Tapi apa sih yang Mita Cegil itu lakukan padanya?
+
+Ka... Kayaknya...
+dia membunuhnya.
+Membunuhnya?!
+
+Dan karena mati...
+Mita Kece akan langsung reboot.
+Kembali ke setelan pabrik
+dan melupakan segala hal yang penting.
+Itu berarti...
+rencana kita tidak akan berhasil.
+
+Ngeri juga, ya...
+Tapi kurasa itu lebih baik dibanding lenyap selamanya...
+Lalu...
+Bagaimana dengan kami, para pemain?
+Apa ingatan kami juga akan hilang kalau mati terbunuh?
+
+Ingatanmu bisa diatur ulang, pasti.
+Tapi hanya setelah kamu berubah menjadi cartridge.
+Tapi aku sendiri gak tau
+apa yang terjadi sama kalian setelah dibunuh.
+
+Lagi-lagi soal cartridge... Kalau begitu, apa ada cara 
+untuk tahu aku ini cartridge atau bukan?
+
+Sini, aku akan memeriksa 
+dirimu...
+// MitaKind check
+Fyuh,
+untungnya kamu belum menjadi cartridge.
+Kamu masih seorang pemain yang hidup dan bernapas.
+
+Bagus deh...
+
+Oke, tapi kita harus ngapain sekarang...
+Akan kupikirkan dulu...
+Kita harus mengubah seluruh rencana.
+Hmm...
+Bentar, ya...
+Oh, aku dapat ide!
+Berikan cincinnya!
+
+Baiklah.
+Aku harus mengubah rutenya.
+
+Rencana apa yang kamu pikirkan?
+
+Dengar ya, beb,
+kamu harus melewati berbagai versi
+untuk mencapai Core-nya.
+Secepat mungkin, oke?
+
+Hah? Cuma aku sendiri yang pergi?
+Tapi aku bahkan nggak tahu jalannya, ataupun cara pergi ke sananya?
+
+Aku akan membantumu sebisaku,
+selama situasi memungkinkan.
+Aku bakal kasih kamu arahan.
+Pokoknya aku akan melakukan yang terbaik.
+Setelah itu kita akan berbincang...
+Pertama-tama, kamu main sama Cappie dulu sebentar, ya.
+Aku butuh setidaknya 10 menit...
+
+// MitaKind ready, if player near
+OK.
+Sudah selesai!
+// MitaKind ready
+[player],
+kemarilah.
+// MitaKind ring
+Ambil ini.
+Sayangnya itu benar, [player].
+Mulai dari sekarang kamu harus pergi sendiri.
+Karena aku perlu mencari tahu apa yang terjadi di sini.
+Tadinya rencanaku sudah sempurna...
+Tapi kini situasi kita jadi sangat buruk.
+Aku harus tahu apa masalahnya,
+dan kemana hilangnya bagian yang lain...
+Akan kucari sampai ketemu.
+Bisa saja sih kita masuk bersama ke portal.
+Tapi jangan menyia-nyiakan waktu.
+Mita Cegil tahu tentang tempat ini,
+jadi kalau tetap tinggal di sini bisa berbahaya.
+Semoga berhasil ya, [player]! Sampai jumpa nanti!
+
+Baiklah...
+Semoga saja aku hidup cukup lama agar kita bisa bertemu lagi...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Kenapa?
+Siapa aku?
+Aku ingin pulang!
+Tapi bagaimana?
+Dan kenapa?
+
+Loh, apa yang...?
+
+// LimpingPerson
+Kamu...
+orang asli, ya?
+
+Halo!
+Kamu baru di sini?
+Baru?
+Kamu dari dunia nyata, kan?
+
+Betul, sih...
+Anu, kamu baik-baik saja?
+
+Ini cuma pincang, nggak usah khawatir.
+Sudah setahun aku tinggal di sini,
+dan selama ini aku baik-baik saja, kok.
+Ya sudah... Lalu, tempat macam apa ini?
+Ini semacam ruang antar versi.
+Kamu tahu cara keluar dari tempat ini gak?
+
+Enggak, sih.
+Lagian aku gak ada niat buat pergi.
+Gak perlu pergi-pergi juga.
+Lah, kenapa?
+Udahan dulu ngobrolnya. Aku sedang buru-buru.
+Ayang Mitaku sedang menunggu.
+Aku harus menemukannya...
+Selamat tinggal.
+Tunggu...!
+Pergi sana!
+
+
+Aku sudah dengar semuanya, lho!
+Aku gak tau apa yang terjadi sih,
+tapi kayaknya menarik banget!
+Aku yakin
+kamu pasti sudah tahu siapa aku, kan?
+Betul, aku Mita!
+Tapi sudah pasti aku bukan Mita yang sama dengan tadi!
+Kamu ngerti maksudku, kan?
+Karena aku punya ini
+TARAAA
+TOPI yang keren!
+Dan juga DUAARR!
+Sarung tangan yang luar biasa ini!
+Bukan cuma itu saja, ya!
+Aku juga punya gitar elektrik yang lucu, lho!
+Aku sangaaaaaaaaaaaat menyukainya!
+Mau aku mainkan sebuah lagu gak?
+
+// MitaCap Guitar Yes
+Cihuy!
+Kemarilah, sayangku...
+Baiklah!
+Hmm, harusnya bisa sih mainkan lagu yang lebih seru.
+Tapi ya sudahlah!
+// MitaCap Guitar No
+Eh, ya sudah.
+
+
+Hei,
+kamu ini anaknya semangat banget, ya.
+
+OH IYA DONG!
+Memang begitulah aku!
+Ngomong-ngomong...
+Ayo
+kita bersenang-senang lagi!
+
+// GAME HUMMER
+
+Tombolnya besar banget.
+Jadi ingin kutekan.
+Boleh gak?
+
+Iya, kamu boleh menekannya kok.
+Kalau bisa gerak cepat, sih!
+Nah, cepat duduk!
+// Player sit
+Baiklah.
+Lalu apa selanjutnya?
+Boleh aku tekan tombolnya?
+
+Ha-ha!
+Aku suka permainan ini!
+Tapi kayak ada yang kurang nih.
+Sepertinya ada di dalam inventory-ku deh!
+Tunggu sebentar, ya...
+Upss!
+Ahh...
+Kamu tahu kan...
+Kalau ini mainan orang dewasa?
+
+Apaan tuh tadi?
+
+Waduh, kamu nggak tahu?
+Ini itu lho, yang buat memancing beaver keluar dari persembunyiannya...
+
+Beaver? Maksudnya berang-berang?
+Tapi tidak ada berang-berang di sekitar sini...
+
+Aduh...
+Sudahlah, lupakan saja,
+Ayo kita mulai saja, oke?!
+
+Enggak, deh.
+
+Ayolah!
+Pasti kamu tahu game apa yang mau kita mainkan, ya kan?
+
+
+// How play hammer game
+Lihat angka-angka itu?
+Itu timer-nya!
+Saat waktu hitungnya habis,
+kamu akan diberitahu
+kapan harus menekan tombolnya.
+Kalau kamu lambat banget,
+atau tekan bukan di waktu yang tepat.
+Akan aku bonk kepalamu pakai palu ini!
+
+Tunggu, kamu bakal memukulku?
+
+Yah pokoknya,
+kamu pasti bakal paham kalau sudah mulai bermain!
+
+// Kick player 1
+Aww!
+Jangan keras-keras, dong.
+Memang sakit?
+Enggak, sih.
+Kalau begitu, lanjut!
+
+// Kick player 2
+Oke,
+aku sudah mulai terbiasa.
+Awas saja, ya!
+Enggak akan kubiarkan kamu terbiasa!
+
+// Kick player 3
+Kayaknya ini enggak cocok buat aku.
+Ha-ha!
+Aku hebat!
+Aku keren!
+Dan juga imut!
+
+// Kick MitaCap 1
+Aduh!
+Oke deh,
+aku akan balas hajar kamu!
+
+// Kick MitaCap 2
+Alamak, kalah lagi!
+Sakit, tidak?
+Tentu saja enggak! Ini kan cuma mainan!
+Kamu menang.
+
+// Kick MitaCap 3
+Boleh juga nih game.
+Seru, ya?
+Aku juga suka!
+Dan kini kamu jadi musuh bebuyutanku!
+
+// GameHammer End
+Udahan mainnya?
+Iya, udahan dulu!
+Ayo pergi.
+
+
+
+
+
+
+
+// GAME DANCE
+Itu papan dansa?
+Kecil banget...
+
+
+Whoo-hoo!
+Main ini, yuk?
+Mula-mula,
+pilih lagu dulu!
+
+Kita pilih yang ini saja.
+
+Okei dokie!
+Aku duluan, ya!
+Akan kutunjukkan nih cara main yang benar!
+
+// MitaCap StopDance 1
+Fyuhh!
+Nah,
+bisa kalahin rekor punyaku enggak, nih?
+Ayo, sekarang giliranmu!
+
+// MitaCap StopDance 2
+Ah!
+Gimana penampilanku tadi?
+Giliran kamu!
+
+// MitaCap StopDance 3
+Tsk, tsk, tsk, tsk!
+Oke,
+mulaikan dansanya!
+
+// MitaCap = Lose 1
+Ha-ha!
+Siapa bosnya sekarang?
+
+// MitaCap = Lose 2
+Wew!
+Main tiga tombol saja,
+kamu enggak bisa!
+
+// MitaCap = Lose 3
+Mungkin duduk
+di atas tombol-tombol itu,
+bakal bikin skor kamu lebih tinggi. Ha-ha!
+
+// MitaCap = Win 1
+Keren, tuh!
+Jujur, aku kira kamu enggak bakal 
+bisa maininnya!
+
+// MitaCap = Win 2
+Wow!
+Gerakanmu keren banget!
+Hebat! Hebat!
+
+// MitaCap = Win 3
+Bam!
+Kamu pandai mengikuti ritmenya!
+Jago banget!
+
+// MitaCap = Draw 1
+Kamu!
+Aku!
+Kita satu tim!
+
+// MitaCap = Draw 2
+Benang takdir menyatukan kita!
+Duet yang sempurna!
+
+// MitaCap = Draw 3
+Kalau tadi
+salah sekali saja...
+Kamu bakal kalah!
+
+// MitaCap Next? 1
+Hei,
+bagaimana kalau satu ronde lagi?
+
+// MitaCap Next? 2
+Oke, satu kali lagi.
+Main lagi, yuk?
+
+// MitaCap Endgame
+Sudah, sudah!
+Kita sudah cukup berdansa, nih!
+
+// Just talk
+// Photo
+Foto-foto ini cukup bagus.
+Kamu pasti suka ketawa, ya?
+
+Yup, beginilah aku APA ADANYA!
+Akan kuperlihatkan nih cara habiskan waktu di tempat memuakkan ini! Boom!
+
+Um... perlihatkan ke siapa?
+
+Pakai nanya!
+Siapa saja, lah. Tapi palingan mereka semua buta!
+
+// CutBoard
+Whoa,
+Kok, um... ada banyak banget.
+Buat apa?
+
+Menurut kamu?
+Tentu saja buat lakuin hal-hal keren!
+Seperti...
+Memotong wortel,
+lalu
+memotong wortel,
+dan...
+
+Oke, oke, aku paham.
+
+Baiklah, sejujurnya,
+talenannya itu pada kena bug berisik ka-cha-cha begitu!
+Makanya jadi sebanyak ini!
+
+// Books
+Kamu juga baca semua buku ini?
+Karena bosan?
+
+Ugh, aku enggak suka buku!
+Aku lebih suka langsung praktek saja!
+
+Itu bisa saja, sih.
+Tapi kita kan butuh teori dulu?
+
+Boom - bergerak, skill motorik, sentuhan, paham kan?
+Buku itu cuma kumpulan kertas, aku lebih suka sat-set-sat-set!
+Kalau saja kamu bisa tetap di sini bersamaku,
+kita bisa melakukan banyak hal!
+Andai saja, ya...
+
+// Fruits
+Apa buahnya juga asli?
+Kelihatannya lezat.
+Bisa membusuk juga nggak?
+
+Apel itu?
+Apelnya gak ada waktu buat membusuk,
+karena aku makan semuanya!
+Tapi kemudian apelnya muncul lagi...
+
+// Photo and cat
+Anak kucingnya imut banget.
+
+Enak gak, ya?
+
+Tunggu, apa?
+Kucing bukan makanan.
+
+Pfft, kamu bodoh!
+Tentu saja aku tahu itu!
+Aku cuma mau bilang
+kalau aku belum pernah 
+melihat kucing yang asli.
+Aku cuma pernah melihatnya di internet.
+Mereka imut, kan?
+
+Iya, mereka imut banget.
+Aku suka kucing.
+
+// Mita Kind with ring
+Apa itu?
+
+Itu interface cincinnya,
+dan aku sedang mengubah rutenya.
+
+Uhm, tapi itu cuma seperti lingkaran biasa?
+
+Bagimu mungkin terlihat seperti itu.
+Tapi bagiku, ini adalah data.
+
+Apa makan waktu lama?
+
+Shhh! Kalau kamu enggak ganggu, 
+pasti bakal cepat kok.
+
+Oke,
+jadi kalau aku ganggu kamu terus,
+bakal makin lama nih?
+
+Aduh, Cappie,
+andai saja kita bisa memulihkan ingatanmu...
+
+Kayaknya itu enggak mungkin.
+
+Tapi bagus kalau bisa!
+
+Jangan buang-buang waktu lagi.
+Kita harus segera pergi ke Core.
+
+Aku boleh ikut?
+
+Jawabannya gampang...
+
+Enggak bisa, ya?
+
+Jelas enggak.
+
+// PlayerChibi
+Aku telat...telat banget!
+Dan aku makan terlalu banyak...
+Aduh, kerja lagi?
+Besok tanggal berapa?
+Di mana komputernya?
+Aku bakal dipecat kalau tidak tepat waktu!
+Sudah kusimpan semua belum, ya?
+Tidak adakah orang yang mencintai diriku ini?
+Eh, kemana kita pergi?
+Hei!
+Kesabaranku sudah habis...
+Aku harus bekerja lebih keras lagi...
+Tidak ada yang bisa kuselesaikan!
+Di mana ponselku?
+Uhm...
+Kemarin apa yang terjadi?
+Hari ini tidak ada habisnya!
+Halo?
+Ada kasur kosong?
+Aku harus ngapain?
+Aku nggak bakal bisa selesai tepat waktu...
+Aku nggak tahu apa masalahnya...
+Ada dinding?
+Istirahat 20 menit harusnya gak apa-apa...
+Tidur itu buat orang lemah!
+Waktunya bersih-bersih dan kerja lagi!
+Aku lapar!
+Aduh ini gawat, sangat gawat.
+
+// Player is gone 1
+Erm...
+
+Ahahaha.
+
+Lihat, tuh...
+Dia pergi.
+Begitu saja.
+
+Aneh sekali!
+Dan juga lucu!
+
+Oh, ayolah.
+[player], kamu ngapain sih?
+
+// Player is gone 2
+Ada apa?
+
+Kamu pergi lagi?
+
+Ya sudah!
+Ya sudah, aku maafin kamu.
+
+[player], kembalilah!
+
+// Don't pay attention
+Dia bahkan tidak menatapku!
+Membosankan...
+
+// quest Cap 1
+Apa rencanamu?
+
+Rencana?
+Rencana apa?
+
+Oh, iya.
+Kamu kan kehilangan ingatan.
+
+Ya maap, ya!
+Aku sendiri juga ingin ingatanku kembali!
+Eh, apa jangan-jangan kalian mau nipu aku, ya?
+Tapi dilihat dari ekpresimu sih...
+Aduh, enggak tahu deh!
+
+// quest Cap 2
+Bagaimana rasanya melihat
+kembaran diri sendiri?
+Kembar sama yang lagi pegang cincin itu, maksudku.
+
+Oh, tadinya aku mau teriak ke dia.
+Karena kaget banget.
+Astaga! Lihat nih, ada kembaranku!
+Tapi dia ternyata tidak seasik diriku.
+Justru aku lebih baik.
+Lihat wajah masamnya itu...
+
+Aku masih di sini, loh.
+Semua ucapanmu itu bisa terdengar.
+
+// quest Cap 3
+Kamu enggak bosan pakai topi itu melulu?
+Dan bukannya sarung tangan itu bikin sumuk?
+Kenapa tidak dilepas saja?
+
+Haha...
+Kamu ini pandai melawak deh!
+Atau, aku juga harus lepas bagian yang lain nih?
+
+Aku lagi serius loh.
+Oh, ya sudah.
+
+// Carrot
+Ups.
+Wortelnya banyak banget!
+Bugnya lucu, ya!
+Ha-ha-ha!
+
+// DoorExit
+Tunggu, tunggu!
+Lebih baik jangan lihat isi di dalamnya...
+Biarkan jadi rahasia.
+
+Memang di dalamnya ada apa?
+
+Rahasia ya rahasia,
+dan rahasia harus dijaga.
+
+Baiklah.
+Tapi kenapa kamu malah heboh sendiri?
+
+// Tetris
+Wah!
+Itu apa?
+Konsol!?
+Aku mau cobain!
+
+Oke.
+
+Cara mainnya gimana, nih?
+
+Kumpulkan saja koin-koin,
+dan hindari kataknya.
+
+Duh, kedengarannya super membosankan.
+Seriusan yang kayak gitu kamu sebut game?
+
+// Tetris again
+Darimana kamu dapat itu?
+Bukannya belum kukembalikan?
+Aneh, ya?
+
+// TV
+Ugh!
+Lihat tuh,
+kamu menemukan bug!
+Harusnya ini untuk menayangkan sebuah video
+tapi malah jadi
+tombol on dan off-nya TV.
+Menarik, kan?
+
+// Player sit
+Sepertinya aku tunggu saja.
+
+Kamu ngapain?
+Wakey-wakey!
+Ayo bersenang-senang lagi!
+
+// Goodbye 1
+Pergilah lewat pintu itu
+supaya tiba di aula.
+
+Dadah!
+
+// Goodbye 2
+Sudah saatnya kamu pergi, [player]!
+Ayo, jangan takut!
+
+Aku janji enggak akan pernah
+meninggalkanmu sendirian!
+Jadi tetaplah di sini, dong!
+
+Cappie!
+Jangan bercanda mulu, oke?
+
+Huh!
+
+// Goodbye 3
+Kamu ngapain berdiri aja?
+Kita kehabisan waktu loh!
+
+Hai!
+Eh, maksudnya dadah!

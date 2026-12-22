@@ -1,0 +1,246 @@
+
+Počkaj, vydrž!
+Nie tak nahlas...
+Ísť ďalej je nebezpečné.
+Mimochodom...
+ako si sa sem dostal?
+
+hm...
+Prsteň otvára správne dvere.
+Úprimne neviem, ako to funguje.
+
+Prsteň?
+
+Čo sa deje s týmto miestom?
+Je super tma.
+
+Poviem ti to neskôr.
+Zatiaľ choď k východu.
+Zoznám sa so mnou v arkádovom automate.
+
+
+
+Poponáhľaj sa, nemeškaj!
+
+
+// After mini-game
+Takže, pochopil si zmysel hry?
+
+Že som z mäsa a kostí a ty máš v sebe figuríny?
+
+Och!
+Znie to strašidelne, keď to povieš takto.
+Ale, to je podstata toho.
+
+Dobre, ale prečo potrebujem tieto informácie?
+
+Myslím, že som ti hovorila, že ešte ďalej
+to bolo nebezpečné, len pre "lols"?
+Natrafíš na... tie figuríny...
+Tie odriekané, tie „chybné“.
+Sú agresívné! Naozaj chceš ísť ďalej?
+
+Čo iné mi ostáva?
+Proste pôjdem
+všade tam, kde sa otvoria dvere.
+
+Si blázon!
+Potom sa im neotoč chrbtom.
+A nespúšťaj ich z očí!
+Hanbia sa, keď sa na nich pozeráš,
+tak plaché, že mrznú.
+Maj to na pamäti!
+
+
+
+
+
+
+
+// Quest 1 (Prečo sú tu aj iné Mity?)
+Práve dostali svoj skin.
+A teraz potrebujú čas
+získať trochu viac sebavedomenia.
+Potom musím viesť každého jedného
+do vlastných domovov.
+
+// Quest 2 (Prečo je dole tma?)
+My Mity sme sa „narodili“ v tme,
+takže tam musíme chvíľu zostať.
+Predstav si
+bolesť prechodu z tmy priamo do svetla...
+
+// Quest 3 (Čo tu robíš?)
+Stále tomu nerozumieš?
+Pomáham novým Mitám usadiť sa!
+Kto im pomôže, ak nie ja?
+Ty?
+
+// Quest 4 (Prečo potrebujeme tento dopravník?)
+Na čo je tento dopravný pás?
+Je tam dosť miesta pre všetkých?
+
+Počkaj, nehovor mi, že nevieš
+pochopiť ako funguje svet...
+A že je to nekonečné?
+
+Nekonečné?
+Uhm...
+Čo tým myslíš?
+Ak je 1.9 najnovšia verzia,
+potom je len 19 svetov.
+
+Preboha, ty naozaj nevieš
+pochopiť, ako tento svet vôbec funguje.
+Pozri, použijem túto tabuľu
+aby som to všetko vysvetlila.
+Chceš o tom počuť?
+
+// Quest 5 (Aká je tvoja verzia?)
+Mýlim sa alebo
+som ťa stretol v najnovšej verzii?
+Alebo je to možno len moja predstavivosť.
+
+No je to celkom možné.
+Som z verzie 1.5.
+Bol si na nej?
+
+Áno.
+Tam som prišiel
+keď som bol uvrhnutý do tohto sveta!
+
+Wow!
+Ale ako...?
+Ale aký je index domu, v ktorom si bol?
+Existuje „ja“, ktoré jednoducho nemôže prestať kňučať,
+„ja“, ktoré miluje jazdu na koni,
+„ja“ so zlou pamäťou a ktoré rád šikanuje ostatných...
+Je to dlhý zoznam...
+Povedz mi, čo si pamätáš.
+
+Bola tma.
+A boli tam spisy!
+Ako...
+"Hraj so mnou."
+
+ach,
+aký trapas...
+To je 'ja'
+kto šikanuje a zabúda na veci.
+
+// Mita wants to tell you [No]
+Ďakujem ale neďakujem.
+Urobím to dobre bez toho, aby som vedel viac.
+
+Dobre, prispôsob sa.
+
+// Mita wants to tell you [Yes].
+Jasné, pokračuj.
+Len dúfam, že to nebude ako na strednej škole
+kde som vždy od nudy zaspal.
+
+Kedykoľvek môžeš odísť,
+alebo zostaň a počúvaj
+ak máš záujem.
+Hráč si stiahne MiSide do svojho mobilného telefónu
+a hrajú koľko chcú.
+Tam si vytvorí nový domov
+a novú Mitu.
+Toto je 2D zobrazenie.
+Toto sú verzie,
+zobrazené ako čiary.
+Domy sú umiestnené na týchto líniách.
+Povedzme, že si stiahneš verziu 1.14,
+čo znamená, že na tejto verzii bol vytvorený nový život,
+nová Mita a nový dom.
+
+Nebesá...
+
+Môžeš sa opýtať na podrobnosti
+na tomto výkrese,
+a pokúsim sa to vysvetliť.
+
+// He asks about the only circle
+Prečo je tam jeden kruh?
+
+Táto verzia bola spustená iba raz,
+a už nikdy nebola distribuovaná.
+Je to preto, že ide o skutočne unikátnu verziu.
+Tiež ďalšia jedinečná vec na tejto verzii
+je, že okolo nej nie sú žiadne cesty.
+Ospalá Mita sa nachádza v tejto verzii 1.1.
+
+Ospalá Mita?
+Pretože nikdy nezaspí
+s každým, kto prejde jej verziou?
+
+Nie, to nie je ono.
+Mohla som ľahko prejsť okolo jej dverí,
+bez toho, aby som sa čo i len pozrela.
+
+// He asks about the shaded circle
+Prečo je tento kruh zatienený?
+
+Uhm, ten je tu
+kvôli Peknej Mite.
+Nakreslila to.
+Hádali sme sa
+kto by mohol dosiahnuť verziu 1.11 najrýchlejšie.
+
+Takže, kto vyhral?
+
+JA, samozrejme!
+Pozri, sme tu
+vo verzii 1.15,
+index domu 809.
+Potrebujeme dosiahnuť verziu 1.11,
+index domu 805.
+Takže jej cesta začala takto.
+Snažili sme sa vymyslieť kratšiu trasu,
+tak Pekná Mita navrhla túto cestu.
+A potom som nakreslila tú najjednoduchšiu, tu.
+Pozri, to je jasné!
+Stačí sa pozrieť sem.
+Odtiaľ sa môžeš dostať priamo k potrebnej verzii.
+Aj keď sa môže zdať, že tento dom stojí v ceste,
+že ti blokuje cestu...
+Každopádne, tvoj prsteň funguje na rovnakých princípoch.
+kam smeruješ?
+
+Do Jadra.
+
+Do Jadra?
+zaujímavé...
+Ak ťa poslali najkratšou cestou,
+prejdeš aj verziou 1.11.
+Potom sa určite stretneš s Ospalou Mitou.
+Myslím, že Mita, ktorá ťa poslala,
+prišla na rovnakú cestu.
+Alebo si to možno neuvedomila a ty navštíviš nejakú inú verziu.
+Alebo možno je génius
+a vymyslela ešte kratšiu trasu!
+
+Myslím, že by som mohol tomu rozumieť.
+
+// He asks about the inscription
+O čo tu ide?
+
+To je pre Tvrdú Mitu.
+Bude tu o pár hodín.
+Presunie tie krabice
+a umiestni sem pohovku.
+Pretože ma bolí zadok!
+
+Emm...
+Možno by som mohol pomôcť?
+
+Nie, to je práca Tvrdej Mity.
+Má na to silu.
+
+// He asks about the drawings
+Je to len kresba,
+alebo
+znamená to niečo?
+
+Áno,
+je to len čmáranica.

@@ -1,0 +1,150 @@
+// Player
+Mita ?
+// MitaKind
+Comment es-tu arrivé ici ?
+// Player
+Tu es Mita, n'est-ce pas ?
+Mais tu as l'air différente...
+// MitaKind
+C'est ça.
+Écoute.
+Je ne suis pas la Mita que tu connais.
+Sois prudent, elle prépare de
+très mauvaises choses pour toi.
+// Player
+Quel genre de choses ?
+// MitaKind
+Le temps presse !
+Si ça marche, je t'expliquerai tout...
+Trouve la clé près du canapé.
+// Player
+Mais...
+// MitaKind
+Tu poseras des questions plus tard !
+Donne-moi la clé.
+Prends cet anneau.
+Hein ? // Player
+Tu veux sortir d'ici, non ? // MitaKind
+Euh, oui...
+Alors mets-le. // MitaKind
+C'est un artefact bien utile. // MitaKind
+Je pense que tu en auras besoin très bientôt. // MitaKind
+// Player
+D'accord.
+Au fait, je suis...
+[player] // [not]
+// MitaKind
+C'est compris,
+[player] // [not]
+Et je suis... Mita. // MitaKind
+
+
+
+
+
+
+
+
+// MitaKind quest 1 - MitaKind
+Regarde :
+la console, prends-la.
+// Player
+C'est une vidéo ?
+Qui est avec elle ?
+// MitaKind
+Ce n'est pas une vidéo,
+c'est un autre joueur.
+Elle se sert de lui.
+Sache que, toi aussi
+tu risques de devenir une cartouche...
+// Player
+Je dois partir d'ici au plus vite.
+Et toi aussi.
+// MitaKind
+Oui, bien entendu.
+// Player
+Tu disais donc,
+qu'elle se sert du joueur.
+Et si je retire la cartouche de la console ?
+// MitaKind
+Je pense que ça pourrait conduire
+à d'irréparables dégâts pour la cartouche.
+Ce qui voudrait dire... // Player
+que le joueur va mourir. // MitaKind
+// Player
+... // [not]
+Et si on éteint juste la console ? // Player
+// MitaKind
+Je pense que ça pourrait marcher.
+Ça vaut le coup d'essayer. Il y a un bouton rouge !
+Tu le vois ?
+Je l'ai. // Player
+Appuie dessus. // MitaKind
+
+// MitaKind quest 2 - MitaKind
+Je dois rester ici.
+J'ai des questions à lui poser,
+je dois en apprendre plus sur elle.
+Même si je doute qu'elle veuille bien discuter.
+
+// MitaKind quest 3 - MitaKind
+Pour tout de dire, on est dans ma version.
+Je tenais compagnie à un joueur...
+Quelque chose a soudainement changé dans mon monde,
+et c'est là qu'elle est arrivée...
+Elle a changé le joueur en cartouche,
+et m'a enfermée ici.
+// Player
+Elle l'a changé en cartouche ?
+Elle peut faire ça ?!
+Pour quoi faire ?
+Qu'est-ce qu'elle fait avec ces joueurs ?!
+// MitaKind
+Elle est a perdu la tête, c'est évident.
+Elle trouve ça drôle, et ça l'amuse, bon sang !
+Les joueurs deviennent des cartouches.
+Certains ne comprennent pas ce qui leur arrive...
+Et d'autres s'en rendent compte, mais ne résistent pas.
+Je n'aime pas ça du tout. // Player
+Tu dois nous aider ! // MitaKind
+Moi ? Mais comment ? // Player
+J'ai besoin d'un joueur comme toi ! // MitaKind
+Tu nous aides, et moi j'essayerai de t'aider en retour !
+C'est peut-être notre seule chance...
+L'anneau te guidera vers la bonne version.
+On se retrouvera là-bas.
+
+// MKind quest 4 - Player
+J'ai du mal à réaliser
+ce que j'ai vu là-haut...
+Cette Mita...
+Elle veut me tuer ?
+// MitaKind
+Te tuer ?
+Elle a prévu bien pire que ça...
+alors tu ferais mieux de te dépêcher.
+
+// Hide!
+Oh non ! Cache-toi !
+Hein ? // Player
+Dépêche-toi ! Elle arrive ! // MitaKind
+Fais confiance à l'anneau : il te guidera en lieu sûr !
+
+// MitaKiller
+Et bien, ne vas-tu pas me dire où il est ?
+// MitaKind
+Pourquoi je ferais ça ?
+Tu ne comptes pas le tuer, quand même ?
+// MitaKiller
+Donc tu ne vas rien me dire.
+Ce n'est pas grave, j'aime savoir qu'il se cache.
+Je sais qu'il est ici.
+// MitaKind
+Pourquoi es-tu aussi agressive ?
+Tu ne dis rien de ce qu'il se passe !
+Et de toute façon...
+Tu en fais quoi de ces joueurs ?
+Ce ne sont pas des jouets !
+C'est quoi ton problème ?
+// MitaKiller
+Oh, tais-toi, marionnette !

@@ -1,0 +1,9 @@
+// Player start
+Гдѣ я?
+Знакомое мѣсто.
+Я въ этой игрѣ?
+// Player try open the door
+Закрыто?
+// Player in dark
+Здѣсь темно.
+Я ничего не вижу. 

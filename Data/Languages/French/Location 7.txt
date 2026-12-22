@@ -1,0 +1,19 @@
+// Track names
+Cracker
+Bubble
+Balon
+// Quest none
+Rien
+// Quest "Meeting Kind Mita"
+Est-ce que je peux te faire confiance ?
+Comment je suis arrivé ici ?
+Quel est cet endroit ?
+Comment es-tu arrivée ici ?
+Qu'est-ce que tu as fait à l'anneau ?
+Est-ce que ces passages sont dangereux ?
+Tu vas m'aider à quitter cet endroit ?
+Tu parlais d'une sorte de plan...
+// Quest MitaCap
+Tu te souviens de quelque chose ?
+Tu penses quoi de la Mita avec l'anneau ?
+Tu portes toujours cette casquette ?

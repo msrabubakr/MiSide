@@ -1,0 +1,92 @@
+
+Mila! Nie! Si šialená!
+
+Ha-ha! ČO JE TOTO?
+Je to nový výraz, ktorý vidím?
+Pokračuj, uvidím viac!
+Pozerať sa na tú istú starú tvár je tak nudné!
+
+// Mita arena "Hello"
+Ako sa máš, môj neposedný malý tulák?
+Stále beháš? Ešte nemáš dosť?
+
+Čo si urobila Mile?
+
+Aha, takže ešte nie si unavený!
+Perfektné! Poďme hrať ďalšiu hru!
+
+Ty...
+
+Začnime to malým testom!
+Poďme otestovať tvoju koordináciu!
+Tvoja schopnosť konať!
+Čo ak je s tebou niečo!?
+Čo ak si ani ten SKIN nezaslúžiš
+si taký hrdý na to, že nosíš!?
+
+// Show knifes
+Pozri sa...
+Ktorá ti padne do oka?
+Tá pravá?
+Alebo
+ľavá?
+
+// Throw knifes
+Oh, vážne?
+Záleží vôbec na tom?
+Len som sa s tebou bavila!
+Bodné rany sú staré správy.
+No čo už!
+Mám naplánované oveľa lepšie hry,
+ako...
+// Show recorder
+Pozri si toto!
+Potrebujeme hudbu!
+Čo si myslíš o tejto melódii?
+Rozprúdi mi to krv!
+Ja začnem
+s pravidlami!
+// Show rules
+Zatiaľ čo melódia hrá,
+môžeš sa hýbať.
+Ale keď hudba prestane,
+NEHÝB SA!
+Alebo si mŕtvy!
+Je to jednoduché: dostať sa na koniec.
+Ak to stihneš
+Budeme pokračovať!
+Stále tu stojíš, však?
+Bež, miláčik, bež!
+
+// Ready recorder
+Oh!
+Pozri sa na seba! Tak poslušný!
+Dokonalý malý exemplár.
+Chcem ťa pre seba!
+To bolo až príliš jednoduché, však?
+
+Pusti ma!
+
+Nenechaj sa príliš pohodlne!
+Máme veľa ďalších hier, ktoré môžeme hrať!
+Tu je ďalšia:
+Idem zavrieť oči...
+A keď ich otvorím,
+radšej sa skry!
+rozumieš?
+Ak ťa uvidím, potrestám ťa!
+Dobre! Začnime!
+
+Toto je nezmysel...
+
+// Ready hide
+Podarilo sa ti to!
+Ide ti to skvele – začína to byť vzrušujúce!
+Teraz to však bude ťažšie.
+VEĽMI ťažšie.
+Skry sa, utekaj, toč sa -
+
+Gah, sakra do pekla!
+
+// Player falls
+Myslím, že som ušiel...

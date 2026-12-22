@@ -1,0 +1,14 @@
+// Quest none
+No es nada
+// Quest "First"
+¿Dónde has estado?
+¿Cómo llegaste aquí?
+¿Quién era esa Mita?
+¿Cómo funciona el anillo?
+¿Para qué me necesita la Mita Loca?
+¿Ese es el núcleo?
+// Quest "Second"
+¿Qué te ocurre?
+¿Hay alguna manera de reconocerla?
+¿Y si atacamos a la Mita Loca?
+Minipersonas

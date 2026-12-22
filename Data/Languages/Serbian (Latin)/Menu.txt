@@ -1,0 +1,165 @@
+Nova igra
+Nastavi
+Glavni meni
+Napusti
+Podešavanja
+Dostignuća
+Krediti
+Nazad
+Učitaj
+Jezik
+Učitavanje...
+Grafika
+Zvuk
+Tastatura i miš
+Kontroler
+Rezolucija
+Mod prozorčića
+Grafički efekti
+Efekti boje
+Fine senke
+Zamagljenje
+Odsjaj
+Anti-aliasing
+Senke
+Kvalitet prikaza sveta
+Programiranje
+Animacija
+Zvučni efekti
+Muzika
+Čestice
+Teksture
+3D modeli (98%)
+Skripta
+Reset
+Napred
+Nazad
+Levo
+Desno
+Interakcije
+Osetljivost miša
+Napuštanje igre?
+Da
+Ne
+Nazad na glavni meni
+Glatko okretanje
+Podešavanja igre
+Stil senki
+Odeća
+Interfejs
+3D modeli (2%)
+Jačina glasova
+Pauza
+Meni
+Čestitke! Završili ste igru!
+Vaše vreme:
+Prevod
+Svetlost
+Vertikalno sinhronizovanje
+Sačuvano
+Karakteri
+Karakteri - Mite
+Karakteri - Kasete
+Kasete
+Mite
+Počni ispočetka
+Da li ste sigurni da želite da obrišete podatke i počnete ispočetka?
+Kompajliranje šejdera, procenjeno vreme čekanja: 2 sata.
+Kompajliranje 2 sata?! To je suludo! Preskočićemo to za tebe!
+Kreiranje realističnog trasiranja senki—potrebno 10 minuta.
+Samo se šalimo, ne koristimo te fensi stvari ovde.
+Hm...
+Oh, spremni smo!
+Ljuljanje pri hodanju
+Prikaži hintove
+Glas igrača
+Discord
+Profil karaktera dodat
+Ugao kamere
+Glas
+Ugašeno
+Ruka dorijuje vrata
+Animacije
+Uključi glas igrača
+Mita
+Kratkokosa Mita
+Ljubazna Mita
+Mita sa kapom
+Mala Mita
+Pospana Mita
+2D Mita
+Mila
+Jeziva Mita
+Mita iz Jezgra
+Mita bez lica
+Mini Mita
+Mita lutka
+
+
+
+// Name load location
+U igri sam?
+Konačno zajedno
+Stvari postaju čudne
+Podrum
+Izvan sveta	
+Ukrug
+Mini Mita
+Lutke i zaboravljene zagonetke
+Ona samo želi da spava
+Vizuelni roman
+Čitanje knjiga, uništavanje gličeva
+Beži i sakrij se!
+Stara verzija
+Budi iskren
+Restart
+Kapica
+Mita duh
+Pravi svet
+Napusti jezgro!
+Igrač 1
+Igrač 2
+Igrač 3
+Igrač 4
+Igrač 5
+Igrač 6
+Igrač 7
+Igrač 8
+Igrač 9
+Igrač 10
+
+Mirni mod
+Ovaj mod je još uvek u izradi! Toliko je skup da ga developeri još nisu završili. Ali ne brini—rekli su da će doći u velikom apdejtu koji uskoro dolazi. I vidi ti to, već si ispred drugih otključavanjem pristupa! Sada samo treba da čekamo...
+Dakle, šta je Mirni mod? To je tvoja prilika da se ponovo povežeš sa Mitom na skroz drugačiji način! Ona će biti presrećna što će provoditi vreme sa tobom, od jutra do sutra, u svetu punom zabave i iznenađenja. Očekuj iskrene razgovore jedan-na-jedan, deljenje kolačića, igranje igara, i mnoštvo drugih zabavnih stvari zajedno.
+
+
+Cenzuriši krv
+Posebna zahvalnost:
+Ikona dostignuća: Iceсloud
+Fotograf: Nineko Hori
+Prevodilac
+Prevodi tekst igre na drugi jezik.
+Izdavački partner
+Marketing igre
+Tester
+Igrao i pronašao sve vrste bagova.
+Ovaj prevod su napravili entuzijasti iz fan zajednice i dodat je u igru na njihov zahtev.
+Upozorenje! Ova igra sadrži jumpscare-ove, iznenadne oštre zvuke i povremeno treperenje ekrana. Igračima koji pate od fotosenzitivne epilepsije, srčanih oboljenja ili sličnih zdravstvenih problema savetuje se da ne igraju.
+Mirni Mod Sada Dostupan!
+
+Foto Mod
+Foto Mod: Ukinuta restrikcija na pomeranje kamere. Možete da istražite mesta koja su obično nedostižna.
+Napusti Foto Mod
+Sakrij interfejs
+Zadrži za pomeranje kamere
+Brzo kretanje
+Glatko kretanje
+Brzina
+Efekti
+Upravljaj vremenom u igri
+Svetlost
+Kontrast
+Vinjeta
+Napravi sliku ekrana!
+Pristupi fascikli za slike ekrana
+Ugao kamere

@@ -1,0 +1,246 @@
+// MitaShorthairs
+Počkej, počkej!
+Ztiš se...
+Pokračovat dál není bezpečný.
+Mimochodem...
+Jak ses sem dostal?
+// Player
+No...
+Prsten mi otevírá dveře, které potřebuji.
+Upřímně nevím, jak to funguje.
+// MitaShorthairs
+Prsten?
+// Player
+Co se tady děje?
+Je tu strašná tma.
+// MitaShorthairs
+Řeknu ti to později.
+Teď jdi k východu.
+Sejdeme se u herního automatu.
+
+
+// MitaShorthairs
+Pospěš si, ať nepřijdeš pozdě!
+
+
+// After mini-game
+Chápeš smysl té hry?
+// Player
+Že já jsem z masa a kostí a ty jsi figurína?
+// MitaShorthairs
+Páni!
+To zní strašlivě
+Ale obávám se, že máš pravdu.
+// Player
+Chápu smysl, ale k čemu mi to je?
+// MitaShorthairs
+Říkala jsem ti snad, že jít dál
+Je nebezpečné jen tak pro legraci?
+Narazíš na... figuríny...
+Zapomenuté a "vadné".
+Jsou velmi agresivní, fakt to chceš riskovat?
+// Player
+Co mám teda dělat?
+Kde se otevřou dveře,
+Tam se vydám.
+// MitaShorthairs
+No to se teda vydáš!
+Hlavně se k nim neotáčej zády.
+A nespouštěj z nich oči!
+Když se na ně podíváš, začnou se stydět tak moc,
+Že úplně ztuhnou.
+Snad ti to pomůže!
+
+
+
+
+
+
+
+// Quest 1 (Why are there other Mitas down there?)
+Jsou čerstvě vyrobené.
+Potřebují čas
+Aby získali sebeuvědomění
+Pak každou z nich zavedu
+Do jejich domova.
+
+// Quest 2 (Why is it so dark downstairs?)
+My Mity jsme "stvořeny" ve tmě,
+Takže v ní musíme strávit nějakou dobu.
+Dokážeš si představit,
+Jak bolestivé je přejít do světla z úplné temnoty?
+
+// Quest 3 (What are you doing here?)
+Ty to ještě nechápeš?
+Pomáhám Mitám se usadit!
+Kdo jiný jim tady pomůže, když ne já?
+Ty?
+
+// Quest 4 (Why do we need this conveyor?)
+K čemu je tahle výrobní linka?
+Je tam pro všechny dost místa?
+// MitaShorthairs
+Počkej, neříkej mi,
+Že nechápeš, jak funguje náš svět?
+A to, že je nekonečný?
+
+Nekonečný?
+Hmm...
+Jak to myslíš?
+Pokud je nejnovější verze 1.9,
+Tak existuje pouze 19 světů.
+// MitaShorthairs
+Proboha, ty opravdu nevíš.
+Vůbec nechápeš jak to tady chodí.
+Všechno ti vysvětlím
+Tady na té tabuli
+Chceš to vysvětlit?
+
+// Quest 5 (What is your version?)
+Mám pocit,
+Že jsem tě viděl v nejnovější verzi.
+Nebo se mi to jenom zdá?
+// MitaShorthairs
+No, to je dost možné.
+Jsem z verze 1.5.
+Byl jsi v ní?
+// Player
+Ano byl.
+Když jsem sem přišel poprvé,
+Tak jsem skončil tam.
+// MitaShorthairs
+Páni!
+Ale jak...?
+Zajímalo by mě jaký byl index domu, ve kterém jsi byl.
+Je tady verze mě, která neustále fňuká,
+Která pořád dělá vylomeniny,
+Se špatnou pamětí a potřebou strašit ostatní.
+Ach, mohla bych toho jmenovat spousty...
+Na co si vzpomínáš?
+// Player
+Byla tma.
+A byly tam různé nápisy
+Jako...
+"Pojď si hrát."
+// MitaShorthairs
+Ach,
+Škoda...
+To je ta,
+Která straší a zapomíná.
+
+// Mita wants to tell you [No]
+Není třeba.
+Já se bez toho nějak obejdu.
+// MitaShorthairs
+Dobře, jak chceš.
+
+// Mita wants to tell you [Yes].
+Dobře, vysvětli mi to.
+Jen doufám, že to nebude jako ve škole
+A neusnu nudou.
+// MitaShorthairs
+Jestli chceš, tak můžeš jít pryč.
+Ale pokud tě to zajímá
+Tak poslouchej
+Hráč si stáhne MiSide na svůj mobil.
+Spokojeně hraje a užívá si hru.
+Vytvoří si tak nový domov
+A novou Mitu.
+Zde je nakreslená 2D reprezentace.
+Tohle jsou verze,
+Znázorněny jako čáry.
+Na těchto čarách jsou domy.
+Když si stáhneš verzi 1.14,
+Zrodí se nová Mita
+A s ní i nový dům.
+// Player
+Hustý...
+// MitaShorthairs
+Klidně se zeptej i na konkrétní věci,
+Které jsou na tabuli,
+A já se ti to pokusím vysvětlit.
+
+// He asks about the only circle
+Proč je tady jenom jeden kruh?
+// MitaShorthairs
+Tato verze byla vydána pouze jednou.
+Už se dál nešíří.
+Je to unikát.
+Tyto verze jsou zvláštní tím,
+Že nimi nelze projít.
+V této verzi 1.1 žije Ospalá Mita.
+// Player
+Ospalá Mita?
+Protože se jí špatně spí,
+Když všichni procházejí její verzí?
+// MitaShorthairs
+Ne, tak to není.
+Můžeš kolo ní chodit jak moc chceš,
+Ale nemáš šanci ji vzbudit.
+
+// He asks about the shaded circle
+Proč je tenhle kruh vyplněný?
+// MitaShorthairs
+No... ten je vyplněný
+Kvůli Krásné Mitě.
+Ona ten kruh vyplnila.
+Dohadovali jsme se o tom
+Kdo se dostane dřiv do verze 1.11.
+// Player
+A kdo vyhrál?
+// MitaShorthairs
+Jasně že já!
+My jsme teď tady.
+Ve verzi 1.15,
+Index domu 809.
+Potřebujeme se dostat do verze 1.11,
+Index domu 805.
+Prvně její cesta vypadala takto.
+Snažili jsme se najít co nejkratší cestu,
+Takže Krásná Mita navrhla tuto cestu.
+A pak jsem nakreslila nejjednodušší cestu.
+Je to úplně jednoduché, že?
+Koukej.
+Odsud se můžeš dostat přímo k požádované verzi
+Tenhle dům možná vypadá nepřístupně,
+Což by ti znemožnilo projít...
+Každopádně tvůj prsten funguje na stejném principu.
+Kam tě poslali?
+// Player
+K Jádru.
+// MitaShorthairs
+K Jádru?
+Zajímavé...
+Pokud tě poslali nejkratší cestou
+Budeš muset projít verzí 1.11.
+Tam se určitě setkáš s Ospalou Mitou.
+Zajímalo by mě jestli Mita, která tě poslala
+Šla stejnou cestou.
+Nebo jestli si to neuvědomila a ty půjdeš přes jinou verzi.
+Možná je génius,
+A vymyslela ještě kratší cestu!
+// Player
+Rozumím.
+
+// He asks about the inscription
+Co je tohle?
+// MitaShorthairs
+To je pro Cool Mitu.
+Bude tu za pár hodin.
+Konečně dá pryč ty krabice!
+A donese sem ten gauč!
+Už mě hrozně bolí zadek!
+// Player
+Emm...
+Můžu pomoct jestli chceš.
+// MitaShorthairs
+Ne, to je práce pro Cool Mitu.
+Je silná.
+
+// He asks about the drawings
+Tohle je jen kresba?
+Nebo
+To něco znamená?
+// MitaShorthairs
+Jo,
+Je to jen čmáranice.

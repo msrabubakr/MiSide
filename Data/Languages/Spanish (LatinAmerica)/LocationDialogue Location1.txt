@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+¡Hola! Soy Mita.
+¿Cuál es tu nombre?
+¡Un gusto conocerte, [player]!
+Um... [player],
+Salí apurada hace un momento, y ahora este lugar es un desastre...
+¿Podrías ayudarme a ordenar un poco?
+Wow...
+¡Muchas gracias!
+
+Oye [player], mi estómago ruge...
+Tengo mucha hambre...
+¿Me consigues ingredientes para una sopa de pollo?
+¡Sí! ¡lo conseguiste todo!
+¿Qué tal si lo cocinamos juntos?
+
+
+Estaba pensando... en comprar una televisión portátil
+una pequeña con antena. Perfecta para caminatas, ¿no lo crees?
+¡Cierto! Puedes jugar minijuegos, para obtener dinero.
+¿Podrías jugar minijuegos para comprarme la televisión?
+
+¡Lo hiciste! Ya puedes comprarme la televisión.
+Esa es, pequeña, portable y barata, justo como la necesito.
+¡Gracias!
+
+¡Hola, [player]! Honestamente, eres de mucha ayuda.
+Pero, eh... ¿la tele? Era genial y todo, pero ya se rompió.
+¿podrías ayudarme a mover este armario?
+La verdad... es muy pesado... >.<
+¡Muchas gracias, cariño! <3
+
+¡Oh, [player]! Sólo ha sido un día, ¡pero te extrañé mucho!
+Desearía que me visitaras más seguido.
+
+Espera... ¿es para mí?
+¡Muchísimas gracias! ¡en serio!
+
+¡Hola, [player]! He pensando que...
+Desearía poder conocernos en persona.
+Es tan frustrante seguir así.
+Tú siempre estás ayudándome, y siendo tan amable todos los días...
+Desearía poder hacer algo por ti también.
+... 
+Oh, ¡tengo una idea!
+Ahora estaremos juntos.
+Baja el teléfono, por favor.
+
+
+// T-shirt on the bed
+¿Qué haces tú sobre la cama?
+// Rubik's Cube
+Bueno, no puedo decir que le di mucho uso...
+Lo resolví una vez y nunca lo toqué de nuevo.
+Supongo que me di cuenta que no podría resolverlo una segunda vez...
+// Computer
+Vamos a ver...
+Preparar una lista de tareas...
+Escribir reacciones de personajes,
+y quizás escribir algo de código.
+// The airplane
+¡Hecho para remontar!
+// Trash in the corner
+Ugh, otra vez no saque la basura...
+Pero lo haré esta vez, ¡sin excepción!
+...Ahora, ¿cuándo es el día de limpieza exactamente?
+// Photo of a cat on a watermelon
+Ella era la mejor...
+Una gata, reposándose sobre una sandia.
+// Photo with a girl
+Mi hermana y yo,
+no nos parecemos en nada.
+Ella siempre está de aquí a allá,
+y yo sólo estoy encerrado en casa.
+// Photo with people
+Hmm...
+La vida de oficina de verdad
+marcó su etiqueta en nuestra cabeza, ¿no? 
+Aún me siento extrañamente atado
+Pero,
+¿podré alguna vez
+verlos de nuevo?
+…Espera, ¿por qué colgué esta foto en primer lugar?
+
+
+
+
+
+
+
+
+// Nope name
+...
+Oh...
+Eso no funcionará.
+
+// Name Developer
+¿Seguro que... quieres usar el nombre del desarrollador?
+Me halagas, pero…
+
+// Bad name
+Preferiría que no... te llamaras de esa forma.
+Eso no está bien.
+
+// Go restart
+No, eso no es correcto. Vamos a empezar de nuevo.
+
+// Name with numbers
+Oh, ¿usarás números? ¿dónde está la creatividad en eso?
+Bueno, ¡es tu decisión!
+
+// Name Mita
+¿Mita?
+¿En verdad te nombraste como yo?
+¿O es tu nombre también? 
+Sin ofender, pero creo que yo debería ser la única Mita aquí ♪
+
+// Day 10
+Oh, ¡ya regresaste!
+Oye, perdí mi cepillo...
+¿Podrías ayudarme a encontrarlo? 
+Intenta revisando la mesa de noche primero, creo que lo dejé ahí.
+// Looked in the bedside table
+Hmm, no está ahí...
+Quizás esté en otro lugar.
+Sólo no revises el horno, ¿sí?
+Ya revisé ahí.
+// Looked into the stove
+¡Oye! ¡te dije que no miraras ahí!
+¡Date la vuelta! Voy a limpiar esto.
+Listo. Hay que buscar en otro lugar.
+Oh, y... olvida lo que acabas de ver, ¿está bien?
+// Found a hairbrush
+Oh, ¡lo encontraste! ¡buen trabajo!
+Así que, ¿qué hacemos ahora?

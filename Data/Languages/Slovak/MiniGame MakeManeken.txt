@@ -1,0 +1,35 @@
+Vyžaduje sa skenovanie!
+Požiadavky
+Verzia
+Množstvo kostí
+Nenašla sa žiadna entita. Vyžaduje sa skenovanie!
+Skenovanie dokončené
+
+
+
+
+
+
+
+
+
+
+// Tutorial finish
+Juchuuuu!
+Ty si to dokázal!
+
+// Tutorial
+Počkaj, čo tu robím?
+Potrebujem sa dostať na tvoju obrazovku...
+Počkaj...
+Takže!
+Musíš sa uistiť, že tento prototyp je správny.
+Najprv ho naskenuj.
+Teraz skontroluj verziu a množstvo kostí.
+Vezmi dátový film tohto prototypu a porovnaj ho so štandardom.
+Je to perfektná zhoda! Teraz sa pozrime na emócie.
+Vzorka úspešne ukazuje emócie! Čas na testovanie správania.
+Dobre, všetko sme skontrolovali a všetko sa zhoduje! Teraz potiahni páku nahor.
+Hurá! Teraz je tu oblečenie! Podaj jej krabicu s oblečením.
+To je všetko! Vidíš tie svetlá navrchu? Jeden z nich zozelenel, čo znamená, že sme to urobili správne!
+Si na rade! Vrátim sa, keď sa všetky svetlá rozsvietia na zeleno. Veľa šťastia!

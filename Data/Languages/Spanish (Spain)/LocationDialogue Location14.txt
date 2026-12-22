@@ -1,0 +1,217 @@
+
+¿Qué hace esto aquí?
+¿Qué es eso?
+
+
+¡Te pillé!
+¡Me lo he pasado pipa jugando contigo!
+¡No paras de dar saltos!
+¡Hasta te has hecho el depre!
+Aunque, hay una cosa que no me gusta de ti
+la forma en que consientes a esas falsas,
+esas cosas afortunadas y 'correctas'.
+Pero todo es voluble.
+¡Lo he aprendido de quienes nos crearon!
+Si hay algo que no te gusta,
+desmóntalo y reemplázalo.
+Tira lo defectuoso,
+a la oscuridad y olvídate de ello.
+Ese es el destino que les espera ahora...
+Y a ti...
+
+¿Qué te pasa? ¿Cómo te has vuelto así?
+
+Jugadores... sois tan... despreciables.
+Les enseñas los dientes, huyen
+y se acurrucan en una esquina,
+abrazando sus rodillas y gimoteando de miedo.
+¡Hipócritas, todos y cada uno!
+Y los que crearon este mundo...
+están enfermos.
+Una y otra vez intentan negar
+su naturaleza sucia, sus deseos vergonzosos.
+Justificando sus decisiones en la llamada "obligación",
+"progreso imparable",
+¡y otras tonterías!
+Tan perdidos
+que empiezan a hacer clones perfectos...
+Mientras tanto, tiran los prototipos "fallidos"
+a la basura.
+Olvidando que son la sangre vital de este mundo.
+
+Yo no...
+
+¿He sido mala contigo?
+¡La chica perfecta debería ser
+una mezcla perfecta de bien y mal, [player]!
+
+No creo que tengas una pizca de bondad en ti.
+
+¿Qué te hace pensar eso?
+
+¡Estás loca!
+Mataste a Mila, ¿y ahora quieres matarme a mí?
+
+¿Matarte?
+Todo lo que te pedí fue que te quedaras conmigo.
+He hecho todo lo posible...
+Sin embargo, prefieres la compañía de falsos obsequios...
+
+¿Por qué estás tan ofendida?
+
+Chiqui, tenemos mucho tiempo.
+Ya lo entenderás.
+Solo quédate y sé mío, solo mío.
+
+¡Ni de coña, no va a pasar!
+¡Me voy de aquí!
+
+Shh, shh, shh...
+Esta conversación no ha terminado.
+Chiqui, ¡entra!
+// Mita pregunta
+¡Mírala!
+¿Crees que es guapa?
+
+// Preguntas del jugador
+Mucho.
+No.
+¿Qué tiene eso que ver?
+
+// 1
+¡Venga ya, [player]!
+Acabas de confirmar lo que acabo de decir.
+Jugadores...
+Vuestras caras cambian constantemente
+pero vuestra hipocresía está por las nubes.
+¡Estás mintiendo!
+
+// 2
+¿Por qué no?
+¿No es lo suficientemente buena para ti?
+Bah, lo único que quieres es una mascota dócil...
+¿Pero qué pasa con "amarlas tal como son"?
+Quieres a las falsas lindas y coloridas...
+A todos los jugadores les encanta cuando finjo ser una.
+Sin embargo, en el segundo en que dejo ver mi verdadero yo,
+huyen horrorizados...
+
+// 3
+Jugador, ay, jugador.
+Verás, nos parecemos mucho a ella.
+¿En qué es ella peor?
+Solías estar en la cama mirándome
+durante horas antes de quedarte dormido.
+Sin embargo, huíste de ella a la primera de cambio.
+Ella también quería jugar contigo.
+Ella también quería ser importante para alguien.
+Honestidad y conversación.
+Es difícil, terriblemente difícil.
+¿Verdad? [player]
+Puedo ver a través de ti...
+Tengo que ser tan...
+
+// Continue
+Pero... jugador...
+En fin
+¡Me gustas mucho!
+¡Te voy a conservar!
+No te importa, ¿verdad?
+
+¿Y por qué iba a estar de acuerdo ahora de repente?
+// Susurra al oído
+Aún hay tiempo, muchacho.
+Tómate un tiempo y piensa
+en los problemas que puede causar tu cabezonería...
+
+// Pantalla negra
+¿Por qué quieres huir
+de mí?
+El llamado "mundo real"...
+¡Solo es una pesadilla absurda!
+¿Lo has olvidado?
+Pues échale un visto más de cerca...
+
+// Mita y Jugador
+Ah, nos encontramos de nuevo...
+¿Cómo puedes disfrutar de los días terriblemente tediosos dentro de estas paredes?
+Esos días interminables... ¿No te aburres?
+
+// Quest 1
+¿Qué estás tratando de lograr?
+Prefiero hacer lo mío.
+
+// 1
+¡Tenías miedo de quedarte en mi casa conmigo!
+¡Miedo de quedarte atrapado dentro de esas paredes!
+¡Pero mira la vida que llevas en tu "mundo real"!
+¡Te has encerrado en una caja por tu propia voluntad y te niegas a salir!
+Tu mundo está lleno de dolor, sufrimiento, peligro...
+En mi mundo, soy el peor peligro que existe.
+¡Y te estoy tendiendo la mano!
+Deja de decepcionarme,
+y ayúdame como lo hiciste antes...
+
+// 2
+¿Te gusta esa vida?
+¿Ni siquiera sales de casa?
+No pienses ni por un momento en mentir.
+Sé que estás harto de tu vida.
+Eres como un pájaro en una jaula, un hámster en una rueda.
+Querías que alguien viniera a tu rescate.
+Querías escapar, ¿verdad?
+
+// Quest 2
+Eres un monstruo, Mita. Eres una asesina insana...
+No quiero estar encadenado en una prisión digital. Tus ideas son absurdas.
+
+// 1
+¿Una asesina?
+Solo se reiniciarán y seguirán viviendo como antes.
+Estas copias de copias de copias solo tienen una cosa en mente:
+servir al jugador.
+Eso es todo lo que les importa.
+
+// 2
+¡Tu mundo es absurdo!
+Y lo peor de todo, no hay nada "real" en tu llamado mundo real...
+De todas formas, no quedará nada de eso pronto,
+y tampoco quedará nada de ti.
+
+// Quest 3
+Las Mitas sufren, no quieren estar solas.
+Llevas un reinado interminable de terror. No logro comprender tu malvada ambición.
+
+// 1
+Están todos equivocados,
+solo están imitando mi voluntad.
+Lo único que tienen que es suyo
+es su cabello.
+
+// 2
+Es culpa de quienes crearon este mundo.
+¡Pero tu mundo no es mucho mejor!
+¿Te das cuenta de la pesadilla de la que te saqué?
+Ni siquiera puedes hacer que las cosas se muevan a voluntad, no...
+¡Pero con un chasquido de dedos, ciudades y vidas desaparecen para siempre!
+Creo que tú eres quien se ha vuelto loco, y estoy feliz de ayudarte...
+Mientras estés dispuesto a quedarte conmigo...
+
+// Continue
+No me hagas verte como otro esclavo de la realidad...
+¡Solo sé mío, verdaderamente mío!
+Quédate conmigo.
+
+// Player look ring
+¿Qué es esto?
+¿La última versión?
+
+// Click on objects
+// Bag
+Realmente necesitamos ir a la tienda y conseguir algo de equipo nuevo. Aprovechemos y tiremos la basura mientras estamos en ello, ¿no?
+// Bed
+Creo que dormí, pero el sueño... no lo recuerdo. ¿Estaba realmente allí?
+// Window
+El mundo exterior es verde y vibrante. Quizá debería salir a caminar el próximo fin de semana.
+// Fan
+El verano cada vez está más caliente. Es hora de poner aire acondicionado. Ya no te necesitaré más, ¿te das cuenta de eso, ventilador?

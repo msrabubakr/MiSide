@@ -1,0 +1,132 @@
+Stisknout
+Mluvit
+Nasadit si prsten
+Vyhledat tlačítko
+Podržet
+Postavit se
+Vzít prsten
+Smazat hru
+Ukončit
+Mačkat
+Zastavit
+Běžet
+Otevřít zprávu
+Stáhnout aplikaci
+Spustit aplikaci
+Mluvit
+
+Vzít baterii
+
+Zkontrolovat
+Položit
+Podat nůžky
+Odmítnout
+Jíst
+Postavit se
+Zkusit se postavit
+Vzít si prášky
+Dát si omáčku
+Vzít karty
+Podívat se na karty
+Schovat karty
+Vpravo
+Vlevo
+Zahrát kartu
+Zůstat
+Odmítnout
+
+Kazety
+Otevřít
+
+Vypít džus
+Odmítnout
+
+Doprava
+Doleva
+Skok
+Přikrčit
+Útok
+
+Přetočit dozadu
+Přetočit dopředu
+Položit
+
+Odtrhnout
+
+Probudit se
+Posadit se
+Postavit se
+Zapnout počítač
+Vzít si nudle
+Dokončit
+Jít spát
+
+Najdi další části
+
+Tak jo
+Radši ne
+
+Vím
+Nevím
+Udeřit slabě
+Udeřit silně
+Zmáčknout!
+
+Vlevo
+Uprostřed
+Vpravo
+
+Předchozí
+Vybrat
+Další
+
+Ještě jednou
+Stačilo
+
+Míchat
+
+Zatáhnout za páku
+
+Zvolit pravý
+Zvolit levý
+
+Zahnout doprava
+Zahnout doleva
+Skok
+Otevřít
+
+Vybrat hru
+Dokončit hru
+Pokračovat
+Hrát
+
+
+Zavřít
+
+Vpravo
+Vlevo
+Dolů
+Nahoru
+
+Ustoupit
+Stiskněte libovolné tlačítko
+
+Jíst
+Pít
+Vzít maso
+Vzít chleba
+Přidat mléko
+Přidat cukr
+Přidat mouku
+Přidat olej
+Přidat vejce
+Smíchat
+Přidat směs
+Obrátit
+Příliš mnoho
+
+Vypadají dobře
+Radši si je sundej
+
+Vysvětli mi to
+Není potřeba

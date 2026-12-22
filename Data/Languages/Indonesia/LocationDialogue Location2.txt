@@ -1,0 +1,9 @@
+// Player start
+Di mana aku?
+Tempat ini terasa familiar.
+Tunggu... ini kan di dalam game?
+// Player try open the door
+Terkunci?
+// Player in dark
+Gelap amat di sini.
+Aku jadi tidak bisa melihat apa-apa.

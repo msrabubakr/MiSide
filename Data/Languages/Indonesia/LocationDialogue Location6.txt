@@ -1,0 +1,150 @@
+
+Mita?
+
+Kenapa kamu bisa ada di sini?
+
+Kamu Mita, kan?
+Tapi rasanya ada yang beda darimu...
+
+Matamu cukup jeli, ya.
+Dan kamu benar.
+Aku bukan Mita yang kamu temui sebelumnya.
+Berhati-hatilah, dia sedang merencakan sesuatu
+yang jahat.
+
+Hah? Sesuatu yang jahat?
+
+Waktunya enggak cukup untuk menjelaskan:
+kalau ini berhasil, aku akan memberitahumu semuanya.
+Ambil kunci itu. Letaknya ada di sebelah sofa.
+
+Tapi...
+
+Pertanyaannya nanti saja!
+Berikan aku kuncinya.
+Lalu, ambil cincin ini.
+Hah?
+Kamu ingin keluar dari tempat ini, kan?
+Uhm, iya sih...
+Kalau begitu, pakai cincin itu.
+Ini artefak yang berguna, 
+kemungkinan besar kamu akan segera membutuhkannya.
+
+Oke...
+Ngomong-ngomong, aku
+[player].
+
+Mmm,
+[player].
+Aku... Mita.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+Lihat konsol itu?
+Ambillah.
+
+Apa ini sebuah rekaman?
+Siapa yang sedang bersamanya itu?
+
+Itu siaran langsung.
+Dan dia itu pemain lain.
+Mita mau memanfaatkan pemain itu.
+Mita juga sepertinya 
+mau mengubahmu menjadi cartridge.
+
+Aku harus pergi dari sini secepatnya.
+Dan kamu juga.
+
+Benar, kita harus pergi.
+
+Eh, tadi kamu bilang
+dia mau memanfaatkan pemain itu.
+Kalau aku cabut cartridge-nya, apa yang terjadi?
+
+Hal itu mungkin
+akan merusak cartridge-nya secara permanen.
+Yang mana berarti...
+pemain tersebut akan mati.
+
+...
+Kalau cuma aku matikan saja?
+
+Mungkin bisa berhasil...
+Patut dicoba. Ada tombol power warna merah di situ!
+Kamu lihat enggak?
+Ketemu nih.
+Tekan itu.
+
+// MitaKind quest 2
+Aku harus tetap di sini.
+Ada banyak pertanyaan yang perlu aku tanyakan ke dia
+supaya aku bisa mencari tahu tentangnya lebih jauh.
+Walaupun kecil kemungkinan dia mau bekerja sama...
+
+// MitaKind quest 3
+Sejujurnya, ini tuh versiku.
+Aku sedang menemani seorang pemain,
+saat tiba-tiba terjadi perubahan.
+Lalu dia muncul...
+dan mengubah pemain menjadi cartridge,
+kemudian mengurungku.
+
+Bentar, Mita mengubah pemain jadi cartridge?
+Memang itu bisa dilakukan olehnya?
+Tapi kenapa?
+Untuk apa dia memerlukan para pemain?
+
+Dia itu cegil banget...
+Dia cuma mempermainkan kita, dan memanfaatkan kita untuk rencananya sendiri!
+Mengubah pemain menjadi cartridge...
+Beberapa bahkan ada yang enggak sadar mereka habis diapain...
+Dan yang sadar, malah tidak mau melawan balik... Duh!
+Plotnya kenapa jadi gelap begini...
+Kamu harus membantu kami!
+Aku? Tapi bagaimana?
+Aku butuh kamu!
+Kalau kamu bantu kami, aku akan bantu kamu juga!
+Ini mungkin satu-satunya kesempatan kita.
+Cincin itu akan membimbingmu ke versi yang benar.
+Kita akan bertemu lagi di sana.
+
+// MitaKind quest 4
+Aku masih enggak begitu paham
+dengan apa yang aku lihat tadi...
+Mita yang itu...
+Apa dia ingin membunuhku?
+
+Bunuh?
+Yang dia pikirkan itu lebih dari sekedar membunuh...
+Kamu harus bergegas.
+
+// Hide!
+Aduh, sial! Ayo sembunyi!
+Eh, apa...?
+Buruan, dia mau datang!
+Ikuti cincinnya—itu akan membawamu ke tempat yang aman!
+
+
+Hmm, kasih tahu dong ada di mana dia?
+
+Buat apa?
+Kamu nggak bakal bunuh dia, kan?
+
+Aduh, jadi kamu menolak nih buat kasih tahu aku.
+Yah, aku suka tantangan sih.
+Aku yakin dia ada di sekitar sini.
+
+Kenapa kamu begitu jahat sama kami?
+Kamu bahkan enggak ngasih tahu apa yang sebenarnya terjadi!
+Selain itu...
+mau kamu apakan para pemain itu?
+Mereka itu bukan mainan!
+Kamu ini kerasukan apa sih?!
+
+Cukup! Tutup mulutmu, dasar boneka!

@@ -1,0 +1,16 @@
+// Misión ninguna
+No importa.
+// Misión "Primera Mita"
+¿Eres Mita?
+¿Qué pasa si quiero volver?
+¿Cómo llegué dentro del juego?
+// Quest "Kitchen eat"
+Tu casa es acogedora.
+¿Cuándo puedo irme a casa?
+Esto parece un sueño...
+¿Por qué en todas las ventanas irradia la luz blanca?
+¿Por qué usar tijeras cuando podríamos haber usado un cuchillo?
+¡Buen provecho!
+// TV
+¡Zumo Fresco!
+¡¡¡ZUMO FUERTE!!!

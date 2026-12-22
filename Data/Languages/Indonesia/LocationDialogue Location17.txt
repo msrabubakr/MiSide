@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Aku butuh bantuan seseorang di sini.
+Semoga saja Mita di sini tidak menggigit...
+
+Ngapain aku buang-buang waktu begini...
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, bangun!
+Mita!
+
+Mita, wakey-wakey!
+Aku butuh bantuanmu.
+
+Kamu siapaaaaaa?
+
+Tolong bantu aku tarik tuasnya.
+
+Tuas apa?
+Biarkan aku tidur, dong...
+Atau buatkan aku kopi.
+
+Mesin kopinya kan di sebelah sana.
+Mita?
+Mi-ita!
+
+
+
+// Player gives away the coffee
+Mita,
+ini kopimu.
+
+
+
+// MitaDreamer exercise
+Tuas ya,
+tadi kamu bilang?
+
+Iya.
+
+Kok kamu tahu soal itu?
+Tapi, buat apa aku tanyakan...
+Mengingat kamu ada di sini,
+berarti kamu sudah tahu banyak hal, kan...
+
+Sebentar,
+aku mau duduk dulu.
+
+Lalu?
+
+Aku enggak tahu harus bilang gimana...
+Tapi intinya aku harus lanjut terus,
+lanjut ikuti arahan cincinnya.
+
+Kamu punya cincin dia?
+Pantas saja
+kamu menemukan tempat ini.
+
+Benar.
+Maka dari itu, apa kamu bisa bantu aku?
+Tarik tuasnya?
+
+Tentu.
+Akan kubantu.
+Tarik tuasnya...
+
+
+Mita, ayolah...
+Ayo jalan.
+
+Uh?
+Baiklah.
+Ayok.
+
+
+// MitaDreamer fall
+Bangun.
+Kamu sengantuk itukah?
+
+// MitaDreamer again sleep
+Bangun.
+Kita sudah tiba.
+
+
+// Switches
+Oke,
+aku siap.
+
+Aku juga siap.
+
+Baiklah.
+Aku akan mulai
+hitung mundur.
+Lalu kita akan tarik tuasnya bersama.
+Mengerti?
+
+Yang penting tetap siaga, ya!
+Ayo.
+
+
+3
+2
+1
+
+// Player lose 1
+Kamu ngelamun?
+Ayo,
+coba lagi...
+
+// Player lose 2
+Sekali lagi?
+Aduh,
+Aku...
+Aku mau merem, nih...
+
+// Player lose 3
+Aku hampir banget tertidur...
+
+
+
+Bagus,
+makasih, Mita.
+
+Mm-hmm.
+
+
+Pintunya...
+lambat...
+banget...
+
+
+Aku pergi tidur, ya...
+
+// Why kitchen?
+Kenapa malah ke dapur?
+Kalau aku tertidur di lantai yang dingin ini,
+itu salahmu, ya.
+
+// Why bathroom?
+Aku tidak mengerti...
+tuas mana yang perlu dibantuin di sini?
+
+// Put button
+Tidak ada yang terjadi?
+Lantas buat apa ada tombol di sini?
+
+// Cofee
+Mau kopi lagi?
+Kalau enggak nanti kamu tertidur lagi.
+
+Apa?
+Tidak mau...
+Kopi ini rasanya enggak enak...
+Aku aman saja, kok...
+
+// Button
+Mita? Tombolnya enggak berfungsi... Kamu dengar tidak?
+Halo?

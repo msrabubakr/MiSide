@@ -1,0 +1,58 @@
+Spustite aplikáciu
+
+Zadajte heslo
+Nesprávne heslo
+Programy
+Naspäť
+
+Správca virtuálnych zariadení
+Účtovanie serverovej jednotky [Vybrať verziu]
+Monitorovanie hlavného procesora [Vyberte verziu]
+Grafické monitorovanie procesov [Vybrať verziu]
+Štvoruholník
+Koniec hry
+
+
+Pokročilá správa systému
+Reštartovať postavu [Vybrať verziu]
+Reštartujte zariadenie [Vyberte verziu]
+Aktualizácia verzie [Vybrať verziu]
+Prepočítať geometriu [Všeobecné]
+
+
+
+
+Obnovenie systému
+Riešenie problémov [Všeobecné]
+Antivírus [Všeobecné]
+Príkazový riadok [Všeobecné]
+
+
+
+
+Pokročilé funkcie
+Odstrániť objekt [Vybrať verziu]
+Zobrazovacie kamery [Vybrať verziu]
+Spúšťače zobrazenia [Vybrať verziu]
+Nastavenia fyzikálneho motora [Vybrať verziu]
+Získať flash disk
+
+
+
+Vedľajšie funkcie
+Editor binárneho kódu [Špeciálny prístup]
+Editor matice jednotiek [Špeciálny prístup]
+
+
+
+
+
+Zadajte verziu postavy
+Zadajte index postavy
+Potvrďte reštart
+Použite páku
+Spustite podprogram
+Prebieha reštart procesu!
+Príprava na reštart
+Reštartuje sa...
+Potvrďte

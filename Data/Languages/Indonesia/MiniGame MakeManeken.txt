@@ -1,0 +1,35 @@
+Scanning dibutuhkan!
+Persyaratan
+Versi
+Kuantitas Tulang
+Tidak ada entitas yang ditemukan. Scanning dibutuhkan!
+Scanning Selesai
+
+
+
+
+
+
+
+
+
+
+// Tutorial finish
+Whoo-hoo!
+Kamu berhasil!
+
+// Tutorial
+Jadi, apa yang aku lakukan di sini?
+Aku harus berpindah ke layarmu dulu...
+Sekarang...
+Jadi!
+Kamu perlu memastikan bahwa prototipe ini benar.
+Pertama, scan ini.
+Sekarang, periksa versi dan kerangka tulang.
+Ambil data prototipe ini dan bandingkan dengan versi standar.
+Semuanya cocok! Selanjutnya, periksa emosinya.
+Spesimen berhasil menunjukkan emosi! Saatnya uji perilaku.
+Oke, kita sudah memeriksa segala hal dan semuanya cocok! Kini tarik tuasnya ke atas.
+Hore! Nah, itulah "skin"-nya! Berikan dia kotak pakaian itu.
+Itu saja! Lihat lampu di atas? Salah satunya berubah warna jadi hijau, itu artinya kita sudah melakukannya dengan benar!
+Giliranmu! Aku akan kembali saat semua lampu berubah warna jadi hijau. Semoga berhasil!

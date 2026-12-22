@@ -1,0 +1,6 @@
+Poobzeraj sa okolo.
+Nájdi požadované predmety a umiestni ich na skener.
+Naskenuj predmety a spusti stroj.
+Choď do poistkovej skrinky pri predných dverách.
+Nájdi a vráť chýbajúce batérie do stroja.
+Spusti stroj.

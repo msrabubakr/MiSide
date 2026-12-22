@@ -1,0 +1,605 @@
+
+¡¿Joder... he vuelto!?
+
+¡Ahh!
+¡Me has asustado!
+Joder, joder,
+mi partida... ¡no!
+No lo entiendo...
+¿dónde está el juego?
+¡has arruinado la ruta!
+¿Qué quieres?
+
+Necesito la versión...
+
+¿Cómo?
+
+Tengo que volver a la versión antigua de alguna manera.
+
+¡Vale!
+Estoy demasiado ocupada
+para entretenerte, gilipollas.
+
+¿Ocupada? ¿Jugando?
+
+¡Mirad qué capullo!
+No habrá ninguna amistad entre nosotros.
+
+Escucha, necesito llegar al núcleo.
+
+Es tu culpa que me haya hecho daño.
+Joder.
+¿Cómo?
+
+...¡Necesito llegar al núcleo y detener a Mita!
+
+¿Mita?
+¡Por favor!
+Me da igual.
+¡Ni la primera, ni la centésima!
+
+Pero tú también eres Mita...
+
+Soy Mi-la.
+
+¿Mi-la? ¿No es Mita?
+
+¡Sí! Todas son Mita... Mita aquí, Mita allá,
+¡Mitas por todas partes!
+
+Así que... eres Mi-la.
+
+¡Sí, te lo dije! ¿Cuánto más lento puedes ser?
+
+Bueno, pues buena suerte, entonces, Mi-la...
+
+¿A dónde crees que vas?
+¿Crees que puedes irte así como así?
+
+// Player check exit
+¿Creías que encontrarías algo ahí dentro?
+
+¡Maldita sea!
+¿Qué es esto?
+
+¿Qué esperabas,
+el País de las Maravillas?
+
+¿Cómo salgo?
+Se supone que hay una salida por aquí.
+
+No hay salida.
+
+Bueno, ¿qué versión es esta entonces?
+Creo que voy por el buen camino.
+
+// Glitch kitchen
+¿Es esto tuyo?
+
+¡Aléjate!
+No sé qué es...
+¡algún tipo de glitch!
+
+Mi anillo tiembla por alguna razón.
+
+¿Qué tipo de anillo?
+¿Un anillo de compromiso?
+
+No, me lo dio una de las Mitas, una de las miles que hay.
+La que podría sacarme de aquí.
+
+¿Y vas a tocarlo?
+¡Sabes que si mi casa explota, tú también estás muerto!
+
+// Bathroom - Mila is washing
+¡Eh!
+¡SAL!
+¿No ves que el baño está ocupado?
+// The player continues to stand 1
+¿Por qué sigues ahí parado?
+¡Sal!
+// The player continues to stand 2
+¡No me saques de quicio!
+¡Sal de aquí!
+// The player continues to stand 3
+¿Eres sordo o qué?
+¡Me estoy duchando!
+
+// Mila came out and swears
+¿Qué ha sido eso?
+Sinvergüenza, depravado...
+
+¿Por qué entraste de repente al baño?
+¡Podrías haber esperado
+a que saliera!
+
+No sabía cuánto tardarías, ¿cuánto tiempo más vas a seguir
+metiéndote con estos glitches de todas formas?
+
+¿Glitches?
+¿Hay más?
+
+Sí...
+bueno, si mi casa sigue en pie,
+asumo que has solucionado el glitch de la cocina.
+
+Más o menos.
+
+Bien. Ahora tienes mi permiso
+para entrar al baño.
+
+Gracias.
+
+// Mila hides under the table
+¿Mila?
+¿Qué estás haciendo ahí debajo?
+
+¡Ay!
+¡Me has asustado otra vez!
+¿Qué quieres?
+
+¿Has visto más glitches?
+
+¡Oh, así que tus problemas se supone que
+son una excusa para que no termine mi libro.
+¡No, no he visto ninguno!
+
+De acuerdo, lo buscaré yo mismo.
+
+Espera,
+se supone que tengo que preguntar...
+si quieres salir de ahí,
+¿no es así?
+
+Así es.
+Quiero salir de este juego.
+
+Puede que suene raro...
+pero, ¿no te quedas a leer conmigo?
+
+Primero me gritas, ¿y ahora me pides que me quede
+a leer libros?
+Quizás lo haría,
+pero tengo que seguir adelante.
+
+¡Bien!
+Ve y busca tus glitches...
+Es la segunda vez que me hago daño
+por tu culpa.
+// Player saw a glitch
+Ah, lo encontré.
+
+// Mila stands with a sword
+¿Estás prestando atención?
+¡Témeme!
+¡Mira lo que puedo hacer!
+¡Así de peligrosa soy!
+Y sin embargo... ni siquiera has parpadeado.
+
+¿Vas en serio?
+
+¿Qué pasa?
+¿No fue lo suficientemente convincente?
+
+No mucho...
+
+Así que, lo has visto todo mientras resolvías esos glitches,
+¿verdad?  
+Ya sabías que la piedra estaba precortada,  
+¿no?
+
+No.
+Es solo que... estamos en un juego.
+Aquí con un chasquido de dedos, todo es posible.
+
+¡Oh,
+idiota!
+¿Un chasquido de dedos, eh?
+¿Para qué crees que he estado leyendo todos esos libros?
+¿Para poder chasquear los dedos y acabar con todo?
+Prefiero hacerlo todo yo misma,
+exactamente como lo describen los libros.
+
+// Mila is doing push-ups
+¿Qué estás haciendo?
+
+¿No lo ves?
+
+Sí, pero ¿por qué lo haces?
+
+¡Para ponerme lo suficientemente fuerte como para darte un puñetazo en la cara!
+
+¿Qué te pasa?
+Estás actuando rara.
+
+¡Cierto!
+sobre lo del puñetazo
+no iba en serio.
+¡Y no estoy rara!
+¡Soy única y detergente!
+Quiero ser lo más diferente de las demás que pueda.
+
+No tienes por qué esforzarte tanto.
+Créeme, ya eres bastante diferente.
+
+¡Lo sé!
+¡Mira lo que puedo hacer!
+¿Ves?
+¡Y ahora, sin manos!
+
+Sé que es un juego,
+pero esto es ridículamente surrealista...
+
+¡Ay!
+¡Ahh!
+Estúpida física...
+Hablas de realismo,
+y luego,
+¡boom! ¡Pasa esto!
+¿Y me llamas rara?
+¡Tonto!
+
+// Last glitch ready - player exit
+Ahí está la ruta.
+Lo hemos conseguido, Mila.
+
+
+¡Bien hecho,
+crack!
+
+¡Ay, Dios mío!
+
+¡Oh!
+Perdón no era mi intención.
+
+Está bien, Mila. Ahora puedo seguir adelante.
+
+Mira, sé que tienes que irte...
+¿pero no puedes quedarte aquí
+un poco más?
+
+No puedo esperar.
+La Mita pirada no es precisamente paciente.
+
+¡Ugh, la odio!
+
+¡La odio, la odio!
+
+Mila, escucha...
+
+¿Por qué estoy aquí?
+¡No lo entiendo!
+¿Por qué no lo entiendo?
+¡Y nunca saldré de aquí!
+
+Entiendo cómo te sientes, Mila.
+¿Quieres que vuelva después?
+Si puedo...
+
+Quédate aquí, Jugador...
+Eres divertido, no es como estar sola...
+¿Y si no lo consigues?
+
+Lo conseguiré. Es solo un poco más de tiempo.
+// If the player clicks on the computer
+Acabo de volver de la dimensión plana,
+y ahora... aquí estamos otra vez.
+No puedo esperar a volver al mundo real...
+
+¡Ja-ja-ja! :)
+Oh,
+¿el 'mundo real', eh?
+¡Como una leyenda urbana!
+Nunca lo he visto.
+
+Creo que...
+tiene que haber una forma de volver.
+
+¡Menuda confianza!
+¡Es broma, es broma!
+
+// Ask about books
+¿Por qué lees libros?
+Está todo en internet...
+
+¿Internet? ¡Está llena de novelas!
+Pero prefiero tener
+un libro de verdad en las manos.
+Solo a través de
+ellos, empiezo
+a conocer
+este mundo.
+
+// Ask about the paintings
+Estos cuadros, ¿son reales?
+En otras versiones,
+sí existen... pero son casi demasiado intensos.
+
+Yo soy Mila, ¿entendido? No como las demás.
+¿Y estas?
+Son dibujos, ya sabes,
+pretendiendo ser más de lo que son.
+He visto a otras Mitas
+paradas justo así.
+
+¿Mila?
+¿Hola?
+// Mila
+Después de todo eso...
+No quiero ser así.
+¡Es... asqueroso!
+
+// Ask about the butterfly painting
+¿Has visto la naturaleza?
+¿Mariposas reales como esa?
+
+No,  
+pero tengo un libro aquí en alguna parte.
+Incluso tiene pequeñas alas prensadas en él...
+Este cuadro,  
+sin embargo...  
+está un poco torcido.  
+Y hay una mancha...  
+Ah, ahora está mejor.
+
+¿Te gustaría ver algo real? ¿Dar un paseo por la naturaleza?
+
+¡Qué pregunta tan tonta!  
+Claro que sí,  
+¡lo haría!
+
+// Make long eye contact 1
+¿Por qué me miras?
+¡Mira a otro lado!
+
+// Make long eye contact 2
+¡Basta!
+¡Déjalo ya!
+Tonto...
+
+// Make long eye contact 3
+¡Vamos!
+¿Pero por qué te quedas pasmado mirándome?
+¡Soy una dama, ¿sabes?!
+
+¿Has oído hablar de los buenos modales?
+¡Vete!
+
+// Whispers 1
+¿Por qué siempre me envían
+a tíos empanados de la vida,
+y esperan que sea amable?
+¿¡Con mini-juegos!?
+¡Como si fuera una tonta mascota!
+
+// Whispers 2
+Solo está dando vueltas...
+tonto cotilla.
+
+// Whispers 3
+¿Dijiste algo?
+¡Esta música de fondo me está volviendo loca!
+
+// Whispers 4
+¿Cómo le digo
+que estoy ocupada?
+No quiero compañía...
+¿Qué pasa si se va? No, ¿por qué debería importarme?
+
+// Whispers 5
+Mamá... Papá...
+¿Por qué estas palabras me resultan familiares?
+
+// Whispers 6
+Una vez cayó nieve aquí... ¿pero por qué?
+
+// Whispers 7
+¡Simplemente aparece de la nada! Espeluznante.
+¿Qué pasa si... no hay nada ahí?
+
+// Nearby 1
+Aquí estamos,
+en medio de la nada...
+en silencio...
+¿Por qué estamos los dos aquí como pasmarotes?
+¿Y ahora por qué te quedas callado?
+O es que
+¿simplemente no sabes qué decir?
+
+// Nearby 2
+¡Estoy dejando las zanahorias!
+En serio, les declaro la guerra.
+¿Sabes lo que esas cosas hacen a la
+piel perfectamente blanca como la nieve de una chica?
+
+// Nearby 3
+Los libros no están ayudando mucho, pero si tengo suerte,
+quizás finalmente llegue a una conclusión...
+Estas zanahorias que aparecen en bucle
+que están tras de mí
+me ponen los pelos de punta.
+
+// Nearby 4
+Sabes... ¡No soporto a los pervertidos!
+Adictos a las zanahorias, obsesionados con el sexo...
+Y luego estás tú, que adoras los glitches.
+¡Eres, sin duda, el pervertido más friki que he conocido!
+
+// Nearby 5
+¿Quieres saber lo que más me encantaría hacer?
+...Bueno, eso es un poco vergonzoso de decir.
+
+// Nearby 6
+Dicen que luchar  
+contra tu naturaleza es un DESAFÍO.  
+Estoy trabajando en la disciplina, pero no tienes idea
+de cómo me pican las manos por simplemente  
+sentarme y tomar el té contigo.
+
+// Nearby 7
+Incluso con gafas,
+no puedo ver a través de las capas de tu extraña,
+obstinada determinación.
+
+// Nearby 8
+He leído que el destino es como algo escrito,
+que incluso detalla  
+cómo pasarás el día.  
+¡Ja! ¿Quién escribió esa tontería?
+¿Fuiste tú?
+
+// Nearby 9
+Puedo soportar a los tontos, pero ¿los locos?
+Los odio.
+
+// Nearby 10
+Algunas de las Mitas
+en realidad son monas...
+Me gustaría conocerlas mejor, aunque sean
+clones de clones de clones.
+
+// Nearby 11
+Pero hay una que es un poco diferente.
+Aunque le falta un tornillo.
+
+// Nearby 12
+¡Nada de coletas!
+¡Las cortaría si pudiera!
+¡Me parecen infantiles!
+¿Sabes a qué me refiero? ¡Es como afeitarse la cabeza!
+
+// Nearby 13
+¿Qué pasa si no hay nada detrás de esa puerta?
+Y esta casa, tú y yo... existimos
+sin razón alguna.
+Entonces, ¿por qué estás tan seguro?
+¿Alguna vez has oído hablar de la hipótesis de los cinco minutos?
+
+
+
+// Last glitch ready - player exit
+Qué pasillo tan espeluznante...
+¿Realmente vas a entrar ahí?
+
+Sí.
+
+// FaceStone
+Oh, un moai de piedra.
+¿Para qué lo necesitas?
+
+Ya lo sabrás
+muy pronto.
+¿Y por qué haces esa imitacion de él?
+Intenta ignorarme, das mucha grima.
+
+Eh...
+pues vale.
+
+// Katana
+¿Es una katana de juguete?
+
+¡No es una katana de juguete!
+Un solo toque de esta hoja
+y estás muerto.
+Soy una espadachina experta, ¡a diferencia de ti!
+Será mejor que tengas cuidado
+¡no quisiera verte cortarte los dedos!
+
+// Mirror
+¿Espejo...
+y sin reflejo?
+
+Vaya, amigo mío...
+Te noto decepcionado.
+¡Mira! Leí todo sobre los reflejos
+en libros.  
+¡Pero en mi versión, no puedo hacerlos!
+No puedo hacerlo, ¿vale?
+
+// Switch light
+Esto no funciona.
+Aquí las luces se encienden y apagan solas...
+¡como algún tipo de guión!
+Pero,
+por alguna razón, el interruptor del baño
+sí funciona.
+Qué raro.
+// Switch light off
+¿Sigue habiendo luz aquí?
+
+// Little carrot
+¿Una zanahoria?
+Espera, ¿dónde se fue?
+
+Ugh, ¡estoy tan harta de esa zanahoria!
+¡Es como si estuviera viva!
+Cada vez que la veo,
+se teletransporta a otro lado.
+
+// Little carrot
+Oh, es esa zanahoria...
+¡se fue otra vez!
+¿Crees que podamos hacer algo al respecto?
+
+No.
+Créeme,
+¡ya lo intenté!
+Solo ignórala. Creo que es
+algún tipo de broma cósmica.
+
+// Tetris
+¡Oye!
+¿Soy algún tipo de chiste para ti?
+// Tetris
+No voy a devolverlo.
+Jamás de los jamases.
+
+// Soap.
+Entonces, eh... ¿este jabón es real?
+¿O solo otra decoración?
+
+¿Estás de coña no?
+¡La mayoría de las cosas aquí son realmente
+auténticas!
+
+// BagWall
+¿A dónde fuiste?
+
+¿Puedo pasar por aquí?
+
+¿Encontraste un nuevo glitch o algo así?
+¿Qué es?
+
+Parece...
+nada.
+
+Ah, ya estamos de nuevo.
+
+// Quest 1 Glasses
+¿Eres cortavista?
+¿Por qué necesitas gafas?
+
+¡Qué! ¿no te gustan?
+¡Se llama estilo!
+Y mi vista es perfecta, gracias.
+
+// Quest 2 Name miLa
+¿Mila?
+¿Por qué no...
+Mika?
+¿O Misa?
+
+Soy Mila. Eso es todo. ¿Por qué?
+
+Oh... nada.
+
+// Quest 3 Evening 
+Me gusta el atardecer.
+¿Cuándo caerá la noche?
+
+¿La noche?
+Ugh, ni lo menciones.
+Los días interminables aquí...
+una, otra, otra y otra vez,
+como si estuvieran en bucle.
+Ugh...

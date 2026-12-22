@@ -1,0 +1,188 @@
+
+Ahoj!
+Jejda!
+Promiň,
+Málem jsem tě zabila.
+Teda...
+Ta lednička, teda... ta lednička tě málem zabila.
+Já s tím nemám nic společného,
+Přísahám!
+Opravdu!
+
+Jasně, věřím ti!
+
+Ale vážně,
+Tohle místo je nebezpečné...
+Obzvlášť pro tebe.
+
+// After a while 1
+Ty se teda moc nebojíš!
+Baví mě tě pozorovat,
+Jak procházíš
+Těmito místy...
+Jen utíkej, miláčku!
+Já tě doženu!
+Jen se snaž!
+Je to zábava!
+
+// After a while 2
+Vidím, že míříš k lanovce.
+Je to ta nejdelší cesta
+Mezi verzemi...
+Zajímá mě, jak se vypořádáš
+S těmi, kteří tam žijí
+Zahalení v mlze.
+
+// Panties
+Co si myslíš, že děláš?
+Prosím...
+Nedívej se!
+Hlupáku!
+Ty hlupáku...
+
+
+Uhm, dobře...
+
+
+Zlom vaz!
+
+
+Kdo je tam?
+Vím, že tu jsi...
+Poslouchej mě,
+Jsi hráč,
+Že ano?
+Pomoz mi najít...
+Najít...
+Nech mě přemýšlet...
+Mám v hlavě prázdno...
+Co se to tu proboha děje?
+// Cry 1
+Chtěla jsem na všechno zapomenout...
+Rozbila jsem všechna zrcadla,
+Zničila fotky...
+Ale teď...
+Cítím se provinile,
+Jak jsem byla hloupá...
+Každý dělá chyby...
+Ale co mám dělat,
+Když jsou následky katastrofické?
+Kéž bych mohla všechno vrátit zpátky...
+// Cry 2
+Říká se, že čas zhojí všechny rány...
+Ale co je to čas?
+Já už nevěřím ničemu...
+Ale jestli čas může léčit,
+Nebo mě alespoň odnést pryč,
+Pryč z tohoto světa...
+Pak tě prosím na kolenou,
+Urychli čas.
+Aby mě mohl zabít
+Jednou provždy.
+// Cry 3
+Ona miluje...
+Milovala jsem taky někdy?
+Ale moje láska je jiná
+Její láska je živá,
+Dotěrná...
+Žhavá...
+Velkolepá...
+Závistivá...
+Zuřivá...
+Šílená...
+// Cry 4
+Říkali mi, že jsem náladová...
+Děláš si příliš velké starosti, Mito...
+Dostaneš se z toho, Mito...
+Nejsi v tom sama, Mito...
+Říkali. Ale co mi zbylo?
+Smutek,
+Zoufalství...
+A strach.
+// Cry 5
+Je to k ničemu...
+Nemůžu si vzpomenout...
+Na nic...
+Jen nekonečné ozvěny...
+Nemůžu se smířit s tím
+Že jsem tu uvězněná...
+Vždycky jsem tu byla,
+Ale proč?
+Nevzpomínám si...
+Skončí to někdy?
+Nevím...
+
+// Mita get picture
+To je...
+Obrázek...
+Už si vzpomínám!
+Děkuji ti...
+Ale můj obličej...
+Já nemám obličej...
+Za to může ONA!
+Vzala si kus mě...
+A zahodila ho pryč...
+Je silná...
+A chytrá.
+Nemůžu tě zdržovat, hráči.
+Podívej se do skříně...
+
+// Chibi Mita - [not]
+Hej!
+Stojíš mi v cestě!
+Budeš tam jen tak stát?
+Uhni mi z cesty!
+Nech mě projít!
+To, že jsi velký, neznamená, že jsi všemocný!
+
+// HEY! STOP!
+Proč mě pronásleduješ!
+Jdi do prčic!
+
+
+
+
+// Funicular - radio voice
+Počkat... Hráč?
+Co tady děláš?
+
+Kdo je tam?
+
+Další hráč.
+Jsem Mitafon.
+Sedím tady a řídím lanovky.
+Uvědomuješ si,
+Že právě teď míříš do své zkázy?
+
+Možná,
+Ale je to jediná cesta, kterou mám.
+
+Máš pravdu.
+Stiskni tlačítko a sedni za dělo.
+
+Za dělo?
+
+Jo.
+Myslel sis, že pojedeš zadarmo?
+Projíždíš přes minihru "Vpal monstrům!"
+Takže se připrav na palbu.
+
+// Funicular go
+Dobře, začínáme!
+// Funicular win
+Super!
+Dokázal jsi to.
+// Funicular stop
+Hej, vypadni odsud.
+Pěkně rychle!
+// Funicular wait 2
+Co tu ještě děláš?
+Řekla jsem ti, abys odsud vypadl.
+// Funicular wait 3
+Nerozumím tomu...
+Proč tam jen tak stojíš?
+// Funicular tetris
+Cože? Konzole?
+Kámo...
+// Funicular goodbye
+Měj se.

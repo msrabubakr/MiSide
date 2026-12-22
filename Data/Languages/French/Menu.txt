@@ -1,0 +1,165 @@
+Nouvelle partie
+Continuer
+Menu principal
+Quitter
+Options
+Succès
+Crédits
+Retour
+Charger
+Langue
+Chargement...
+Graphismes
+Volume
+Clavier & souris
+Manette
+Résolution
+Mode fenêtré
+Effets visuels
+Effets de couleur
+Ombres lissées
+Flou
+Surbrillance
+Anticrénelage
+Ombres
+Qualité de l'environement
+Programmation
+Animation
+Effets sonores
+Musique
+Particules
+Textures
+Modèles 3D (98%)
+Script
+Réinitialiser
+Avancer
+Retour
+Gauche
+Droite
+Interaction
+Sensibilité de la souris
+Quitter le jeu ?
+Oui
+Non
+Retour au menu principal
+Mouvements adoucis
+Options de jeu
+Style des ombres
+Vêtements
+Interface
+Modèles 3D (2%)
+Volume des voix
+Pause
+Menu
+Félicitation ! Vous avez terminé le jeu !
+Votre temps :
+Sous-titres
+Luminosité
+Synchronisation verticale
+Sauvegardé
+Personnages
+Personnages - Mita
+Personnages - Cartouches
+Cartouches
+Mita
+Recommencer de zéro
+Êtes-vous sûr de vouloir supprimer complétement toute votre progression et recommencer depuis le début ?
+Compilation des shaders, cela va prendre 2 heures, veuillez patienter.
+Mais quelle compilation ? On s'en est déjà occupé pour vous !
+Création d'ombres réalistes, cela va durer 10 minutes.
+Je plaisante, pas de graphismes comme ça ici.
+Hmm...
+Oh, tout est prêt !
+Mouvements de la tête
+Afficher les indices
+Voix du joueur
+Discord
+Profil de personnage ajouté
+Champ de vision
+Voix
+Off
+Tendre la main vers les portes
+Animation
+Activer la voix du joueur
+Mita
+Mita aux Cheveux Courts
+Gentille Mita
+Mita à la Casquette
+Petite Mita
+Mita Endormie
+Mita 2D
+Mila
+Mita Laide
+Mita du Cœur
+Mita Fantôme
+Chibi Mita
+Mannequin Mita
+
+
+
+// Name load location
+Je suis dans le jeu ?
+Nous sommes ensemble
+Les choses étranges commencent
+Le Sous-sol
+Au-delà du Monde
+La Boucle
+Mini-Mita
+Mannequins et puzzles oubliés
+Elle veut juste dormir
+Roman
+Lire des livres, détruire des glitches
+Cours et cache-toi !
+Ancienne version
+Parlons peu, parlons bien
+Redémarrage
+Cappie
+Mita Fantôme
+Le monde réel ?
+À contre-Cœur !
+Joueur 1
+Joueur 2
+Joueur 3
+Joueur 4
+Joueur 5
+Joueur 6
+Joueur 7
+Joueur 8
+Joueur 9
+Joueur 10
+
+Mode Pacifique
+Ce mode est toujours en cours de développement. Celui-ci a pris tellement d'ampleur que les développeurs n'ont pas eu le temps de le terminer ! Il sera néanmoins bientôt disponible via une mise à jour majeure du jeu. Quant à vous, bien joué — vous l'avez d’ores et déjà débloqué ! Il ne vous reste alors plus qu'à patienter...
+Qu'est-ce que le Mode Pacifique ? C'est une opportunité de retourner une nouvelle fois auprès de Mita ! Elle sera très heureuse de passer davantage de temps avec vous du matin au soir, le tout ponctué par différentes activités. Attendez-vous à des conversations en tête-à-tête, de la cuisine, des jeux, et autres situations cocasses à ses côtés !
+
+
+Censure
+Ont également participé :
+Icônes des succès : Icecloud
+Photos encadrées : Nineko Hori
+Traducteurs
+Traduction du jeu dans une autre langue.
+Éditeur
+Marketing
+Testeurs
+Ont joué et fait remonter les problèmes.
+Cette traduction a été réalisée par des membres passionnés de la communauté et fut ajoutée au jeu à leur demande.
+Attention ! Ce jeu contient des screamers accompagnés de sons forts et d'effets visuels clignotants. Il n'est à ce titre pas recommandé pour les personnes atteintes de problèmes cardiaques, ou ceux souffrant d'épilepsie.
+Le Mode Pacifique est désormais disponible !
+
+Mode Photo
+Mode Photo : Caméra libre disponible, vous permettant d'explorer les endroits jusqu'ici inaccessibles.
+Quitter le Mode Photo
+Masquer l'interface
+Maintenir pour déplacer la caméra
+Vitesse de déplacement accélérée
+Mouvements adoucis
+Vitesse
+Effets
+Vitesse du jeu
+Luminosité
+Contraste
+Vignettage
+Prendre un cliché !
+Ouvrir le dossier des captures d'écran
+Rotation de la caméra

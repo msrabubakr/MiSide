@@ -1,0 +1,132 @@
+﻿Nyomd
+Beszélj
+Vedd fel a gyűrűt
+Gomb keresése
+Tartsd nyomva
+Állj fel
+Vedd a gyűrűt
+Töröld ki
+Vége
+Nyomd
+Befejezés
+Futás
+Üzenet megnyitása
+Letöltés
+Megnyitás
+Beszélj
+
+Vedd el
+
+Nézd meg
+Tedd vissza
+Add neki az ollót
+Nem, köszönöm
+Egyél
+Állj fel
+Próbálj felállni
+Vedd be
+Kérek szószt
+Vedd el
+Kártyák megjelenítése
+Kártyák elrejtése
+Jobb
+Bal
+Ezt tedd le
+Maradj vele
+Ne maradj vele
+
+Kazetták
+Nyisd ki
+
+Idd meg
+Ne idd meg
+
+Jobb
+Bal
+Ugrás
+Guggolás
+Támadás
+
+Tekerd jobbra
+Tekerd balra
+Tedd vissza
+
+Engedd el
+
+Ébredj
+Ülj fel
+Állj fel
+Gép bekapcsolása
+Rámen elfogyasztása
+Vége
+Hunyd be a szemed
+
+Keresés folytatása
+
+Játssz!
+Kérlek ne
+
+Tudom
+Nem tudom
+Gyengéden
+Erősen
+Most!
+
+Bal
+Közép
+Jobb
+
+Jobb
+Kiválasztás
+Bal
+
+Következő menet
+Elég volt
+
+Közbeavatkozás
+
+Húzd meg
+
+Szerintem a jobb
+Szerintem a bal
+
+Jobbra
+Balra
+Ugrás
+Kinyit
+
+Kiválasztás
+Kilépés
+FOLYTATÁS
+SZÓRAKOZZ
+
+
+Csukd be
+
+Jobb
+Bal
+Le
+Fel
+
+Vissza
+Gépelj
+
+Étel elfogyasztása
+Ital ivása
+Húspogácsa
+Zsemle
+Adj hozzá tejet
+Adj hozzá cukrot
+Adj hozzá lisztet
+Adj hozzá olajat
+Adj hozzá tojást
+Keverd meg
+Öntsd ki a keveréket
+Forgatás
+Túl sok
+
+Aranyos!
+Vedd le
+
+Magyarázd el
+Inkább ne

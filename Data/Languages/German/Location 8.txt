@@ -1,0 +1,11 @@
+// Quest none
+Ach, nichts.
+// Quest
+Du bist Mita, stimmt's?
+Was ist mit dir geschehen?
+Ein zweiter Geselle?
+Ist das dein Zuhause?
+Wie verlasse ich diesen Ort?
+
+// TV
+FREIGELASSEN!

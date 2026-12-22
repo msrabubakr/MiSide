@@ -1,0 +1,87 @@
+
+Hej, ty!
+Dobrý deň!
+Chceš sa dostať von?
+Potom mi pomôž nájsť kľúč!
+// Key Search
+Pána! Nie je tu žiadny kľúč!
+Nič tu 
+Absolútne nič!
+Našila som ho!
+
+// The usual conversation
+Hm, myslela som, že budeš kratší!
+Si vysoký
+presne ako moja sestra!
+
+Tvoja sestra?
+
+Áno, moja sestra.
+Nehovor, že si ju nikdy nestretol!
+
+Uh... stretol som ju... myslím?
+
+Si hlupák?
+
+ehm...
+
+Ukázalo sa, že si...
+Poď, pomôž mi už nájsť kľúč!
+
+// Next work
+Poď.
+Daj železo do potrubia!
+Ďakujem!
+Teraz mi daj to drevo!
+Ďakujem!
+Ešte nejakú pomoc, prosím!
+Hotovo! Teraz...
+Wow, to je nádhera.
+Stlač, no ták!
+Pekne!
+Tak, vezmi si to!
+Kľúč je tvoj!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Ty si Mita?)
+Ja som ChibiMita.fbx!
+Tony čiar,
+najjednoduchšia armatúra a 
+najlepšie zo všetkého - nádherné vlasy!
+
+// Quest 2 (Videli sme sa už?)
+Pán hlupák!
+Si roztomilý, vieš,
+dávať takéto hlúpe otázky.
+hoci,
+toto je prvýkrát, čo sa s tebou stretávam!
+Ale počúvaj...
+Ak niekto ukradol môj úžasný pohľad,
+Nechám ich to ľutovať!
+
+// Quest 3 (Prečo si tu?)
+Nechápeš to?
+Toto je kontrolný bod
+skúška tvojho rozumu!
+Teraz poď!
+Som tu, aby som viedla beznádejne stratených!
+
+// Quest 4 (Prečo mi pomáhaš?)
+Čo ťa robí tak výnimočným,
+NEZAslúžiš si pomoc?
+
+Čo?
+
+Tak hlúpe...
+Práve si sa objavil z ničoho nič!
+Nemal by si tu byť,
+tak ja ti pomáham!
+
+Zbohom, hlupák!

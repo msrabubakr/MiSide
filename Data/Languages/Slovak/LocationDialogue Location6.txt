@@ -1,0 +1,150 @@
+
+Mita?
+
+Ako si sa sem dostal?
+
+Ty si Mita, však?
+Ale... iná...
+
+Pozorný, vidím.
+A máš pravdu.
+Nie som Mita, s ktorou si sa stretol predtým.
+Pozor, chystá niečo 
+zlovestné.
+
+Hm, niečo zlovestné?
+
+Sakra!
+Ak všetko pôjde, všetko ti poviem.
+Získaj kľúč. Je to vedľa pohovky.
+
+Ale...
+
+Všetky otázky neskôr!
+Daj mi ten kľúč.
+A zober si tento prsteň.
+Huh?
+Chceš sa odtiaľto dostať, však?
+Uhm, áno...
+Tak si ho nasaď.
+Je to užitočný artefakt,
+budeš ho potrebovať.
+
+Dobre...
+Mimochodom, Ja som
+[player].
+
+Dobre pre teba,
+[player].
+A ja som... Mita.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+Vidíš túto
+konzolu? Zober ju.
+
+Je to nahrávka?
+Kto to je s ňou?
+
+Toto sa deje teraz.
+Je to iný hráč.
+Ona ho len využíva.
+Mohla by sa pokúsiť
+ťa tiež premeniť na kazetu.
+
+Potrebujem sa odtiaľto čo najrýchlejšie dostať.
+A ty tiež.
+
+Áno, potrebujeme.
+
+Takže, hovoríš,
+že ho využíva.
+Ak by som vytiahol kazetu, čo by sa stalo?
+
+To môže veľmi dobre
+nenávratne poškodiť kazetu.
+To znamená...
+že hráč by mohol zomrieť.
+
+...
+Čo ak by som to len vypol?
+
+To by mohlo fungovať...
+Oplatí sa to vyskúšať. Je tam červené tlačidlo napájania!
+Vidíš ho?
+Našiel som ho.
+Stlač ho.
+
+// MitaKind quest 2
+Musím zostať trochu dlhšie.
+Mám otázky ktoré sa jej potrebujem spýtať
+aby som sa viac o nej dozvedela.
+Je však nepravdepodobné, že bude hrať loptu...
+
+// MitaKind quest 3
+Poviem ti pravdu, toto je moja verzia.
+Bola som tu s iným hráčom,
+keď sa niečo náhle zmenilo.
+Potom sa ukázala...
+a premenila hráča na kazetu
+a zamkla ma tu.
+
+Počkať, ona ho zmenila na kazetu?
+Môže to vôbec urobiť?
+Ale prečo?
+Načo potrebuje hráčov?
+
+Očividne sa zbláznila...
+Len sa s nami hrá, baví sa!
+Premena hráčov na kazety...
+Niektorí si ani neuvedomili, čo sa s nimi deje...
+A niektorí, ktorí áno, sa ani nebránia...
+To sa mi vôbec nepáči.
+Počúvaj, musíš nám pomôcť!
+Ja? Ale ako?
+Potrebujem ťa, hráč!
+Ak nám pomôžeš, pokúsim sa ti pomôcť späť!
+Toto môže byť naša jediná šanca.
+Prsteň ťa privedie k správnej verzii.
+Stretneme sa tam.
+
+// MitaKind quest 4
+Stále celkom nerozumiem
+čo som tam videl...
+Tá Mita...
+Chce, aby som zomrel?
+
+Zomrel?
+Obávam sa, že má pre teba v pláne horší osud...
+Preto sa treba poponáhľať.
+
+// Hide!
+Ach, sakra! Skry sa!
+Počkaj, čo...?
+Poponáhľaj sa, prichádza!
+Nasleduj prsteň – dovedie ťa do bezpečia!
+
+
+No, dobre, povieš mi, kde je?
+
+Prečo by som?
+Nechystáš sa ho zabiť, však?
+
+Aha, takže mi to odmietaš povedať.
+Hah, mám rada výzvy.
+Viem, že je niekde tu.
+
+Prečo si na nás taká zlá?
+Ani mi nepovieš, čo sa deje!
+Okrem toho...
+na čo potrebuješ hráčov?
+Nie sú to hračky!
+Čo to do teba vošlo?!
+
+Dosť! Drž hubu, bábika!

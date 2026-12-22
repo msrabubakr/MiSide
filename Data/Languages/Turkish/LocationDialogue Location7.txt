@@ -1,0 +1,837 @@
+
+Başardın!
+
+Burası neresi?
+
+Yüzüğü göster.
+Tamam...
+Al bakalım!
+Bir şeyleri netleştirme zamanı değil mi?
+// If the player did not approach the good Mita and decided to play a race - Mita Kind
+Burada saatlerce seni bekliyorum
+ve sen gidip bir yarış oyunu oynuyorsun!
+Neyse gel şuraya...
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Tebrikler, kazandın!
+Ben de onu oynadım!
+Başarımı almak için
+her parayı toplayıp birinci olmayı bile denedim.
+Ve baya zor oldu!
+Kontrollere alışmak asır sürdü.
+
+// Quest 1 (Should I trust you?)
+Yani, en azından aklım yerinde...
+Öbürlerinin aksine...
+Ayrıca,
+Burada bulabileceğin en nazik kişi benim, tatlım.
+Öylece pes etmek istemiyorsun değil mi?
+O soğuk kanlı katili durdurmamız gerek.
+
+// Quest 2 (How did I get here?)
+Yüzük, seni buraya getirdi.
+Büyük bir icat.
+Sadece bir oyuncu kullanırken
+yolunu bulabilir.
+
+// Quest 3 (What is this place?)
+Bu geçitler
+farklı sürümlere gidiyor.
+Evet buralar baya boş.
+Ve bak ne diyeceğim,
+Sürümünü arşivleyemeyen bir Mita duydum.
+Evi düpedüz,
+yok olmuş.
+Dediklerine göre,
+bu geçitlerde dolaşıyormuş.
+Zavallı şey.
+
+// Quest 4 (How did you end up here?)
+Fark ettin mi bilmem ama,
+Biz konuşalı çok zaman geçti.
+Ve senin sayende
+o lanet olası kafesten
+ve o deliden kurtuldum.
+Ve bilmeni isterim ki,
+senin aksine,
+ben kolayca sürüm değiştirebilirim. Tatlım.
+
+// Quest 5 (What did you do with the ring?)
+Rotayı,
+gitmemiz gereken yola ayarladım.
+İhtiyacımız olan her şeyi katarak
+olabilecek en kısa yolu ayarladım...
+Şöyle çalışıyor:
+Sen bir kapı açarsın
+ve yüzük de sürümler arasını bağlar.
+
+// Quest 6 (Are the passages dangerous?)
+Şu oyuna 
+geldiğimden beri
+her türlü garip şeyi gördüm...
+Burada her şey sessiz gibi duruyor,
+ama geçitler...
+hiç tekin hissetirmiyor.
+
+Haklısın ve burası gün geçtikçe
+tahmin etmesi zor bir hal alıyor
+Ama üzülme!
+Her şeyi düşündük!
+ve en normal,
+en kısa yoldan gideceğiz!
+
+Gerçekten iyi geçmesini umuyorum.
+Ama geçitlerde tam olarak ne dolaşıyor?
+
+Bakalım,
+Hatalar, anomaliler...
+Yaşayan türden.
+Seni gördüğü anda saldırabilecek olanlar bile var...
+
+Eeee.
+Muhtemel öbür düşmancıl Mita'lar.
+Daha deli, sorunlu olanlar mı?
+
+En az bir tanesini biliyorum...
+Çirkin Mita.
+Ve bilmeni isterim ki, o ismi ben koymadım!
+Sadece...
+Çok eski bir sürümün Mita'sı.
+Ondaki asıl sorun
+en kötü hatalara yol açıyor olması...
+Ve onunla karşılaşmaktan korkuyorum.
+Sıfıra en yakın sürüm onunki ne de olsa...
+
+// Quest 7 (Will you help me get out?)
+Aklımda kesin bir plan yok...
+Öyle ya da böyle,
+buraya kadar geldin, değil mi?
+Bunun yanında,
+Bana, Nazik Mita'ya güvenmek dışında
+ne yapabilirsin ki?
+Doğru dedin...
+
+// Quest 8 (You were talking about some kind of plan...)
+Evet, çekirdeğe ulaşmamız lazım.
+Sezgilerim,
+çözümü orada bulacağımızı söylüyor.
+
+Niye tek başına gitmiyorsun ki? Niye bir oyuncuya ihtiyacın var?
+
+Bir nedenden ötürü,
+Mita'lar çekirdek odasına giremiyor.
+Sadece dışarıdan görebildim.
+Ama oyuncular farklı.
+Eminim ki sen
+içeri girebilirsin.
+Planı tartışmak mı istiyorsun?
+Olur.
+Şahane.
+Doğru...
+Seni birisi ile tanıştırmamın tam sırası.
+Havalı Mita!
+Havalı bir şapka 
+taktığı için
+ona Cappie diyorum.
+Deli Mita'yı durdurma planını
+Onunla tartışıyorduk.
+Bu, [player]!
+
+
+Selamlar!
+Sen benim... Yeni oyuncum musun?
+Adın nedir?
+Benim adım...
+
+Bekle bir dakika...
+Sen...
+Beni hatırlamıyor musun?
+
+He?
+Sen de kimsin?
+
+Lanet olsun!
+[player]...
+Sanırım buradaydı,
+Deli Mita...
+Dinle!
+Bizim için hatırlamaya çalış!
+
+Neyi hatırlayayım?
+Neden birbirimize benziyoruz?
+
+Off, bu yardımcı olmuyor...
+Dinle, [player],
+İşler tam olarak
+plana uygun gitmiyor!
+Portalı kullanarak,
+yolculuğu milyon kat basit yapmayı planlıyorduk.
+Ancak Cappie'nin yardımı olmadan çalıştıramayız.
+Ve birkaç parçası da eksik zaten...
+Yaramaz olabilir ama aklı zehir gibidir...
+Pekala, şimdi ne yapıyoruz?
+Bir şey düşüneceğim.
+Deli Mita ona ne yaptı acaba?
+
+S... Sanırım...
+Onu öldürdü.
+Öldürdü mü?!
+
+Öldükten sonra da...
+Havalı Mita sıfırlandı.
+Fabrika ayarlarına geri döndü
+ve önemli olan her şeyi unuttu.
+Bu da demek oluyor ki...
+Planımız işe yaramayacak.
+
+İşte bu korkunç bir şey...
+Sonsuza kadar kaybolmaktan iyidir, sanırsam...
+Kim ne diyebilir ki?
+Peki oyunculara ne oluyor?
+Bizi öldürmek de anılarımızı sıfırlar mı?
+
+Anıların kesinlikle sıfırlanabilir.
+en azından kartuşa çevrildikten sonra.
+Ama senin gibiler öldüğünde
+ne olduğunu ben bile bilmiyorum.
+
+Sürekli kartuş... Kartuş olup olmadığımı
+nereden anlayacağım?
+
+Gel,
+kontrol edeyim...
+// MitaKind check
+Ohh,
+Henüz kartuş olmamışsın.
+Yaşayan, nefes alan bir oyuncusun.
+
+Bu güzel bi haber...
+
+Tabii ama şimdi ne yapıyoruz...
+Düşüneyim...
+Planı baştan değiştirmemiz gerek...
+Hmmm...
+Bekle bir saniye...
+Sanırım bir fikrim var!
+Yüzüğü ver bakalım!
+
+Evet.
+Rotayı değiştirmem gerekli.
+
+Aklında bir yol var mı?
+
+Dinle hayatım,
+çekirdeğe ulaşmak için
+diğer sürümlerden geçmen gerek.
+Tam gaz ileri, anladın mı?
+
+Ve yalnız mı gideceğim?
+Ama yolu bilmiyorum, nasıl gideceğimi de bilmiyorum?
+
+Sana ortam el verdiği kadar,
+becerebildiğim kadarıyla yardım edeceğim.
+Yönlendireceğim ve
+elimden geleni yapacağım.
+Sonra bir daha konuşuruz.
+Önce, biraz Cappie ile takıl.
+10 dakikaya falan ihtiyacım var...
+
+// MitaKind ready, if player near
+Tamam.
+Her şey bitti!
+// MitaKind ready
+[player],
+Buraya gel.
+// MitaKind ring
+Bunu al.
+Maalesef ki doğru, [player].
+Buradan itibaren şimdilik tek ilerleyeceksin.
+Burada olan bitenin dibine inmem gerek.
+Planım kusursuzdu...
+Ama olduğundan çok daha kötü durumdayız.
+Neyin yanlış gittiğini çözmem lazım,
+Ve parçaların nerede olduğunu...
+Onları bulmaya çalışacağım.
+Belki portala birlikte gidebiliriz.
+Ama zaman çok önemli.
+Deli Mita buradan haberdar.
+Ve burada kalmak her şeyi riske atmak demek.
+İyi şanslar, [player]! Görüşmek üzere!
+
+Tabii...
+Seni bir daha görebilecek kadar uzun yaşamayı umuyorum...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+Neden?
+Kimim ben?
+Eve gitmek istiyorum!
+Nasıl?
+Neden?
+
+Bu ne...?
+
+// LimpingPerson
+Sen...
+Gerçek biri misin?
+
+Merhaba!
+Burada yeni misin?
+Yeni mi?
+Gerçek dünyadansın, değil mi?
+
+Öyle evet...
+Şey sen iyi misin?
+
+Sadece topalım, endişelenmene gerek yok.
+Bir yılı aşkın buradayım,
+ve gayet iyiyim.
+tabii... burası neresi biliyor musun?
+Sürümler arası bir boşluk gibi bir şey.
+Buradan nasıl çıkılır biliyor musun?
+
+Biliyorum diyemem.
+İstemiyorum da zaten.
+İhtiyacım yok.
+Neden yokmuş?
+Çok konuştuk. Acelem var.
+Sevgili Mita'm beni bekliyor.
+Onu bulmam gerek.
+Görüşürüz.
+Bekle...!
+Kaybol!
+
+
+Her şeyi duydum!
+Neler oluyor bilmiyorum
+ama çok ilgi çekici!
+Kim olduğumu bildiğini
+varsayıyorum, değil mi?
+Ben Mita!
+Ama anlaşıldığı üzere o diğer mita ile aynı değilim!
+Ne demeye çalıştığımı anlıyorsun değil mi?
+Çünkü bende...
+İŞTE
+havalı bir ŞAPKA var!
+Ve BUUM!
+Şahane eldivenler!
+Ama bu kadar değil!
+Müthiş sevimli bir gitar da!
+Onu çoooooooook seviyorum!
+Bir şey çalmamı ister misin?
+
+// MitaCap Guitar Yes
+Heh!
+Gel buraya, değerlim benim...
+Tamamdır!
+Daha iyi bir ses bekliyordum.
+O, peki!
+// MitaCap Guitar No
+Eh, peki.
+
+
+Hey,
+Sen baya enerjiksin değil mi
+
+ÖYLEYİM!
+Kesinlikle ÖYLEYİM!
+Neyse...
+Hadi gidip
+biraz eğlenelim!
+
+// GAME HUMMER
+
+Ne kadar da güzel büyük bir tuş.
+Gerçekten basmak istiyorum.
+Basabilir miyim?
+
+Kendine hakim ol, ona da geleceğiz.
+Yeterli vakit varsa tabii.
+Şimdi, otur!
+// Player sit
+Peki
+Şimdi ne oluyor?
+Tuşa basabilir miyim?
+
+Ha ha!
+Bu oyuna bayılıyorum!
+Ama bir şey eksik.
+Çantamda bir yerlerdeydi!
+Bekle bir dakika.
+Ehhmmm!
+Şey...
+Bunun bir yetişkin oyunu olduğunu
+biliyorsun değil mi?
+
+Anlamadım?
+
+Beynin biraz geç işliyor galiba.
+Bu kunduzları saklandıkları yerden çıkarmak için...
+
+Cidden mi?
+Buralarda hiç kunduz göremiyorum...
+
+Kunduz mu?
+Tamam boşver.
+Oynayalım olur mu?!
+
+Yok.
+
+Hadi ama!
+Ne oynadığımızı biliyor musun ki?
+
+
+// How play hammer game
+Sayıları gördün mü?
+O sayaç.
+Geri sayım bittiğinde,
+sana basıp
+basmaman gerektiğini söyleyecek.
+Yavaş kalırsan,
+ya da erken davranırsan,
+Kafana çekici yersin!
+
+Nasıl yani bana vuracak mısın?
+
+Neyse,
+Başlayınca anlarsın.
+
+// Kick player 1
+Of!
+Az kendini tutamaz mıydın?
+Acıttı mı?
+Hayır.
+O zaman devam edelim!
+
+// Kick player 2
+Tamam,
+alışmaya başladım.
+Gözüm üzerinde
+Sakın alışayım deme!
+
+// Kick player 3
+Bunun bana göre olduğundan şüpheliyim.
+Ha ha!
+Şahaneyim!
+Mükemmelim!
+Ve sevimliyim!
+
+// Kick MitaCap 1
+Ah, sen!
+Tamam,
+Kıçını tekmeleyeceğim!
+
+// Kick MitaCap 2
+Ya, yine mi kaybettim!
+Acıtmıyor mu?
+Tabii ki acıtmıyor! Oyuncak bu!
+Sen kazandın.
+
+// Kick MitaCap 3
+Bu oyun o kadar da kötü değil galiba.
+Eğlenceli, değil mi?
+Ben de seviyorum!
+Sen de artık benim ırz düşmanımsın!
+
+// GameHammer End
+Bu kadar mıydı?
+Evet, bu kadardı!
+Hadi gidelim.
+
+
+
+
+
+
+// GAME DANCE
+
+Bu dans pedi mi?
+Küçücük...
+
+
+Vuu huu!
+Dans edelim mi?
+İlk olarak,
+Bir şarkı seç!
+
+Hadi bununla başlayalım.
+
+Tamaam!
+İlk ben başlıyorum!
+Nasıl yapıldığını göstereceğim!
+
+// MitaCap StopDance 1
+Huff!
+Ne düşünüyorsun?
+Benim rekorumu kırabilir misin?
+Hadi, senin sıran!
+
+// MitaCap StopDance 2
+Ah!
+Bu nasıl?
+Senin sıran!
+
+// MitaCap StopDance 3
+Tıps, tıps, tıps, tıps!
+Tamam,
+Sahne senin!
+
+// MitaCap = Lose 1
+Ha ha!
+Patron kimmiş bakalım?!
+
+// MitaCap = Lose 2
+Hoff!
+Üç tuş,
+ve benim çabuk ellerim!
+
+// MitaCap = Lose 3
+Belki de,
+kıçının üstüne otursan
+Daha yüksek skor alırsın. Ha ha!
+
+// MitaCap = Win 1
+Şahane!
+Açıkcası, bu kadar
+ilerleyeceğini düşünmedim!
+
+// MitaCap = Win 2
+Hadi be!
+Şu hareketlere bak!
+Aferin! Güzel!
+
+// MitaCap = Win 3
+Bam!
+Ritmi hissedebiliyorsun!
+Doğal bir dansçısın!
+
+// MitaCap = Draw 1
+Sen!
+Ben!
+Bir takım gibiyiz!
+
+// MitaCap = Draw 2
+Resmen birbirimize bağlıyız!
+Mükemmel bir düet!
+
+// MitaCap = Draw 3
+Sadece
+bir hata ve
+kaybetmiştin!
+
+// MitaCap Next? 1
+Eee,
+Bir tur daha atalım mı?
+
+// MitaCap Next? 2
+Güzel, son bir kez daha
+dans edelim mi?
+
+// MitaCap Endgame
+Hadi hadi,
+yeterince dans ettik!
+
+// Just talk
+// Photo
+Güzel fotoğraflar.
+Neşeli birisin değil mi?
+
+Evet, OLDUĞUM gibiyim!
+Bu bok çukurunda doğru yolu gösterdim! Boom!
+
+Ehm... Kime? Tam olarak.
+
+Soruyor musun bunu?
+Kime ne?! Eminim hepsi kördür!
+
+// CutBoard
+Vay.
+Şey, biraz fazlalar.
+Ne için ki?
+
+Sence ne için?
+Tabii ki de şahane şeyler yapmak için!
+Şey gibi...
+Havuç doğramak,
+ve şey.
+Havuç doğramak,
+ve şey....
+
+Tamamdır, aldım cevabımı.
+
+Şimdi dürüst olmak gerekirse,
+Tahta bug-g landı... Ne demekse artık...
+Ve bu da onun yazdığı tek şey!
+
+// Books
+Hepsini tekrar tekrar okuyor musun?
+Sıkıldığın için mi?
+
+Yok, ben kitap sevmem!
+Ben birşeyler yapmayı severim!
+
+Bu da olaylara bakmanın bir yolu.
+Ama teori olmadan...
+
+Bum - hareket, itiş, çekiş, anladın mı?
+Kitaplar kağıttan ibaret. Ben anı yaşamak istiyorum!
+Benimle kalsaydın eğer,
+çok fazla şey yapardık!
+Eminim ki yapardık...
+
+// Fruits
+Meyveler gerçek mi?
+Şahane duruyorlar.
+Çürüyorlar mı?
+
+Elmaları mı kastediyorsun?
+Çürümeye fırsatları olmuyor.
+Çünkü hepsini yiyorum!
+Sonra yeniden çıkıveriyorlar...
+
+// Photo and cat
+Ne kadar da sevimli bir kedi.
+
+Lezzetli midir?
+
+Anlamadım?
+Herhalde kedi yemezsin.
+
+Ahh, aptal seni!
+Yenmez tabii!
+Demek istediğim,
+daha önce hiç bir tane görmedim!
+Gerçek bir tane yani.
+Sadece internetteki fotoğrafları.
+Sevimliler ama değil mi?
+
+Evet gerçekten sevimliler.
+Kedileri seviyorum.
+
+// Mita Kind with ring
+Bu nedir?
+
+Yüzük arayüzü,
+Rotayı değiştiriyorum.
+
+Uhm, ama sadece daire etrafında dönüyorsun?
+
+Öyle gözüktüğünü biliyorum.
+Bana göre, veri aktarımı yapıyorum.
+
+Uzun sürer mi?
+
+Sessiz ol! Beni rahatsız etme.
+O zaman hızlı bitebilir.
+
+Peki,
+O zaman seni sürekli rahatsız edersem,
+uzun mu sürer yani?
+
+Ah, Cappie,
+Keşke hafızanı geri getirebilsek...
+
+Her şey çözülür...
+
+Harika olurdu!
+
+Harcayacak zamanım yok,
+çekirdeğe gitmeliyim.
+
+Ben de gelebilir miyim?
+
+Yani, bilmiyorum...
+
+Gelemez miyim?
+
+Korkarım ki hayır.
+
+// PlayerChibi
+Geç kaldım... çok geç!
+Yine çok fazla yedim...
+Ya, yine mi iş?
+Yarın günlerden neydi?
+Bilgisayar nerede?
+Zamanında teslim edemezsem beni kovarlar!
+Her şeyi kaydetmiş miydim?
+Beni kimse sevmiyor mu?
+Nereye gidiyoruz?
+Hey!
+Sabrım tükenmeye başladı...
+Daha çok çalışmalıyım...
+Hiçbir şeyi başaramıyorum!
+Telefonum nerede?
+Eem...
+Dün ne oldu?
+Bugünün sonu yok mu?
+Hiya?
+Boş yatak var mı?
+Ne yapmalıyım?
+Zamanında teslim edemeyeceğim...
+Problem ne anlayamıyorum...
+Duvar var mı?
+20 dakika dinlensem yeter...
+Uyumak sadece ezik işi!
+Yıkanıp işe başlama zamanı!
+Açım!
+Bu kötü oldu, çok kötü.
+
+// Player is gone 1
+Ehm...
+
+Ahahaha.
+
+Evet...
+Aldı
+ve gitti.
+
+Çok garip!
+Ve komik :D.
+
+Hadi ya
+[player], N'apıyorsun?
+
+// Player is gone 2
+N'oldu?
+
+Yine mi gidiyorsun?
+
+Peki!
+Peki, seni affediyorum.
+
+[player], Yanımıza gelir misin!
+
+// Don't pay attention
+Benimle ilgilenmedi bile.
+Sıkıcı...
+
+// quest Cap 1
+Planın nedir?
+
+Planım mı?
+Ne planı?
+
+Ah, tabii.
+Hafızanı kaybetmiştin.
+
+Garipsiniz, arkadaşlar!
+Bir şey mi hatırlamalıyım gerçekten?
+Benimle uğraşıyorsunuz derdim de.
+Ciddi suratlarınıza bakınca...
+Anlayamıyorum.
+
+// quest Cap 2
+Birebir kopyanı görmek
+nasıl hissettiriyor?
+Yüzüklü olandan bahsediyorum.
+
+Evet, ona bağıracaktım da.
+Çok şaşırdığımdan yani.
+Vay anasını! Bir klonum var!
+Ama anlaşılan ben daha eğlenceliyim.
+Daha iyiyim yani :).
+Şu surata bak...
+
+Ben de buradayım.
+Dediklerini duyuyorum.
+
+// quest Cap 3
+Şu şapkayı takmak sıkmıyor mu?
+Eldivenler de terletmiyor mu?
+Niçin çıkartmıyorsun?
+
+Ehm...
+Ne kadar da şakacısın!
+Belki de başka bir şeyi çıkarmalıyım? :)
+
+Şaka yapmıyordum.
+Peki.
+
+// Carrot
+Hay.
+Çok fazla havuç!
+Nasıl da komik bir hata!
+Ha ha ha!
+
+// DoorExit
+Dur, bekle!
+Oraya bakmasan iyi olur...
+Sır olarak kalsın :).
+
+Ne var ki?
+
+İki kişinin bildiği sır, sır değildir.
+Sırlar saklanmak içindir.
+
+He hm.
+Niye kendini yırttığını anlayamadım?
+
+// Tetris
+Vay!
+Bu nedir?
+Konsol mu?!
+Bir bakayım!
+
+Hop.
+
+Bunda ne yapıyorsun?
+
+Para topluyorsun,
+ve kurbağalardan kaçıyorsun.
+
+Sıkıcıdan da öte geliyor.
+Buna sahiden oyun mu diyorsun?
+
+// Tetris again
+Onu nereden çıkardın?
+Sana geri vermedim değil mi?
+Çok garip.
+
+// TV
+Ehh!
+Başlıyoruz,
+Bir hata buldun!
+Videoyu açması gerekiyordu
+ama onun yerine,
+televizyonu açıp kapıyor.
+Havalı değil mi?
+
+// Player sit
+Sanırım sadece bekleyeceğim.
+
+Ne yapıyorsun?
+Uyan!
+Hadi eğlenelim :).
+
+// Goodbye 1
+Şu kapıdan,
+Koridora yürü.
+
+Görüşürüz!
+
+// Goodbye 2
+Gitme zamanın, [player]!
+Git, korkma!
+
+Ben seni asla
+yalnız başına bırakmam!
+O yüzden benimle kal!
+
+Cappie!
+Ciddiyeti koruyalım.
+
+Off.
+
+// Goodbye 3
+Niye dikiliyorsun?
+Zamanımız tükeniyor.
+
+Selam!
+Şey, yani görüşürüz!

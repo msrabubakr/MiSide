@@ -1,0 +1,6 @@
+Lihat sekeliling.
+Temukan objek yang diperlukan dan letakkan pada scanner.
+Scan objek dan nyalakan mesin.
+Pergilah ke panel listrik di dekat pintu utama.
+Temukan dan kembalikan baterai yang hilang ke dalam mesin.
+Nyalakan mesin.

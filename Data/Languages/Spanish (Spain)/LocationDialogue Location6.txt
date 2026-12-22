@@ -1,0 +1,150 @@
+
+¿Mita?
+
+¿Cómo diablos llegaste aquí?
+
+Eres Mita, ¿no?
+Pero hay algo que no me cuadra...
+
+Veo que eres muy observador.
+Y tienes razón.
+No soy la Mita que conociste antes.
+Ten cuidado, la otra Mita está tramando algo
+siniestro.
+
+¿Eh, algo siniestro?
+
+No hay tiempo para explicaciones
+si salimos de esta te lo contaré todo.
+Consigue la llave, está al lado del sofá.
+
+Pero...
+
+¡Guarda tus preguntas para más tarde!
+Dame la llave.
+Toma este anillo.
+¿Cómo?
+¿Quieres salir de aquí, no?
+A ver, claro que sí...
+Entonces póntelo.
+Es un artefacto útil.
+Probablemente lo necesitarás pronto.
+
+Si tu lo dices...
+Por cierto, yo 
+[player].
+
+Mmm,
+[player].
+Soy Mita.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+¡Mira eso!
+Recógelo.
+
+¿Estamos viendo una grabación?
+¿Quién es el que está con ella?
+
+Eso está pasando en este mismo momento.
+Es otro jugador.
+Lo está usando.
+Ella no dudará en...
+convertirte en un cartucho también.
+
+¡Necesito salir de aquí lo antes posible!
+Y tú también.
+
+Sí, tenemos que escapar de aquí.
+
+Entonces, ¿estás diciendo
+que ella lo está usando a él?
+Si saco el cartucho, ¿qué pasa?
+
+Si lo sacas, podrías...
+dañar irreversiblemente el cartucho.
+Lo que significa que...
+El jugador moriría.
+
+...
+¿Qué pasa si simplemente lo apago?
+
+¡Oh! eso podría funcionar...
+Vale la pena intentarlo. ¡Hay un botón de encendido rojo!
+¿Lo ves?
+¡Lo encontré!
+¡Púlsalo!
+
+// MitaKind quest 2
+Tengo que quedarme.
+Hay preguntas que necesito hacerle,
+para saber más sobre ella.
+Aunque es poco probable que ella acepte.
+
+// MitaKind quest 3
+Si te digo la verdad, esta es mi versión.
+Yo estaba haciendo compañía a un jugador,
+cuando algo cambió de repente.
+Entonces la otra apareció...
+y convirtió al jugador en un cartucho
+y me encerró aquí.
+
+Espera, ¿ella lo convirtió en un cartucho?
+¿Puede si quiera hacer eso?
+¿Pero por qué?
+¿Para qué necesita a los jugadores?
+
+Es obvio, ¡está loca!
+¡Solo está juegando con todos nosotros y usandonos para sus propias maquinaciones!
+convirtiendo a los jugadores en cartuchos...
+Algunos ni siquiera se dieron cuenta de lo que les estaba pasando...
+y si se dan cuenta, no se arman de valor para luchar.
+Eso sí que es un giro de guión oscuro...
+¡Tienes que ayudarnos!
+¿Yo? ¿Pero cómo?
+¡Te necesito!
+¡Si nos ayudas, te compensaré!
+Esta podría ser nuestra única oportunidad.
+El anillo te llevará a la versión correcta del juego.
+Te veré allí.
+
+// MitaKind quest 4
+Sigo sin entenderlo del todo,
+lo que vi allá arriba...
+esa Mita...
+¿Estaba tratando de matarme?
+
+¿Matarte?
+Ella tiene un destino peor que ese planeado para ti.
+¡Tienes que darte prisa!
+
+// Hide!
+¡Oh, mierda! ¡Escóndete!
+Espera, ¿qué...?
+¡Date prisa, ya viene!
+¡Si sigues el anillo, te llevará a un lugar seguro!
+
+
+Bueno, bueno, ¿me dirás dónde está?
+
+¿Por qué debería?
+No lo matarás, ¿verdad?
+
+Ah, entonces te niegas a decírmelo.
+Ja, me gustan los desafíos.
+Sé que se esconde por aquí, en algún rincón.
+
+¿Por qué eres tan mala con nosotras?
+¿Ni siquiera me dirás qué está pasando?
+Además...
+¿para qué necesitas a los jugadores?
+¡No son tus juguetes!
+¿Qué coño te pasa?
+
+¡Ya es suficiente, calladita estás más guapa muñeca!

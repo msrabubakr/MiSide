@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Treba mi nečija pomoć ovde.
+Nadam se da ova Mita ovde ne ujeda...
+
+Na šta ja gubim vreme...
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, probudi se!
+Mita!
+
+Mita, buđenje!
+Treba mi tvoja pomoć.
+
+Ko si tiiii?
+
+Treba mi pomoć sa prekidačima.
+
+Kakvim prekidačima?
+Pusti me da spavam...
+Ili mi skuvaj kafu.
+
+Aparat za kafu je tamo.
+Mita?
+Mita!
+
+
+
+// Player gives away the coffee
+Mita,
+Evo tvoje kafe.
+
+
+
+// MitaDreamer exercise
+Prekidači,
+kažeš?
+
+Da.
+
+Otkud znaš za njih?
+Mislim, ne znam što i pitam...
+Imajući u vidu da si ovde,
+verovatno već znaš puno toga...
+
+Samo malo,
+moram da sednem.
+
+I?
+
+Ne znam šta da kažem...
+Ali moram da nastavim da idem dalje,
+moram da pratim prsten.
+
+Imaš njen prsten?
+Nije ni čudo
+kako si pronašao ovo mesto.
+
+Tako je.
+Dakle, hoćeš li mi pomoći?
+Sa prekidačima?
+
+Naravno.
+Hoću.
+Pomoći ću ti sa prekidačima...
+
+
+Mita, aman...
+Hajde već jednom.
+
+Uh?
+Aha.
+Hajmo.
+
+
+// MitaDreamer fall
+Ustaj.
+Je l' ti se toliko spava?
+
+// MitaDreamer again sleep
+Budi se.
+Stigli smo.
+
+
+// Switches
+Okej,
+spremna sam.
+
+Takođe.
+
+U redu.
+Počeću
+odbrojavanje.
+I povući ćemo polugu u isto vreme.
+Važi?
+
+Samo ostani budna, u redu!
+Može.
+
+
+3
+2
+1
+
+// Player lose 1
+Zamislio si se?
+Hajde,
+još jednom...
+
+// Player lose 2
+Još jednom?
+Hajde,
+Hoću...
+Hoću da se uspavam ovde...
+
+// Player lose 3
+Jedva ostajem budna...
+
+
+
+Super,
+hvala ti, Mita.
+
+Mhm.
+
+
+Vrata su...
+tako...
+spora...
+
+
+Idem na spavanje...
+
+// Why kitchen?
+Šta ćemo u kuhinji?
+Ako zaspim na hladnom podu,
+ti si kriv.
+
+// Why bathroom?
+Ne shvatam...
+sa kakvim prekidačima treba da ti pomognem ovde?
+
+// Put button
+Ništa se nije desilo?
+Šta će onda ovo dugme ovde?
+
+// Cofee
+Još malo kafe?
+Ili ćeš se opet uspavati.
+
+Šta?
+Neee...
+Ova kafa je odvratna...
+Potpuno sam u redu...
+
+// Button
+Mita? Dugme ne radi... čuješ li me?
+Halo?

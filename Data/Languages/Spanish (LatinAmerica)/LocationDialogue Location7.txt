@@ -1,0 +1,837 @@
+
+¡Lo lograste!
+
+¿Qué es este lugar?
+
+Muéstrame el anillo.
+Bien...
+Aquí tienes.
+Creo que... debemos aclarar algunas cosas.
+// If the player did not approach the good Mitya and decided to play a race - Mita Kind
+Estuve... esperándote todo este tiempo
+¡¿y prefieres jugar un juego de carreras?!
+Da igual, sólo ven aquí...
+// If the player talked to Mita first, and went through the game to the end - Mita Kind
+Felicidades, ¡ganaste!
+¡Yo también lo he jugado!
+Hasta intenté obtener todos los logros
+¡juntado todas las monedas y obteniendo el primer lugar!
+¡Y sí que fue difícil!
+Me tomó años acostumbrarme a los controles.
+
+// Quest 1 (Should I trust you?)
+Para empezar, yo sí estoy cuerda...
+a diferencia de otras.
+Además,
+soy la persona más amable que encontrarás por aquí, cariño.
+No planeas dejarte atrapar por ella, ¿verdad?
+Es una asesina a sangre fría. Tenemos que detenerla.
+
+// Quest 2 (How did I get here?)
+El anillo te trajo aquí.
+Es... un gran invento.
+Sólo el jugador que lo tenga
+puede encontrar su camino a la versión correcta.
+
+// Quest 3 (What is this place?)
+Los pasillos
+conectan con otras versiones.
+Está un poco vacío aquí.
+¡Ah! Escuché sobre una Mita
+que no pudo archivar su versión...
+La casa de esa Mita
+simplemente dejó de existir...
+Y se quedó a vagar
+por siempre en estos pasillos.
+Pobrecita...
+
+// Quest 4 (How did you end up here?)
+Sabes,
+ha pasado tiempo
+y gracias a ti,
+pude salir de esa maldita jaula
+y escapar de esa lunática.
+Eso es porque...
+puedo moverme entre versiones fácilmente,
+a diferencia de ti, cariño.
+
+// Quest 5 (What did you do with the ring?)
+He cambiado la ruta
+a la versión que necesitamos.
+Es la ruta más corta,
+y la más conveniente.
+Funciona así:
+tú abres una puerta y el anillo abre la barrera
+entre versiones.
+
+// Quest 6 (Are the passages dangerous?)
+He visto todo tipo de cosas extrañas
+desde que llegué
+a este juego...
+Todo aquí parece tranquilo,
+pero los pasillos se sienten...
+de todo, menos seguros.
+
+Estás en lo correcto, este lugar se está volviendo
+cada vez más impredecible.
+Pero ¡alégrate!
+Ya pensamos en todo,
+¡Será el camino más corto
+y mejor transitado que hay!
+
+De verdad espero que todo salga bien.
+Pero... ¿qué es lo que hay en estos pasillos?
+
+Pues,
+errores, bugs, anomalías.
+Algunas con vida.
+Que podrían atacarte apenas te vean...
+
+Err…
+Y... posiblemente otras Mitas hostiles.
+¿Existen más Mitas dementes?
+
+Sé de al menos una...
+La Mita Horrible.
+¡Ah! Para que sepas, ¡no fui yo quien la llamó así!
+Es sólo...
+una versión muy temprana de Mita.
+El mayor inconveniente con ella
+es que provoca el peor tipo de errores…
+Me preocupa que nos topemos con ella.
+Después de todo, es la más cercana a la versión cero...
+
+// Quest 7 (Will you help me get out?)
+No tengo una solución como tal...
+Pero de cualquier manera,
+logré traerte hasta aquí, ¿no es así?
+Además,
+no es que tengas otra opción 
+¡más que confiar en la Mita Amable!
+Pues ya que...
+
+// Quest 8 (You were talking about some kind of plan...)
+¡Sí! Tenemos que llegar al núcleo.
+Mi intuición me dice que ahí vamos encontrar la solución
+a nuestros problemas.
+
+¿Y por qué no vas tú? ¿para qué necesitas a un jugador?
+
+Por alguna razón, nosotras las Mitas
+no podemos entrar al núcleo.
+Sólo lo he llegado a ver desde fuera.
+Pero ustedes los jugadores son diferentes.
+Estoy muy segura que tú
+podrás llegar adentro.
+¿Quieres... escuchar el plan?
+Está bien.
+Perfecto.
+Entonces...
+Es hora de que te presente
+¡a la Mita Genial!
+Y... ya que siempre tiene esa gorra tan linda,
+Yo le puse el nombre de
+Cappie.
+He repasado el plan detalladamente junto con ella,
+para detener a la Mita Loca.
+Este es, ¡[player]!
+
+
+¡Buenas!
+Tú eres mi... ¿nuevo jugador?
+¿Cómo puedo llamarte?
+Mi nombre es...
+
+¡Espera un momento!
+Cappie, acaso...
+¿ya no puedes recordarme?
+
+¿Eh?
+¿Y quién eres tú?
+
+¡No puede ser!
+Ah... ay no, [player]…
+creo que ella estuvo aquí.
+La Mita Loca...
+¡Oye, Cappie!
+Tienes que recordar, ¡por el bien de todos nosotros!
+
+¿Recordar... el qué?
+Y... ¿por qué nos parecemos tanto?
+
+Uh, esto no está funcionando...
+Escucha, [player],
+¡las cosas no van
+exactamente de acuerdo al plan...!
+Se suponía que nosotros usaríamos el portal
+para hacer nuestro viaje muchísimo más rápido.
+Pero no podemos hacerlo funcionar sin la ayuda de Cappie.
+Y... nos hacen falta algunas partes...
+Quizás sea quisquillosa, pero piensa rápidamente.
+¿Y... ahora qué hacemos?
+Necesito pensar en algo más.
+¿Qué fue lo que le hizo la Mita Loca?
+
+Yo... creo que ella...
+la mató.
+¡¿La mató?!
+
+Sí, y una vez muerta...
+la Mita Genial simplemente se restablecería.
+Y regresaría a su configuración de fábrica,
+olvidando todos sus recuerdos...
+Lo que significa...
+que nuestro plan no funcionará.
+
+Eso es horrible...
+aunque es mejor que desaparecer para siempre, supongo...
+¿Pero cómo puede ocurrir eso?
+¿Y qué hay de nosotros los jugadores?
+¿Si morimos se restablecerían nuestras memorias?
+
+Tus recuerdos pueden ser restablecidos.
+Al menos... después de que te hayan convertido en un cartucho.
+Pero realmente ni siquiera yo sé
+qué ocurre cuando un jugador muere.
+
+De nuevo con los cartuchos... entonces, ¿cómo puedo saber
+si soy un cartucho o no?
+
+Acercate,
+voy a revisarte...
+// MitaKind check
+Uff, menos mal,
+aún no eres un cartucho.
+Eres un jugador que vive y respira.
+
+Esas son buenas noticias...
+
+Claro, pero... ¿qué haremos ahora?
+Déjame pensar...
+Vamos a tener que cambiar el plan entero.
+Hmm...
+Espera un segundo...
+¡Sí! ¡tengo una idea!
+¡Dame el anillo!
+
+Bien.
+Debo cambiar la ruta.
+
+¿Tienes alguna en mente?
+
+Escucha,
+tendrás que cruzar a través de otras versiones
+para así... poder llegar al núcleo.
+A toda velocidad, ¿entendiste?
+
+¿Y tendré que ir yo solo?
+Pero no conozco el camino, ni siquiera sé cómo llegar ahí.
+
+Te ayudaré todo lo que pueda,
+tanto como la situación me lo permita.
+Te daré las indicaciones y,
+daré todo mi esfuerzo.
+Entonces veremos qué hacer...
+De momento, juega con Cappie por un rato.
+Dame unos... diez minutos.
+
+// MitaKind ready, if player near
+Muy bien.
+¡Todo listo!
+// MitaKind ready
+Oye, [player],
+ven aquí.
+// MitaKind ring
+Toma esto.
+Lo siento, [player].
+Tendrás que ir solo por ahora,
+necesito investigar a fondo lo que está pasando aquí.
+Mi plan era realmente perfecto...
+Pero ahora estamos peor.
+Necesito saber qué fue lo que salió mal,
+y dónde están las partes faltantes...
+Intentaré encontrarlas.
+Quizás... aún podamos construir el portal.
+No hay tiempo que perder.
+La Mita Loca sabe de este lugar,
+y quedarse aquí sería muy arriesgado.
+¡Buena suerte, [player]! ¡Nos vemos pronto!
+
+Bien...
+Sólo espero vivir lo suficiente para vernos de nuevo...
+
+
+
+
+
+
+
+
+
+
+// Chibi players
+¿Por qué?
+¿Quién soy?
+¡Quiero irme a casa!
+¿Cómo?
+¿Por qué?
+
+¿Pero qué...?
+
+// LimpingPerson
+Tú eres...
+¿una persona real?
+
+¡Ugh! ¡hola...!
+¿...Eres nuevo?
+¿Nuevo?
+Eres... del mundo real, ¿verdad?
+
+Lo soy...
+Eh, ¿tú estás bien?
+
+No es nada grave, tranquilo.
+Creo que llevo un año aquí,
+y estoy muy bien.
+Bien... ¿qué es este lugar?
+Parece un espacio liminal... entre versiones del juego.
+¿Sabes cómo salir de aquí?
+
+No... te puedo asegurar... nada.
+Además, no me quiero ir.
+No me hace falta.
+¿Por qué no?
+Cállate. Tengo prisa.
+Mi amada Mita... espera por mí.
+Debo... encontrarla...
+Hasta nunca.
+¡Oye, espera!
+¡Piérdete!
+
+//Cappie
+¡Lo escuché todo!
+No sé realmente lo que está pasando,
+¡pero suena interesante!
+Creo
+que ya sabes quién soy yo, ¿verdad?
+¡Soy Mita!
+Pero... ¡obviamente no la misma que está ahí!
+Sabes a lo que me refiero, ¿verdad?
+Porque aquí tengo
+MIRA
+¡ESTA GORRA TAN GENIAL!
+Y TAMBIEN ¡TADAAN!
+¡ESTOS LINDOS GUANTES! 
+¡Pero eso no es todo!
+¡También tengo esta increíble guitarra eléctrica!
+¡La amo taaaaaaaaaaaaaaaaaaaaaaaanto!
+¿Quieres que... toque una canción?
+
+// MitaCap Guitar Yes
+¡Ja!
+Ven aquí, mi preciosa...
+¡Todo listo!
+Bueno... honestamente creí que podría tocarla mejor.
+Oh, ¡bueno!
+// MitaCap Guitar No
+Ah, está bien.
+
+
+Oye,
+¡sí que estás llena de energía!
+
+¡LO ESTOY!
+¡CIERTAMENTE LO ESTOY!
+Ahora...
+vamos
+¡a divertirnos un poco!
+
+// GAME HUMMER
+
+¡Pero qué botón tan grande!
+Quiero presionarlo.
+¿Puedo?
+
+Claro.
+Pero aún no es el momento
+Primero, ¡toma asiento!
+// Player sit
+Bien.
+¿Y ahora qué?
+¿Ya puedo presionarlo?
+
+¡Jajaja!
+Cómo me... ¡encanta este juego!
+Pero... nos falta algo.
+¡Está en algún lugar en mi inventario!
+Espera un momento...
+¡Oopsie!
+Bueno...
+Ya sabías...
+que este es un juego para adultos, ¿no?
+
+¿Qué es eso?
+
+¿Acaso no lo sabes?
+Con esto golpeas a los topos cuando muestran su cabeza.
+
+¿En serio?
+No he visto ningún topo aquí...
+
+¿Eh? 
+No te preocupes por eso,
+vamos a jugar, ¿está bien?
+
+Bueno.
+
+Entiendo...
+¿Sabes qué juego estamos jugando?
+
+
+// How play hammer game
+¿Ves los números?
+¡Ese es el contador!
+Cuando el tiempo se acabe,
+te dirá si debes,
+presionar el botón.
+Si eres muy lento,
+o si lo presionas cuando no deberías,
+¡te golpearé en la cabeza con el martillo!
+
+Espera, ¿vas a golpearme?
+
+Está bien,
+¡Puedes aprender sobre la marcha!
+
+// Kick player 1
+¡Auch!
+¿No piensas contenerte?
+¿Te lastimó?
+No.
+¡Entonces continuemos!
+
+// Kick player 2
+Muy bien,
+me estoy acostumbrando.
+¡No te confíes!
+¡Te voy a ganar!
+
+// Kick player 3
+No creo que esto sea para mí.
+¡Jajaja!
+¡Soy impresionante!
+¡Soy la mejor!
+Y también ¡muy linda!
+
+// Kick MitaCap 1
+¡Oh!
+Muy bien,
+¡Te patearé el trasero!
+
+// Kick MitaCap 2
+¡Perdí de nuevo!
+¿No te duele?
+Por supuesto que no, ¡es sólo un juguete!
+¡Felicidades, ganaste!
+
+// Kick MitaCap 3
+Este juego no está tan mal, jaja.
+Es divertido, ¿no?
+¡A mí también me gusta!
+¡Y ahora, tú eres mi nuevo rival!
+
+// GameHammer End
+¿Eso es todo?
+Sí, ¡eso es todo!
+¡Vamos!
+
+//Dance Eliminado
+Canciones
+Electronic Anthem - T+pazolite
+Get lucky - Daft Punk
+
+
+// GAME DANCE
+¿Eso es un piso de baile?
+Es tan pequeño...
+
+
+¡Whoo-hoo!
+¿Bailamos?
+Para empezar,
+¡elige una canción!
+
+Empecemos con esta.
+
+¡Listo!
+¡Déjame ir primero!
+¡Te mostraré cómo se hace!
+
+// MitaCap StopDance 1
+¡Uff!
+Entonces,
+¿crees poder romper mi récord?
+Vamos, ¡es tu turno!
+
+// MitaCap StopDance 2
+¡Ah!
+¿Qué tal eso?
+¡Es tu turno!
+
+// MitaCap StopDance 3
+¡Pim, pum, pam, pam!
+Muy bien,
+¡a la pista de baile!
+
+// MitaCap = Lose 1
+¡Jajaja!
+¡Mira quién manda ahora!
+
+// MitaCap = Lose 2
+¡Phew!
+Con tan sólo tres botones,
+¡y mis dos piernas!
+
+// MitaCap = Lose 3
+Quizás,
+si te sientas sobre los botones...
+¡obtengas un mayor puntaje! ¡Jajaja!
+
+// MitaCap = Win 1
+¡Impresionante!
+¡La verdad no esperaba
+que tú pudieras hacerlo!
+
+// MitaCap = Win 2
+¡Wow!
+¡Qué buenos movimientos!
+¡Buen trabajo! ¡Excelente!
+
+// MitaCap = Win 3
+¡Bam!
+¡Puedes sentir el ritmo!
+¡Eres un bailarín nato! 
+
+// MitaCap = Draw 1
+¡Tú!
+¡Y yo!
+¡Somos el mejor equipo!
+
+// MitaCap = Draw 2
+¡Los hilos del destino nos unen!
+¡Somos el dúo perfecto!
+
+// MitaCap = Draw 3
+Si cometes
+un solo error
+¡vas a perder...!
+
+// MitaCap Next? 1
+¿Y bien?
+¿qué tal otra ronda?
+
+// MitaCap Next? 2
+Hagámoslo.
+¿Qué tal otro baile?
+
+// MitaCap Endgame
+¡Vamos, vamos!
+¡Ya bailamos suficiente por ahora!
+
+// Just talk
+// Photo
+Esas son unas fotos asombrosas.
+De verdad eres el alma de la fiesta, ¿eh?
+
+Sí, ¡yo soy lo que SOY!
+¡Yo les mostré QUIÉN es la reina de la casa! ¡¡BOOM!!
+
+Um... ¿demostrarle a quién, exactamente?
+
+¿A quiénes?
+Pues... ¡eso no es lo que importa ahora!
+
+// CutBoard
+Wow,
+Hay, am... tantos.
+¿Para qué son?
+
+¿Para qué crees? 
+Todo es... ¡¡para hacer cosas increíbles!!
+Como...
+cortar zanahorias,
+y también
+cortar zanahorias,
+y también...
+
+Bueno, ya entendí.
+
+Siendo honesta,
+la tabla se bugueó y sonó como ¡ta-ta-ta-ta...!
+¡y ahora hay muchas!
+
+// Books
+¿Ya te los leíste todos?
+¿Producto del aburrimiento, no?
+
+Ugh... ¡no me gustan los libros...!
+¡Prefiero hacer cosas!
+
+Es una forma de verlo,
+pero sin la teoría...
+
+Movimiento, habilidades motoras, sensaciones, ¿sabes?
+Los libros sólo son papel, ¡a mí me gusta vivir el momento!
+Si tan sólo pudieras quedarte conmigo,
+¡podríamos hacer tantas cosas!
+Estoy seguro que podríamos...
+
+// Fruits
+¿La fruta es real?
+Se ven increíbles.
+¿Alguna vez se echaron a perder?
+
+¿Hablas de las manzanas?
+No se echan a perder porque,
+¡me las como todas!
+Y entonces... ¡ellas reaparecen...!
+
+// Photo and cat
+Qué lindo gatito.
+
+¿Crees que sepa bien?
+
+Espera, 
+los gatos no se comen.
+
+¡Sí que eres un tontito!
+¡Eso ya lo sé!
+Sólo decía
+¡que nunca he visto a ninguno!
+Al menos, uno real.
+Sólo he visto fotos en internet.
+Son lindos, ¿no crees?
+
+Sí, son muy lindos.
+Me encantan los gatos.
+
+// Mita Kind with ring
+¿Qué es eso?
+
+Es la interfaz del anillo,
+estoy cambiando la ruta.
+
+Um, ¿no estás... yendo en círculos?
+
+Sí, para ti podría parecer eso.
+Para mí, es una transferencia de datos.
+
+¿Te tomará mucho?
+
+¡No me interrumpas!
+O tardaré más tiempo.
+
+Aaah...
+entonces si te sigo interrumpiendo,
+¡¿él se quedará más tiempo con nosotras?!
+
+Ay, Cappie...
+¿por qué tuviste que olvidarlo todo...?
+
+Todo saldrá bien...
+
+¡Maravilloso!
+
+No tenemos tiempo que perder.
+Tenemos que ir al núcleo.
+
+¿Yo también puedo ir?
+
+Bueno, no lo sé...
+
+¿Entonces no puedo?
+
+Me temo que no.
+
+// PlayerChibi
+Voy tarde... ¡súper tarde!
+Y comí de más...
+Gah, ¿trabajo de nuevo?
+¿Qué fecha es mañana?
+¿Dónde está la computadora?
+¡Van a despedirme si no lo termino a tiempo!
+¿Guardé todo?
+¿Acaso nadie me ama?
+¿A dónde vamos?
+¡Oye!
+Estoy perdiendo la paciencia...
+Debo trabajar más duro...
+¡No puedo terminar nada!
+¿Dónde está mi teléfono?
+Um...
+¿Qué pasó ayer?
+¡El día de hoy simplemente no termina!
+¿Hola?
+¿Tienes una camilla libre?
+¿Qué debería de hacer?
+No podré terminarlo a tiempo...
+No puedo encontrar cuál es el problema...
+¿Alguna sugerencia?
+Un descanso de 20 minutos estaría bien...
+¡Dormir es para perdedores!
+¡Hora de ducharme y ponerme a trabajar!
+¡Tengo hambre!
+Esto es malo, muy malo.
+
+// Player is gone 1
+Eh...
+
+¡Jajajajajaja!
+
+Sí...
+Él...
+¿se fue sin más?
+
+¡Es muy raro!
+Y divertido :D
+
+Oye, regresa ¿sí?
+[player], ¿qué estás haciendo?
+
+// Player is gone 2
+¿Qué pasa?
+
+¿Te vas otra vez?
+
+¿Qué?
+Ah... bien, te perdonaré.
+
+[player], ¡regresa con nosotras!
+
+// Don't pay attention
+¡Ni siquiera me miró!
+Qué aburrido...
+
+// quest Cap 1
+¿Qué planeabas?
+
+¿Planear?
+¿Planear qué?
+
+Ah, cierto.
+Olvidé que, perdiste tus recuerdos.
+
+¿Están bromeando, no?
+¿¡De verdad debería recordar algo!?
+¡Creo que ustedes están jugando conmigo!
+Pero... viendo esa expresión tuya...
+Aaayyyyy... ¡¡no lo puedo sabeeeer!!
+
+// quest Cap 2
+¿Cómo se siente
+ver una réplica exacta de ti?
+Ya sabes, como la que tiene el anillo.
+
+La verdad estaba apunto de gritarle,
+para sorprenderla.
+Algo como ¡miren! ¡un clon mío!
+Aunque, soy mucho más divertida.
+Eso me hace la más genial de aquí :)
+Sólo mira ese ceño fruncido...
+
+Ah... estoy justo aquí.
+Los estoy escuchando...
+
+// quest Cap 3
+¿No te cansa usar esa gorra?
+¿Y los guantes no te dan calor?
+¿Por qué no te los quitas?
+
+¿Eh...?
+¡Tú sí que eres muy gracioso!
+O... ¿quieres que me quite algo más? :)
+
+¡Lo estaba diciendo en serio!
+Oh, está bien.
+
+// Carrot
+Ooh,
+¡eso es un montón de zanahorias!
+¡Qué bug tan divertido!
+¡Jajaja!
+
+// DoorExit
+¡Espera un momento!
+Será mejor que no veas que hay ahí...
+Es un secreto.
+
+¿Qué hay ahí?
+
+Un secreto es un secreto,
+se-cre-to.
+
+Uh-huh.
+Ya veo.
+
+// Tetris
+¡Wow!
+¿Qué es eso?
+¿¡Una consola!?
+¡Déjame jugar!
+
+¡Ah!
+
+¿Qué haces en este juego?
+
+Sólo recolectas las monedas,
+y evitas a las ranas.
+
+Ah... eso suena TAN aburrido...
+¿En serio le llamas a esto un juego?
+
+// Tetris again
+¡¿Eh?! ¿De dónde sacaste otro?
+No es como que te lo haya regresado.
+¡Qué raro!
+
+// TV
+¡Wow!
+Bien hecho,
+¡encontraste un bug!
+Se supone que debe reproducirse un video
+pero en su lugar, la televisión sólo
+¡aparece y desaparece!
+Muy genial ¿no?
+
+// Player sit
+Creo que sólo esperaré.
+
+¿Qué haces?
+¡Vamos, levántate!
+¡Hora de divertirnos!
+
+// Goodbye 1
+Ve a través de esa puerta,
+te abrirá un nuevo pasillo.
+
+¡Bye-byeee!
+
+// Goodbye 2
+¡Es hora de que te vayas, [player]!
+Ve, ¡no tengas miedo!
+
+¡Yo nunca voy a
+dejarte solo, Jugador!
+Así que... ¡¡quédate conmiiiigoooo...!!
+
+¡Cappie!
+Esto es muy serio ¿lo entiendes?
+
+Uh...
+
+// Goodbye 3
+¿Qué haces ahí parado?
+¡Se nos acaba el tiempo!
+
+¡Hola!
+Ay, quiero decir ¡adiós!

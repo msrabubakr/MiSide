@@ -1,0 +1,19 @@
+// Nazwy utworów
+Cracker
+Bubble drink
+Balloon
+// Quest none
+Nieważne.
+// Quest "Mila Mita"
+Powinienem ci ufać?
+Skąd tu się wziąłem?
+Co to za miejsce?
+Jak się tutaj znalazłaś?
+Co zrobiłaś z pierścieniem?
+Czy te przejścia są niebezpieczne?
+Pomożesz mi uciec?
+Wspomniałaś o jakimś planie.
+// Quest Mita z czapka.
+Czyli nic nie pamiętasz?
+Co myślisz o Micie z pierścieniem?
+Zawsze nosisz tę czapkę?

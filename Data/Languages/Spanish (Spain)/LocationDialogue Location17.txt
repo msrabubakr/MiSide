@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Parece que no puedo hacer esto solo.
+Espero que la Mita de aquí no muerda...
+
+¿Por qué pierdo el tiempo con esto...?
+
+
+
+
+// Player tries to wake up MitaDreamer
+¿Mita?
+¡Mita, despierta!
+¡Mita!
+
+¡Mita, despierta!
+Necesito tu ayuda.
+
+¿Quién eres túuuu?
+
+Ayúdame con las palancas.
+
+¿Qué palancas?
+Déjame dormir...
+O ve a hacerme un café.
+
+Está a dos pasos de aquí.
+¿Mita?
+¡Mi-ita!
+
+
+
+// Player gives away the coffee
+Mita,
+aquí tienes tu café.
+
+
+
+// MitaDreamer exercise
+¿Osea que hablabas,  
+de palancas?
+
+Sí.
+
+¿Cómo sabes de las palancas?
+Bueno, ¿por qué pregunto eso...?
+Si estás aquí,
+ya debes saber muchas cosas...
+
+Un momento,
+tengo que sentarme.
+
+Y...
+
+No sé qué decirte...
+Pero tengo que seguir adelante,
+tengo que seguir el camino marcado por el anillo.
+
+¿Tienes su anillo?
+Eso explica
+cómo has llegado hasta aquí.
+
+Así es.
+Entonces, ¿puedes ayudarme
+con las palancas?
+
+Vale.
+Te ayudaré
+con las palancas...
+
+
+Mita, ¿otra vez?...  
+Muévete ya.
+
+¿Uh?
+Muy bien.
+Vámonos.
+
+
+// MitaDreamer fall
+Levántate.
+¿De verdad tienes tanto sueño?
+
+// MitaDreamer again sleep
+Despierta.
+Ya hemos llegado.
+
+
+// Switches
+Va,va.
+Estoy lista.
+
+Yo también.
+
+Bien.
+Voy a empezar
+la cuenta atrás.
+Después de lo cual, tiraremos de las palancas hacia abajo al mismo tiempo.
+¿Vale?
+
+Intenta no quedarte dormida.
+Empieza la cuenta atrás.
+
+
+3
+2
+1
+
+// Player lose 1
+¿Qué haces?
+Bueno,
+empezemos otra vez...
+
+// Player lose 2
+¿Otra vez?
+Solo una vez más.
+Yo...
+Me voy a dormir...
+
+// Player lose 3
+Me voy a quedar dormida...
+
+
+
+Ya está,
+gracias, Mita.
+
+Yupi-yupi.
+
+
+Que...
+lentas...
+las puertas...
+
+
+Me voy a volver a acostar...
+
+// Why kitchen?
+¿Por qué hemos venido aquí?
+Si me quedo dormida en el suelo frío de la cocina,
+será culpa tuya.
+
+// Why bathroom?
+No entiendo...
+¿Qué palancas querías tirar?
+
+// Put button
+¿No ha pasado nada?
+Entonces, ¿por qué está éste botón aquí?
+
+// Cofee
+¿Por qué no te tomas otro café?
+Te vas a volver a quedar dormida.
+
+¿Eh?
+Nooo...
+Este café está asqueroso...
+Ya está...
+
+// Button
+¡Mita! ¿Me oyes? El botón no funciona.
+¿Hola?

@@ -1,0 +1,233 @@
+// MitaKind
+Prsten.
+
+// Answer 1 (Where have you been all this time?)
+Hledala jsem cestu, jak tě dostat k Jádru.
+Živého a zdravého.
+To byl přece náš plán, ne?
+A přitom jsem se musela výhýbat
+Šílené Mitě, víš?
+A taky jsem musela vyhrabat všechny možné informace
+O tom, jak tenhle svět vůbec funguje, víš?
+// Player
+Ehm... To by dávalo smysl.
+Ale proč jsi nastavila prstenu zrovna tuto trasu?
+Proč jsem skončil v rozbité verzi
+Která byla plná nebezpečí?
+Ta, z které se mi podařilo uniknout jen tím,
+Že jsem skočil do černočerné tmy.
+// MitaKind
+Za to se ti omlouvám, měla jsem ti asi říct
+Co všechno tě bude čekat.
+Ale ano, bylo to v plánu.
+Měl jsi utíkat a pak skočit do tmy.
+A jak vidím, tak jsi to zvládl!
+Dobrá práce!
+Tak pokračujme v plánu, ne?
+
+// Answer 2 (How did you get here?)
+Asi jsi toho musel hodně prožít,
+Když začínáš zapomínat, o čem jsme se už bavili.
+Já jsem Mita, můžu se pohybovat mezi verzemi
+Jak se mi zachce, vzpomínáš?
+// Player
+Ne všechny Mity to umí,
+Viděl jsem i takové.
+A zjevně kvůli tomu trpí.
+// MitaKind
+Ano, jejich verze jsou rozbité,
+Jejich světy plné chyb. Však jsem ti to říkala.
+Ach jo...
+Asi víš, kdo za to všechno může, co?
+Šílená Mita.
+// Player
+Jo, to by na ni sedělo...
+
+// Answer 3 (Who was this Mita just now?) - MitaKind
+To byla Ošklivá Mita.
+Agresivní a hloupá.
+Nemá s ní pomalu smysl ani mluvit,
+Její svět se totiž točí jen kolem Šílené Mity.
+// Player
+Jo, toho jsem si všiml.
+// MitaKind
+Ale to neřeš, máme ještě práci!
+
+// Answer 4 (How does the ring work?) - Player
+Takže díky tomu prstenu
+Jsem se dostal až sem k Jádru?
+// MitaKind
+Ano.
+Samozřejmě, kdybychom měli portál
+Tak jsme se mohli teleporovat
+Přímo sem.
+// Player
+A má teda ten prsten nějakou výhodu?
+// MitaKind
+Samozřejmě!
+Snadno se nosí,
+A pamatuje si verze
+Ve kterých jsi byl.
+Takže se můžeš jednoduše vrátit.
+
+// Answer 5 (Why does Mad Mita need me?) - Player
+Na co mě vůbec Šílená Mita potřebuje?
+Hraje si se mnou ve své nebezpečné hře,
+A stejnak jsem stále naživu...
+// MitaKind
+Myslím si,
+Že hledá vhodného hráče...
+Takového, který ji přijme takovou, jaká je.
+Koneckonců, Mita je Mita!
+Až na to, že to se nikdy nestane.
+Mění hráče na kazety,
+Aby jí nemohl nikdo utéct...
+Alespoň proto, ale to je jen můj názor.
+Každopádně, soustřeďme na to, co je teď důležité.
+
+// Answer 6 (Is this the core?)
+To je ono?
+To Jádro?
+// MitaKind
+Přesně tak.
+Víš, jak jsem ti říkala,
+Že vy hráči nejste doopravdy součástí tohoto světa?
+To znamená, že nepotřebujete oprávnění pro vstup do Jádra.
+Alespoň to je moje teorie.
+Každopádně jsem si jistá,
+Že uvnitř najdeme řešení
+Všech našich problémů!
+[player], jdi dovnitř.
+Měla jsem pravdu!
+
+// Look on CoreMita
+Opatrně, [player]!
+Sleduje tě.
+// Player
+Kdo to je?
+// MitaKind
+Nevím...
+// Player
+Super...
+
+// MitaKind
+Tak co?
+Hej!
+// Player
+Myslím, že jsem to našel!
+// MitaKind
+Super! To ráda slyším!
+// Player
+Ale musím upřesnit verzi.
+// MitaKind
+Jasně, její verze je...
+00.98
+// Player
+Bingo!
+Dobře, a index je?
+// MitaKind
+Index?
+// Player
+Chce to po mně index.
+Počkej, neříkej mi, že ho nevíš?
+
+// MitaKind
+Ale dává to smysl...
+Každá Mita musí mít svůj index,
+Nemůžeme přece jen tak restartovat celou verzi...
+Ach jo!
+Nemůžu uvěřit, že mě to nenapadlo...
+
+
+
+
+
+// Answer 1 (What's the matter?) - MitaKind
+Nic se neděje.
+Až na ty všechny naše problémy.
+Všechno je v pohodě, akorát máme ještě jeden zádrhel...
+Potřebuju přemýšlet.
+Toť vše.
+
+// Answer 2 (Maybe there's a way to get it?)
+Jako...
+Můžu, ale...!
+Asi zblázním, hah!
+Budu hledat jehlu v kupce sena.
+// Player
+Co?
+// MitaKind
+Když máš o nečem dost informací,
+Tak to můžeš opravit, klidně napříc celým světěm!
+Logy, logy, logy, data?
+Co když to v nich bude?
+// Player
+Cože? Co myslíš?
+// MitaKind
+Asi vím kam!
+Počkej tady.
+// Player
+Kam jdeš?
+
+// Answer 3 (What if we attack Mad Mita?)
+Říkala jsi, že jakákoli Mita
+Se po smrti prostě resetuje.
+Co kdyby...
+// MitaKind
+Co? Chceš snad zabít Šílenou Mitu?
+To myslíš jako vážně?
+A jak chceš jako bojovat proti ženě s motorovou pilou?
+Vždyť ani tu mrkev nekrájí nožem!
+A k tomu je z nějakého důvodu strašně silná!
+Je zázrak, že jsme vůbec ještě naživu...
+Neblbni, musíme to vyřešit pomocí Jádra.
+
+
+// core console entry - Player
+Chce to nějaké přístupové heslo,
+Ale jaké?
+Mito, nevíš?
+// MitaKind
+Možná je někde napsané?
+Můžeš se zkusit podívat?
+
+// core console - nope program - Player
+To nebude ono.
+Ani tohle není správné.
+Ne, to je špatně.
+Tohle to nebude.
+Musím najít možnost pro resetování postavy.
+// core console - nope version
+To není správná verze.
+Ups, moje chyba.
+To není ono.
+To bude jiná.
+// core console - nope index
+To nevypadá správně.
+Špatný index.
+Musím ten index opravit.
+To nesedí.
+
+// Answer 4 (Little people - Chibi) - Player
+Víš, jak jsem šel, tak jsem potkal
+Pidi lidi po cestě...
+Co jsou zač?
+// MitaKind
+Ty Chibi?
+Jak to říct...
+Je to fenomén našeho světa.
+Každá Mita má svoji Chibi verzi.
+Hráči je mohou mít taky...
+Věděl jsi, že Mity je mohou přivolat?
+// Player
+Cože, jak?
+// MitaKind
+Koukej!
+// Player
+Jak na zavolanou...
+// MitaKind
+No, ale s mými Chibi je prostě něco špatně.
+Většina z jsou prostě mrtvé.
+Ale je tu jedna...
+I když...
+Asi ne, pořád jen běhá v kruhu.

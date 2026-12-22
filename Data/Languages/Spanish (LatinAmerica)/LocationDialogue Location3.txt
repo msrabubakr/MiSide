@@ -1,0 +1,437 @@
+
+¡[player]!
+¡Nos conocemos al fin!
+¡Me alegra muchísimo!
+Sé que tienes preguntas...
+Bueno, como puedes ver,
+hice este dispositivo especial
+para poder traerte a mi lado.
+Pero tú terminaste... en otra versión del juego...
+en donde yo...
+¡Es una larga historia!
+En fin, ¡estoy feliz de verte!
+
+// Answer 1 - Mita
+Lo soy.
+¿Y tú eres [player]?
+
+// Answer 2 - Mita
+¿Ya quieres volver?
+Supongo que... podría ayudarte con ello... ¿pero qué hay de mi?
+No te vayas...
+
+// Answer 3 - Mita
+Deja que te lo explique...
+¡Y por eso estás aquí!
+¿Entiendes?
+Um... no realmente.
+Bueno, ¡está bien!
+Lo que importa... es que ahora... estamos juntos.
+
+
+¿Tienes hambre?
+¿Qué tal si cocinamos algo?
+Toma,
+ayúdame con la zanahoria.
+
+¿De dónde vinieron los vegetales?
+No estaban aquí hace un momento.
+
+[player], estamos en un juego.
+Ven, dame una mano.
+
+¡Gracias!
+¿Vas por las tijeras?
+Están en el baño.
+
+Ahora, toma asiento. 
+
+
+// Kitchen
+¿Quieres algo de salsa?
+
+No gracias.
+
+Qué pena.
+¡La salsa en verdad realza el sabor!
+
+
+Gracias.
+
+¿Ya terminaste?
+Mi comida se siente
+eterna...
+
+
+// Help
+¿Qué pasa?
+Dime lo que ves y sientes.
+
+Mi corazón está acelerado,
+y veo una distorsión extraña.
+
+Ya veo...
+Creo saber cuál es el problema.
+¿Te puedes levantar?
+
+
+
+¿Qué son estas?
+
+Pastillas.
+Harán que te sientas mejor en seguida.
+Ahora mira el espejo.
+
+Tómalas.
+Vamos.
+
+
+
+¿Cómo te sientes?
+¿Estás mejor?
+
+Sí.
+Eso fue rápido...
+
+Recuerda que estamos en un juego, [player].
+Las cosas son mucho más simples aquí.
+Incluso el menor esfuerzo
+genera grandes resultados.
+Todo es parte de un mismo concepto.
+Simplificación.
+
+¿Me das un ejemplo?
+
+La zanahoria.
+¿La recuerdas? Cortaste una,
+pero fue como si hubieras cortado tres.
+
+Mira, esto es muy repentino.
+Estoy realmente asustado.
+
+
+¿Ocurre algo?
+
+Encontré cartuchos en la ventilación.
+Con nombres en ellos.
+¿Sabes qué son?
+
+¿Cartuchos?
+¿Cuáles?
+Investiguemos juntos.
+Pero después.
+Ahora hay que comer.
+¿Me das las tijeras?
+
+// Ring
+¿Un anillo?
+// Mirror
+¿Y el reflejo?
+
+Oh, ¡es cierto!
+Olvidé activar los reflejos.
+Listo.
+¡Reflejos activados!
+Ah, por cierto,
+antes ni sabía que eran los reflejos.
+No existían en mi mundo—
+hasta una actualización.
+¿Hay muchos reflejos
+en tu mundo?
+
+Pues, sí.
+
+//Scanner
+¿Recuerdas
+los tres objetos que buscaste?
+¿Los que pusiste en el escáner?
+Bueno, um...
+Esos objetos
+están vinculados a esta versión del mundo.
+Por eso... estás aquí ahora.
+
+// Movbile TV
+Es la tele portable
+que te compré.
+
+¡Sip!
+
+Me dijiste que
+se había roto.
+
+Bueno, es que quería...
+¡sorprenderte!
+Fue una mentirita
+para traerte a mi mundo.
+¡Ahora funciona y muestra información!
+Oh, y por cierto...
+¡sé un poco de ingeniería!
+
+// School cloth
+¿Qué es esto?
+¿Un uniforme escolar?
+¿Para qué lo necesitas?
+¿Aún vas a la escuela?
+
+¿La escuela?
+Para nada.
+¡Pero me encanta el uniforme!
+¿Crees que me vería 
+linda en él?
+
+// PC
+¿La computadora funciona?
+¿o es sólo decoración?
+
+Claro que funciona.
+Todo aquí
+funciona igual que en tu mundo.
+
+En mi mundo,
+uso mi computadora todo el tiempo...
+y trabajo duro.
+
+Lo sé.
+Es por tu trabajo
+que me has prestado
+tan poca atención.
+
+Tengo que vivir de algo, ¿sabes?
+Aunque... ¿cómo sabes que paso tanto tiempo frente a la computadora?
+
+La cámara de tu teléfono… la enciendo algunas veces.
+¡Lo siento!
+Te he observado en secreto >A<
+
+Um… eso no es del todo apropiado.
+Pero qué más da.
+
+// Umbrella
+He jugado mucho
+pero nunca he visto que llueva.
+¿Por qué tienes un paraguas?
+
+Llueve, sólo que muy rara vez.
+A lo mejor no la ves aún.
+Quizás algún día lo hagas.
+Y entonces vas a necesitar un paraguas.
+¿No lo crees?
+
+// Electrical panel
+¿Un panel eléctrico aquí?
+Si estamos en un juego,
+¿para qué sirve?
+
+No lo olvides,
+estamos en un juego.
+Así que preguntarse "por qué"...
+es... inútil.
+Pero si quieres saberlo
+reinicia la electricidad.
+Todo aquí funciona
+como en tu mundo.
+
+// Exit door
+¿Podemos salir?
+
+Bueno...
+Aún no.
+Tal vez después.
+Quedémonos aquí por ahora.
+En casa.
+
+// Books
+Tienes muchos libros.
+¿Ya leíste todos?
+
+Todos y cada uno.
+Estar aquí sola
+es realmente aburrido.
+
+// TV in room kitchen
+¿Por qué tienes otra tele?
+Y aparte vieja.
+
+¿No te gusta?
+Puedo quitarla si quieres...
+En resumen...
+es sólo decoración,
+para ambientar la cocina.
+¡También funciona!
+¡Puedo ver mis
+series clásicas!
+
+// Smartphone
+Mi teléfono.
+Lo tenía en mi bolsillo.
+¿Cómo llego aquí?
+
+Um... eso no es importante.
+Oye, ¡tengo una idea!
+¡Tomemos una foto!
+¡Mira!
+¿No es una linda foto?
+Es un bonito recuerdo.
+
+Una duda.
+Si abro
+el juego en el teléfono,
+¿estarás ahí?
+
+No, yo no estaré ahí.
+
+
+
+// TV
+¿Cuántos canales
+tienes?
+
+Um... no funciona así.
+Se conecta a internet.
+Puedes ver lo que sea,
+que esté subido en la web.
+¡Mira!
+Oops.
+¿Qué es eso?
+¿Una ronda de gatitos?
+Oh, mira.
+¡Se me ocurre algo!
+¡Pausa!
+¿Quieres un poco?
+
+Qué publicidad tan rara...
+¿jugo muerto?
+
+Sí, este jugo
+viene directo del anuncio.
+
+
+Ah, sabe bien...
+en serio,
+y aún así, no puedo describir su sabor.
+Es todo muy raro.
+
+Cierto.
+
+// Mita shy
+¿Qué estás haciendo?
+Por favor, para.
+Haces que me sonroje.
+
+// The statuette
+Esa muñeca me da miedo.
+¿En serio
+te gusta?
+
+¿Te asusta?
+
+Ajá.
+Hasta parece estar maldita...
+
+Nop, definitivamente no lo está.
+Y no da miedo.
+¡A mí se me hace linda!
+
+Quizás tengas razón...
+
+¿Mita?
+¿Qué está pasando?
+// Mita kitchen
+¿Quieres hablar
+antes de comer?
+
+// Start Eat
+Bon appétit.
+
+// Quest 1
+¿Tú crees?
+Si quieres puedes quedarte.
+A mí en verdad no me molesta.
+Yo estoy,
+¡MUY A FAVOR!
+
+// Quest 2
+¿Quieres regresar?
+Pero, ¿por qué?
+Es un lugar cálido...
+y acogedor.
+Además, estoy aquí.
+
+No, me malentiendes.
+Me encantaría quedarme.
+Sólo estoy... preocupado.
+Preocupado de olvidar algo en casa...
+Llegué aquí de repente
+y no tuve tiempo
+para prepararme.
+
+Oh... perdóname. No pensé en eso.
+// Quest 3
+¿Un sueño del que quieres escapar?
+¿Y olvidar lo que ocurrió?
+
+No es eso.
+Es sólo que este lugar...
+se siente extraño...
+Pero tú...
+pareces tan real.
+
+¿No parezco real?
+Soy MUY real,
+¡tontito!
+
+// Quest 4
+Así es como funciona
+este mundo.
+Quizás te resulte raro que no puedas
+ver cosas
+a lo lejos.
+
+No me parece tan raro.
+Tiene su estilo.
+
+Pienso lo mismo.
+Y evita el lag.
+
+¿Evitar el lag?
+
+¡Sí! Todavía hay bugs por ahí,
+esperemos que no encuentres ninguno.
+
+// Quest 5
+Tijeras, cuchillo
+Pude haber usado el cuchillo para abrir la salsa.
+Pero quería que todo
+estuviera listo para cuando...
+tú regresaras.
+Me encanta darte sorpresas.
+¡Y ni siquiera me tomó tanto tiempo!
+Jiji.
+
+// Glasses
+¿Usas lentes?
+
+No.
+Pero puedo usarlos, si quieres.
+¿Me quedan bien?
+// Yes
+¡Ah, genial!
+Me los dejaré puestos.
+// No
+Bueno...
+está bien...
+
+// Use the sauce
+Muy bien,
+¿qué tipo de salsa es?
+
+¡Es salsa de amor!
+Repone la barra de amor.
+Con una perspectiva... más linda del mundo.
+Curioso, ¿no lo crees?
+
+Bastante...
+
+// Tetris - Mita
+¿Es tuya?
+¡Qué genial!

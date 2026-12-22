@@ -1,0 +1,246 @@
+
+Tunggu, berhenti dulu!
+Jangan keras-keras...
+Melangkah lebih jauh itu berbahaya.
+Tapi omong-omong...
+gimana caranya kamu bisa kemari?
+
+Um...
+Cincin ini membuka pintu yang tepat.
+Sejujurnya aku enggak tahu cara kerjanya gimana, sih.
+
+Cincin?
+
+Ada apa dengan tempat ini?
+Gelap banget.
+
+Nanti aku ceritakan.
+Untuk saat ini, pergilah ke pintu keluar.
+Temui aku di mesin arcade.
+
+
+
+Cepat, jangan lamban!
+
+
+// After mini-game
+Jadi, sudah paham inti dari permainannya?
+
+Bahwa aku terbuat dari daging dan tulang, sedangkan kamu terbuat dari model kerangka?
+
+Waduh!
+Kedengaran serem saat kamu bilang begitu.
+Tapi yah, begitulah intinya.
+
+Baiklah, tapi kenapa aku harus memahami itu?
+
+Sebelumnya aku sudah bilang kan,
+kalau pergi lebih jauh itu berbahaya?
+Kamu nanti bakal ketemu... banyak model buangan...
+Model yang "cacat".
+Mereka agresif! Kamu beneran mau melangkah lebih jauh?
+
+Jadi, aku harus bagaimana?
+Aku kan harus pergi
+kemanapun pintu terbuka.
+
+Wow!
+Kalau begitu jangan membelakangi mereka.
+Dan jangan biarkan mereka lepas dari pandanganmu!
+Mereka bakal malu kalau kamu tatap mereka,
+jadi tidak akan bergerak.
+Ingat itu, ya!
+
+
+
+
+
+
+
+// Quest 1 (Why are there other Mitas down there?)
+Mereka itu baru saja dibuat.
+Mereka butuh waktu
+untuk mendapatkan kesadaran diri.
+Lalu aku memandu mereka
+ke rumahnya masing-masing.
+
+// Quest 2 (Why is it so dark downstairs?)
+Kami para Mita 'diciptakan' di kegelapan,
+jadi kami harus tetap di sana untuk sementara waktu.
+Bayangkan
+akan sesakit apa kalau dari kegelapan langsung terkena cahaya...
+
+// Quest 3 (What are you doing here?)
+Duh, masih belum paham?
+Aku membantu Mita baru menyesuaikan diri!
+Memang siapa lagi yang mau membantu mereka kalau bukan aku?
+Kamu, hah?
+
+// Quest 4 (Why do we need this conveyor?)
+Conveyor belt ini untuk apa?
+Apa ada cukup ruang untuk semua orang?
+
+Sebentar, jangan bilang kalau kamu
+belum paham cara kerja dunia ini...
+Dan bahwa dunia ini tak terbatas?
+
+Tak terbatas?
+Uhm...
+Apa maksudmu?
+Jika 1.9 adalah versi terbaru,
+berarti cuma ada 19 dunia, kan.
+
+Ya ampun, kamu benar-benar sama sekali
+enggak paham gimana cara kerja dunia ini.
+Sini deh, aku akan gunakan papan tulis ini
+untuk menjelaskan semuanya.
+Mau dengar tidak?
+
+// Quest 5 (What is your version?)
+Sebentar,
+bukannya aku pernah ketemu kamu di versi terbaru?
+Atau mungkin itu cuma imajinasiku saja.
+
+Bisa saja, sih.
+Aku dari versi 1.5.
+Kamu pernah ke sana?
+
+Pernah.
+Itu versi yang aku datangi
+saat masuk ke dunia ini!
+
+Wah!
+Kok bisa...?
+Tapi indeks rumah apa yang kamu masuki?
+Ada 'aku' yang tidak bisa berhenti mengeluh,
+'aku' yang suka bercanda,
+'aku' yang pelupa dan suka mengganggu orang lain...
+Aduh, daftarnya panjang banget...
+Ceritakan apa yang kamu ingat.
+
+Tempatnya gelap.
+Lalu ada tulisan
+semacam...
+"Ayo bermain denganku."
+
+Ah,
+berabe banget...
+Dia adalah 'aku'
+yang suka megganggu dan pelupa.
+
+// Mita wants to tell you [No]
+Makasih, tapi enggak deh.
+Enggak tahu apa-apa juga enggak masalah bagiku.
+
+Baiklah, sesukamu saja.
+
+// Mita wants to tell you [Yes].
+Oke, bolehlah.
+Semoga saja penjelasannya enggak seperti waktu di SMA dulu 
+yang membosankan sampai bikin aku ngantuk.
+
+Kamu boleh pergi kapanpun kok,
+atau tetap mendengarkan juga boleh
+kalau kamu tertarik.
+Seorang pemain mengunduh MiSide
+dan bermain selama yang dia inginkan.
+Di sana, dia menciptakan rumah baru
+dan Mita baru.
+Ini adalah representasi 2D-nya.
+Ini adalah versi-versinya,
+yang ditampilkan sebagai garis.
+Rumah-rumahnya terletak pada garis ini.
+Anggaplah kamu mengunduh versi 1.14,
+yang berarti hidup baru,
+Mita baru, dan rumah baru.
+
+Wow...
+
+Kamu bisa menanyakan detail
+pada gambar ini,
+dan aku akan jelaskan sebaik mungkin.
+
+// He asks about the only circle
+Mengapa hanya ada satu lingkaran saja?
+
+Versi itu hanya dirilis sekali,
+dan tidak pernah diulang lagi.
+Ini satu-satunya versi yang benar-benar unik.
+Ditambah, versi ini istimewa
+dan tidak memiliki jalur ke versi lain.
+Mita Turu berada di versi ini, 1.1.
+
+Mita Turu?
+Apa dia jarang tidur karena 
+orang-orang melewati versi dia?
+
+Tidak, bukan begitu.
+Mau kamu buat suara sekeras apapun di hadapannya,
+dia itu tidak akan bisa dibangunkan.
+
+// He asks about the shaded circle
+Mengapa lingkarin ini bergaris?
+
+Uhm, kalau yang itu
+penyebabnya karena Mita Cecan.
+Dia yang menggambarnya.
+Kami berdua adu mulut 
+siapa yang paling cepat dalam mencapai versi 1.11.
+
+Lalu siapa yang menang?
+
+AKU, tentu saja!
+Lihat, kami ini kan dari 
+versi 1.15,
+indeks rumah 809.
+Terus kami harus mencapai versi 1.11, 
+indeks rumah 805.
+Jadi, jalurnya dia itu dimulai seperti ini.
+Kami mencoba mencari rute yang lebih pendek,
+makanya Mita Cecan menyarankan jalur ini.
+Kemudian aku gambarkan yang paling sederhana di sini.
+Mudah, kan?
+Lihat, nih.
+Dari sini, kamu bisa langsung tiba ke versi yang dibutuhkan.
+Meski tampaknya rumah ini menghalangi jalan,
+tapi sebenarnya bisa dilewatin...
+Omong-omong, cincinmu juga bekerja dengan prinsip yang sama.
+Kemana tujuanmu pergi?
+
+Core.
+
+Core?
+Hmm...
+Kalau kamu menginginkan rute terpendek,
+kamu juga harus melewati versi 1.11.
+Kamu pasti bakal ketemu Mita Turu di sana.
+Sepertinya Mita yang mengirimkan dirimu,
+mengambil jalur yang sama.
+Atau mungkin dia enggak sadar kamu ada di jalur yang berbeda.
+Atau mungkin saja dia seorang jenius
+dan berhasil mendapatkan rute yang lebih pendek lagi!
+
+Kayaknya aku mulai paham.
+
+// He asks about the inscription
+Apa maksudnya ini?
+
+Oh, itu buat si Mita Perkasa.
+Beberapa jam lagi dia akan datang kemari.
+Dia akan memindahkan kotak-kotak itu
+dan meletakkan sofa di sini.
+Karena pantatku sakit!
+
+Emm...
+Mungkin aku bisa bantu?
+
+Enggak perlu, itu tugasnya Mita Perkasa.
+Dia itu kuat.
+
+// He asks about the drawings
+Itu cuma coretan,
+atau
+ada artinya?
+
+Iya,
+itu cuma coretan.

@@ -1,0 +1,9 @@
+// Player start
+Gde sam?
+Ovo mesto mi deluje poznato.
+Čekaj malo... ja sam u igri?
+// Player try open the door
+Zaključano?
+// Player in dark
+Ala je mračno ovde.
+Ništa ne vidim.

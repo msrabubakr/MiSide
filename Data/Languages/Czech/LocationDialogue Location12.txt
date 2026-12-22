@@ -1,0 +1,71 @@
+// Mita
+Zůstaň tady.
+Asi mi něco upadlo. Hned jsem zpátky.
+Pak půjdeme do jiného zbrusu nového světa.
+// MitaCreepy - [not]
+Dobře.
+
+// MitaCreepy - [not]
+Pojďme si hrát!
+Chci svého medvídka!
+Ztratila jsem ho...
+Najdi ho!
+
+// MitaCreepy - [not]
+Ahoj...
+Na co se tak díváš?
+
+
+
+
+
+
+
+
+
+// Quest 1 (Who are you?)
+Jsem Mita.
+Nejlepší Mita.
+První Mita.
+Říkala to Mita, moje Mita.
+
+// Quest 2 (Why do you look like that?)
+Jak vypadám?
+Jak vypadám?
+Jak vypadám?
+Moje Mita říká, že jsem krásná a originální.
+Tak vypadám.
+
+// Quest 3 (What was Mita doing here?)
+Odvede mě pryč.
+Budeme žít v novém světě.
+Moje Mita mě pozvala.
+Vezme mě s sebou. Budeme si hrát.
+
+// Quest 4 (Why do you need a teddy bear?)
+Ty jsi medvídek,
+Jsi ztracený,
+Jako můj medvídek.
+
+// Quest 5 (Why is Mita angry?)
+Moje...
+Mita.
+Chce si hrát.
+Chce vzít
+Jenom mě.
+Jsme originální,
+Jsme jediní.
+Mita a moje Mita,
+0,8A a 8Ě54*.
+
+// Quest 6 (Do you believe Mita?)
+Moje Mita...
+Moje nejlepší kamarádka...
+Moje Mita.
+Můj jediný přítel.
+
+
+Jsi to ty!
+Dívej.
+Pojďme si hrát!
+Ukážu ti, jak na to.

@@ -1,0 +1,16 @@
+// Quest none
+Tidak jadi.
+// Quest "First Mita"
+Apa kamu Mita?
+Aku harus apa kalau ingin kembali?
+Kok aku bisa masuk ke dalam game?
+// Quest "Kitchen eat"
+Rumahmu nyaman.
+Kapan aku bisa pulang?
+Ini terasa seperti mimpi…
+Kenapa semua jendelanya hanya cahaya putih?
+Kenapa pakai gunting kalau bisa pakai pisau?
+Selamat makan!
+// TV
+Cool Juice!
+Strong JUICE!!!

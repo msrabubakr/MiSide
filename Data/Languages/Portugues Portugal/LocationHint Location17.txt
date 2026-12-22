@@ -1,0 +1,5 @@
+Encontra uma saída.
+Tenta acordar a Mita.
+Faz um cafézinho.
+Dá o cafézinho à Mita.
+Leva a Mita até aos interruptores.

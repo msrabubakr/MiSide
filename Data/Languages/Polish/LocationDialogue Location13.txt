@@ -1,0 +1,233 @@
+
+Pierścień!
+
+// Answer 1 (Gdzie się podziewałaś?)
+Próbowałam dostać się do rdzenia.
+Oczywiście w jednym kawałku.
+O to chodziło od początku, prawda?
+Dlatego musiałam też unikać
+Szalonej Mity, prawda? 
+I znaleźć też informacje,
+o zapleczu tego cholernego wszechświata, prawda?
+
+Emm, no tak...
+Ale jak ty ustawiłaś tę drogę na pierścieniu?
+Dlaczego skończyłem w zepsutej wersji?
+Pełnej niebezpieczeństw?
+Ledwo udało mi się uciec.
+Skacząc przez okno w nieskończony mrok.
+
+Przepraszam, zapomniałam ci wytłumaczyć,
+co musisz zrobić, aby uciec...
+Ale tak, taki był plan.
+Od początku wystarczyło skoczyć...
+I cóż... udało ci się!
+Dobra robota!
+W porządku, trzymajmy się planu.
+
+// Answer 2 (Jak się tu dostałaś?)
+Musiałeś chyba sporo przejść,
+skoro zapomniałeś, o czym mówiłam.
+Jestem Mita. Mogę podróżować między wersjami kiedy zapragnę.
+Pamiętasz?
+
+Ale nie każda Mita to potrafi,
+widziałem kilka.
+Strasznie przez to cierpiały.
+
+Niestety, ich wersje są zepsute,
+a światy pełne błędów...
+Cholera...
+Wiesz, kto za tym wszystkim stoi, prawda?
+Szalona Mita.
+
+Powiedz mi coś, czego nie wiem...
+
+// Answer 3 (Kim była Mita sprzed chwili?)
+To Brzydka Mita.
+Agresywna i głupia.
+Nie da się jej przemówić do rozsądku,
+jej cały świat - to Szalona Mita.
+
+Ta... Zauważyłem.
+
+Dawaj, musimy dostać się do rdzenia.
+
+// Answer 4 (Jak działa pierścień?)
+Ten pierścień...
+To jedyna droga do rdzenia?
+
+Owszem.
+Oczywiście, gdybyśmy mieli portal,
+moglibyśmy go użyć.
+Ale cóż, dobre i to.
+
+Czy ten pierścień w ogóle ma jakieś zalety?
+
+Oczywiście!
+Łatwo się go nosi,
+i zapamiętuje wersje,
+które odwiedziłeś.
+Więc możesz łatwo znaleźć do nich drogę.
+
+// Answer 5 (Do czego Szalona Mita mnie potrzebuje?)
+Dlaczego Szalona Mita nie da mi spokoju?
+Wciągnęła mnie w swoją niebezpieczną grę,
+jednak wciąż żyję...
+
+Ciężko powiedzieć...
+Możliwe, że szuka odpowiedniego gracza...
+Takiego, który ją zaakceptuje i pokocha.
+Mimo wszystko, Mita to Mita!
+Z racji, że oczywiście to się nie stanie,
+zmienia graczy w kasety,
+aby nikt nie mógł jej już uciec...
+Przynajmniej tak zgaduję.
+Wracając, skupmy się na tym, co ważne.
+
+// Answer 6 (Czy to rdzeń?)
+To jest to?
+Rdzeń?
+
+Zaiste. Rdzeń.
+Spróbuję wytłumaczyć.
+Wy, gracze, nie jesteście z tego świata...
+Co znaczy, że nie potrzebujecie pozwolenia, aby tam wejść.
+Cóż, przynajmniej tak mi się wydaje.
+Wracając, jestem pewna,
+że rozwiązanie naszych wszystkich problemów,
+znajduje się w środku!
+[player], spróbuj wejść.
+Udało ci się...
+
+// Look on CoreMita
+Ostrożnie, [player]!
+To cię obserwuje!
+
+Co to?
+
+Nie mam pojęcia...
+
+Fajnie...
+
+
+No co tam?
+Hej!
+
+Chyba znalazłem!
+
+Wspaniale! Dobra robota!
+
+Jednak muszę podać wersję gry.
+
+Jasne... Jej wersja to
+00.98.
+
+Bingo!
+Okej, a który indeks?
+
+Indeks?
+
+Potrzebuję indeksu.
+Czekaj, nie gadaj, że nie wiesz...?
+
+
+To ma sens...
+Każda Mita ma własny indeks,
+aby przypadkiem nie zresetować całej wersji gry...
+To absurdalne!
+Nie mogę uwierzyć, że o tym zapomniałam...
+
+
+
+
+
+// Answer 1 (Co jest z tobą nie tak?)
+To nic takiego...
+Jest dobrze.
+Choć tak wiele się zmieniło...
+Muszę pomyśleć...
+Daj mi chwilę.
+
+// Answer 2 (Może jest jakiś sposób aby go poznać?)
+Ja...
+Myślę, że... To obłęd!
+Totalne szaleństwo!
+To jak szukanie igły w stogu...
+
+O co chodzi?
+
+Niektóre miejsca są przepełnione informacjami!
+Wiesz, to jakby wybebeszać cały świat!
+Dzienniki, więcej dzienników, dane...
+Chwila... Może to jest to?!
+
+Hm? Co jest?
+
+Znam pewne miejsce!
+Zaczekaj tu.
+
+Gdzie idziesz?
+
+// Answer 3 (A co gdyby zaatakować szaloną Mitę?)
+Wspominałaś, że każda Mita,
+powraca do ustawień fabrycznych po śmierci...
+A gdyby tak...
+
+Zabić Szaloną Mite?
+Mówisz poważnie?
+Jak chcesz sobie poradzić z psychopatką dzierżącą piłę łańcuchową?
+I pamiętaj - ona kroi nożem nie tylko marchewki!
+A z jakiegoś powodu jest przerażająco silna!
+To cud, że jeszcze żyjemy...
+Chodź, musimy zająć się rdzeniem.
+
+
+// core console entry
+Trzeba podać login...
+Ale jaki?
+Mita, wiesz coś o tym?
+
+Może jest gdzieś napisany?
+Rozejrzyj się.
+
+// core console - nope programm
+To chyba nie to.
+Ani to.
+Pudło.
+Nie, to nie to.
+Muszę znaleźć opcje resetu postaci.
+// core console - nope version
+To błędna wersja.
+Oj, mój błąd.
+To nie to.
+Trzeba poprawić.
+// core console - nope index
+Coś jest nie tak.
+Indeks jest nieprawidłowy.
+Muszę poprawić indeks.
+Nie pasuje.
+
+// Answer 4 (Little people - Chibi)
+Po drodze spotkałem
+wiele mini ludzików...
+Kim one są?
+
+Chibi?
+Jakby ci to wytłumaczyć...
+To takie zjawisko...
+Każda Mita ma swoją malutką wersje,
+gracze też je mają...
+Wiesz, że możemy je przyzwać?
+
+Co? Jak?
+
+Patrz na to!
+
+Ale magia...
+
+Ale coś jest nie tak z moimi słodziakami,
+są w większości martwe.
+Jest niby ten jeden...
+ale cóż,
+biega tylko w kółko bez celu.

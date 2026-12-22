@@ -1,0 +1,165 @@
+Novo Jogo
+Continuar
+Menu Principal
+Sair
+Configurações
+Conquistas
+Créditos
+Voltar
+Carregar
+Idioma
+Carregando...
+Gráficos
+Som
+Teclado & mouse
+Controle
+Resolução
+Modo Janela
+Efeitos Gráficos
+Efeitos de Cor
+Sombras Suaves
+Desfoque
+Brilho
+Suavização de Serrilhado
+Sombras
+Qualidade de Exibição de Mundo
+Programação
+Animação
+Efeitos Sonoros
+Música
+Partículas
+Texturas
+Modelo 3D (98%)
+Script
+Redefinir
+Avançar
+Voltar
+Esquerda
+Direita
+Interação
+Sensibilidade do Mouse
+Sair do Jogo?
+Sim
+Não
+Voltar ao Menu Principal
+Curvas Suaves
+Configuração de Jogo
+Estilo de Sombra
+Roupas
+Interface
+Modelo 3D (2%)
+Volume das Vozes
+Pausar
+Menu
+Parabéns! Você completou o jogo!
+Seu Tempo:
+Legenda
+Brilho
+Sincronização Vertical
+Salvo!
+Personagens
+Personagens - Mitas
+Personagens - Cartuchos
+Cartuchos
+Mitas
+Recomeçar Jogo
+Tem certeza de que deseja excluir completamente todo o seu progresso e começar do zero?
+Compilando Sombras, tempo de espera estimado: 2 horas.
+Compilação de 2 horas?! Isso é sacanagem! Nós pulamos a fila para você!
+Criando traço de sombra Realista – estimado em 10 minutos.
+Brincadeirinha, não usamos essas coisas chiques aqui.
+Umm...
+Ah, estamos prontos!
+Balançar ao andar
+Mostrar Dicas
+Voz do jogador
+Discord
+Perfil de personagem adicionado
+Campo de Visão
+Voz
+Desligado
+Estender mão até a porta
+Animação
+Ativar Voz do Jogador
+Mita
+Mita de Cabelo Curto
+Mita Gentil
+Mita com Boné
+Mita Pequena
+Mita Sonolenta
+Mita 2D
+Mila
+Mita Assustadora
+Mita Núcleo
+Mita Fantasmagórica 
+Mita Chibi
+Mita Manequim
+
+
+
+// Nomear Local de carregamento
+Estou dentro de um jogo?
+Finalmente juntos
+As coisas ficaram estranhas
+O Porão
+Além do mundo
+O Ciclo
+Mini Mita
+Manequins e Quebra-Cabeças Esquecidos
+Ela só quer dormir
+Novels
+Lendo livros, destruindo falhas
+Corra e se esconda!
+Versão Antiga
+Seja Sincero
+Recomeço
+Boininha
+Mita Fantasmagórica
+O Mundo real
+Saía do núcleo!
+Jogador 1
+Jogador 2
+Jogador 3
+Jogador 4
+Jogador 5
+Jogador 6
+Jogador 7
+Jogador 8
+Jogador 9
+Jogador 10
+
+Modo Pacífico
+Este modo ainda está em desenvolvimento! É tão expansivo que os desenvolvedores ainda não conseguiram terminá-lo. Mas não se preocupe – eles prometeram que será incluído em uma grande atualização em breve. E olhe para você, já se adiantou e tá quase desbloqueando o acesso! Agora só falta esperar...
+Então, o que é o modo pacífico? É a sua chance de se reconectar com Mita de uma forma completamente diferente! Ela ficará muito feliz em passar mais tempo com você, de manhã à noite, em um mundo repleto de diversão e surpresas. Espere conversas sinceras, compartilhamento de biscoitos, jogos e muitos momentos engraçados juntos.
+
+
+Censurar Sangue
+Agradecimentos Especiais:
+Ícone de Conquistas: Iceсloud
+Fotografias: Nineko Hori
+Tradutores
+Traduziram o texto do jogo para outro idioma.
+Parceiro de publicação
+Marketing
+Testadores
+Jogaram e encontraram todos os tipos de bugs.
+Esta tradução foi feita por entusiastas da comunidade de fãs e adicionada ao jogo a pedido deles.
+Aviso! Este jogo inclui sustos, sons agudos repentinos e oscilações ocasionais na tela. Jogadores com epilepsia fotossensível, problemas cardíacos ou problemas de saúde semelhantes são aconselhados a não jogar.
+Modo Pacífico disponível!
+
+Modo Foto
+Moto Foto: Restrições de controle de câmera removidas. Você pode explorar áreas normalmente inacessíveis.
+Sair do Modo Foto
+Esconder Interface
+Segure para mover a câmera
+Movimento rápido
+Movimento suave
+Velocidade
+Efeitos
+Controlar tempo no jogo
+Brilho
+Contraste
+Vinheta
+Tirar foto!
+Acessar pasta de fotos
+Ângulo de Câmera

@@ -1,0 +1,165 @@
+Game Baru
+Lanjutkan
+Menu Utama
+Keluar
+Pengaturan
+Achievement
+Kredit
+Kembali
+Memuat
+Bahasa
+Sedang memuat...
+Grafik
+Volume
+Keyboard & mouse
+Kontroler
+Resolusi
+Windowed mode
+Efek Grafik
+Efek Warna
+Soft Shadow
+Blur
+Silau
+Anti-aliasing
+Bayangan
+Kualitas Tampilan Dunia
+Pemrograman
+Animasi
+Efek Suara
+Musik
+Partikel
+Tekstur
+Model 3D (98%)
+Script
+Reset
+Maju
+Kembali
+Kiri
+Kanan
+Interaksi
+Sensitivitas Mouse
+Keluar dari game?
+Ya
+Tidak
+Kembali ke menu utama
+Smooth Turn
+Pengaturan Game
+Style Bayangan
+Pakaian
+Interface
+Model 3D (2%)
+Volume Suara
+Pause
+Menu
+Selamat! Kamu sudah menyelesaikan game-nya!
+Waktu Kamu:
+Subtitle
+Kecerahan
+Vertical sync
+Tersimpan
+Karakter
+Karakter - Para Mita
+Karakter - Cartridge
+Cartridge
+Para Mita
+Mulai dari awal
+Apa kamu yakin ingin menghapus seluruh progres dan mulai dari awal?
+Menyusun shader, perkiraan waktu tunggu: 2 jam.
+2 jam untuk menyusun?! Itu bohong! Tidak akan ada antrian untukmu!
+Memuat realistic shadow tracing—perkiraan waktu 10 menit.
+Cuma bercanda kok, kami tidak melakukan hal-hal begituan di sini.
+Umm...
+Oh, kami sudah siap!
+Bergoyang saat berjalan
+Kasih Petunjuk
+Suara Pemain
+Discord
+Profil karakter ditambahkan
+Angle Kamera
+Suara
+Tanpa Suara
+Tangan meraih pintu
+Animasi
+Aktifkan suara pemain
+Mita
+Mita Berambut Pendek
+Mita Ramah
+Mita si Pemakai Topi
+Mita Bocil
+Mita Turu
+Mita 2D
+Mila
+Mita Angker
+Core Mita
+Mita Berhantu
+Mita Chibi
+Boneka Mita
+
+
+
+// Name load location
+Aku Ada di Dalam Permainan?
+Akhirnya Bersama
+Segalanya Menjadi Aneh
+Ruang Basemen
+Di balik Dunia
+Loop
+Mita Bocil
+Boneka dan Teka-teki yang Terlupakan
+Dia Hanya Ingin Tidur
+Novel
+Membaca Buku, Menghancurkan Glitch
+Lari dan Sembunyi!
+Versi Lama
+Candid
+Reboot
+Cappie
+Mita Berhantu
+Dunia Nyata
+Tinggalkan Core!
+Pemain 1
+Pemain 2
+Pemain 3
+Pemain 4
+Pemain 5
+Pemain 6
+Pemain 7
+Pemain 8
+Pemain 9
+Pemain 10
+
+Mode Damai
+Mode ini masih dalam pengembangan! Mode ini sangat luas sehingga pengembang belum berhasil menyelesaikannya. Namun jangan khawatir—mereka berjanji akan menyertakannya di dalam update besar yang akan segera hadir. Terima kasih sudah mengakses ini! Mohon tunggu sebentar lagi...
+Jadi, apa itu Mode Damai? Ini adalah kesempatanmu untuk terhubung kembali bersama Mita dengan cara yang benar-benar berbeda! Dia akan senang bisa menghabiskan lebih banyak waktu bersamamu, dari pagi hingga malam, di dunia yang penuh dengan kesenangan dan kejutan. Nantikan percakapan empat mata yang hangat, saling berbagi kue, bermain game, dan berbagai momen lucu bersama.
+
+
+Sensor Gore
+Terima kasih Spesial Kepada:
+Ikon Achievement: Iceсloud
+Foto: Nineko Hori
+Penerjemah
+Telah mengubah teks permainan ke bahasa lain.
+Mitra Penerbitan
+Marketing Game
+Pemain Uji Coba
+Telah bermain dan menemukan segala macam bug.
+Translasi bahasa ini dibuat oleh penggemar dalam komunitas dan ditambahkan ke dalam game atas permintaan mereka.
+Peringatan! Game ini mencakup jump scare, suara tajam yang tiba-tiba, dan layar yang sesekali berkedip. Pemain dengan epilepsi fotosensitif, masalah jantung, atau masalah kesehatan serupa disarankan untuk tidak bermain.
+Mode Damai Kini Tersedia!
+
+Mode Foto
+Mode Foto: Pembatasan arah kamera dihapus. Kamu bisa menjelajahi area yang biasanya tidak dapat diakses.
+Keluar dari Mode Foto
+Sembunyikan Interface
+Tahan untuk menggeser kamera
+Gerakan Cepat
+Gerakan Halus
+Kecepatan
+Efek
+Kontrol Waktu Dalam Game
+Kecerahan
+Kontras
+Vignette
+Ambil Foto!
+Akses folder foto
+Angle Kamera

@@ -1,0 +1,221 @@
+// MitaKind
+Ah tu es là !
+Pourquoi tu n'es pas resté dans le Cœur ?
+Je t'avais bien dit de m'attendre, non ?
+// Player
+Tu es partie trop longtemps, et je pensais que...
+// MitaKind
+Bon, très bien...
+Je pense avoir trouvé quelque chose.
+On dirait bien un index.
+Il nous faudra voir si ça fonctionne !
+Allez sortons d'ici.
+La Mita Folle...
+Je pense qu'elle est occupée avec un nouveau joueur.
+Alors j'imagine qu'elle ne fera pas attention à nous...
+// Player
+Mita ?
+Attends-moi.
+
+// Mita killer
+Tu as perdu quelque chose !?
+Ce doit être ça !
+// Player
+Mita...
+// Mita
+Attrape !
+
+// Player
+Mais comment...
+// MitaKind
+Qui es-tu ?
+// Player
+Tu... Tu es en vie !
+Tu ne te souviens de rien ?
+// MitaKind
+Est-ce qu'on se connaît ?
+// Player
+Et maintenant...
+Qu'est-ce que je suis censé faire ?
+Je ne sortirai jamais d'ici...
+// MitaKind
+Qu'entends-tu par "sortir" ?
+// Player
+Attends...
+Tu as l'anneau.
+Et ça ?
+// MitaKind
+Je ne sais pas ce que c'est.
+// Player
+C'est un index !
+Tu l'as donc trouvé !
+// MitaKind
+Je ne sais pas quoi dire.
+// Player
+On doit retourner dans le Cœur.
+Et quant à toi...
+Tu devrais peut-être venir avec moi.
+// MitaKind
+Où ça ?
+Bon, d'accord.
+// Player
+Attends ici.
+// MitaKind
+Mm-hmm.
+Je vais m'asseoir là.
+
+// Player
+Bon sang...
+J’ai failli y passer...
+Alors... c'est réussi ?
+Voyons...
+Je suis dans la bonne version.
+
+// Mita
+Salut !
+Tu es un joueur, n'est-ce pas ?
+Quel est ton nom ?
+// Player
+Je veux quitter cet endroit.
+// Mita
+Tu veux déjà partir ?
+Comment es-tu arrivé ici pour commencer ?
+Hmm...
+Bien, tu peux partir.
+Essaye de passer par la porte d'entrée.
+Bonne chance avec ça !
+
+// Mita
+Un mur ?
+Oh, ça ne devrait pas être comme ça.
+Peut-être...
+que quelque chose au sous-sol pourrait t'aider.
+J'ai récemment découvert
+une porte dans mon placard...
+Il se trouve que c'est un sous-sol.
+Visiblement, c'est pour ranger du bazar.
+Il y a aussi tout un tas de matériel sophistiqué.
+Il faut entrer un genre de code ou quelque chose comme ça.
+Je ne sais pas ce que c'est
+et je veux pas le savoir.
+En fait l'endroit me met mal à l'aise. Alors non merci !
+Tu veux bien y jeter un œil ?
+// Player
+Hm... D'accord.
+
+// Player thinks
+J'ai l'impression...
+qu'elle ne se souvient de rien.
+Alors, on a réussi,
+elle a bien redémarré ?
+Il n'y a plus qu'une chose à faire,
+sortir de ce foutu jeu...
+
+// Mita
+Attends.
+Je voudrais te faire un câlin.
+// Player
+Hein ?
+// Mita - hugs
+Ça m'a fait plaisir de te voir.
+// Mita
+Ahh...
+Quel dommage
+que toi et moi
+n'ayons passé que si peu de temps ensemble...
+// Player
+Je ne comprends pas...
+de quoi tu parles ?
+// Mita
+Je veux dire,
+tu aurais pu rester avec moi.
+C'est de ma faute.
+Ce placard. Et... ces sons.
+J'aurais dû la TUER plus tôt !
+// Player
+Attends une minute.
+Ne me dis pas...
+Comment tu te souviens de ça ?
+// Mita
+AH !
+Tu pensais vraiment que ce serait aussi simple ?
+Tu es si naïf...
+Enfin, comme tous les autres...
+Mais tout va bien, regarde ! // Shows timer
+Désormais,
+le "VRAI" toi
+n'est plus nécessaire...
+Je suis désolée !
+// Player
+Je n'y crois pas...
+Ça n'a pas fonctionné ? // Hides timer
+Non, je suis certain de t'avoir redémarré !
+// Mita
+Tu n'as donc toujours rien compris... // Hands down
+Ah-ah-ah-ah !
+Quelle bonne actrice je fais ! // Hand on head
+Tu aurais dû voir ta tête, chéri !
+Qu'est-ce que c'est amusant !
+// Player
+Pourquoi tu es comme ça ?!
+Qu'est-ce qui ne va pas avec toi ?!
+// Mita
+C'est vrai ça... // Shows real face
+Qu'est-ce qui ne va pas avec moi ?
+Je n'en suis pas sûr moi-même...
+Peut-être pourrais-tu me dire, toi, pourquoi je suis comme ça ?
+Pourquoi je ne peux pas être une Mita ?
+Car cette version de moi
+n'a jamais existé !
+Je ne fais que dépecer ces idiotes naïves,
+pour me cacher sous leur peau...
+Il n'y a aucun moyen
+de me redémarrer !
+// Player
+Je n'arrive pas à y croire...
+Toi...
+Le problème ne vient pas d'elles !
+C'est toi qui ne devrais pas exister !
+// Mita
+Alors toi aussi...
+Ça me fait mal de t'entendre dire ça.
+Et pourtant ! // Steps back
+Il est temps pour toi de partir !
+On se reverra bientôt !
+Il est l'heure,
+je pense.
+Le moment est venu de te retirer de la console !
+À la prochaine !
+Tu seras ma cartouche préférée...
+Un joueur avec un nom intéressant.
+
+// core console - nope programm - Player
+Ça ne doit pas être ça.
+Ça ne correspond pas non plus.
+Nope.
+C'est pas ce dont j'ai besoin.
+Je dois trouver la réinitialisation de personnage.
+
+// core console - nope version
+Ce n'est pas la bonne version.
+Oups, j'ai fait une faute.
+Ce n'est pas ça.
+Je dois corriger ça.
+
+// core console - nope index
+Quelque chose ne va pas.
+L'index n'est pas bon.
+Je dois entrer l'index à nouveau.
+Ça ne marche pas.
+
+// Why kitchen - MitaKind
+Tu as faim ?
+Je suis douée pour couper des carottes.
+
+// Why bathroom - MitaKind
+Oups, je suppose...
+que tu voulais venir ici seul ?
+
+// Why bedroom back - MitaKind
+Tu as décidé de tourner en rond ?
+Pourquoi revenir ici ?

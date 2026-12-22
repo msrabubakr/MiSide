@@ -1,0 +1,58 @@
+Iniciando aplicación
+
+Confirmar inicio de sesión
+Credenciales incorrectas
+Programas
+Regresar
+
+Gestor de Dispositivo Virtual
+Conteo de Unidades de Servidor [Seleccionar Versión]
+Monitoreo de Procesador Principal [Seleccionar Versión]
+Monitoreo de Procesador Gráfico [Seleccionar Versión]
+Cuadra-Line
+Salir del juego
+
+
+Administración Avanzada del Sistema
+Reiniciar Personaje [Seleccionar Versión]
+Reiniciar Dispositivo [Seleccionar Versión]
+Actualizar Versión [Seleccionar Versión]
+Recalcular Geometría [General]
+
+
+
+
+Reestablecer Sistema
+Solucionar Problemas [General]
+Antivirus [General]
+Consola de Comandos [General]
+
+
+
+
+Funciones Avanzadas
+Borrar Objeto [Seleccionar Versión]
+Mostrar Cámara [Seleccionar Versión]
+Mostrar Disparadores [Seleccionar Versión]
+Configuración de Motor de Físicas [Seleccionar Versión]
+Obtener Dispositivo USB
+
+
+
+Funciones Menores
+Editor de Código Binario [Acceso Especial]
+Editor de Unidad de Matriz [Acceso Especial]
+
+
+
+
+
+Especificar Versión de Personaje
+Especificar Índice de Personaje
+Confirmar reestablecimiento
+Usa la palanca
+Ejecutar Subprograma
+¡Ejecutando proceso de reinicio!
+Preparando para el reinicio
+Reiniciando...
+Confirmar

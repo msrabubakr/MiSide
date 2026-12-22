@@ -1,0 +1,161 @@
+// Player thinks + Make coffee
+Tu budem potrebovať niekoho pomoc.
+Dúfam, že tu Mita nehryzie...
+
+Na čo strácam čas...
+
+
+
+
+// Player tries to wake up MitaDreamer
+Mita?
+Mita, zobuď sa.
+Mi-ita!
+
+Mita, zobuď sa!
+Potrebujem tvoju pomoc.
+
+Kto si?
+
+Pomôž mi s prepínačmi.
+
+Aké spínače?
+Nechaj ma spať...
+Alebo mi daj kávu.
+
+Poď, nie je to tak ďaleko...
+Mita?
+Mi-ita!
+
+
+
+// Player gives away the coffee
+Mita,
+tu je tvoja káva.
+
+
+
+// MitaDreamer exercise
+Prepínače,
+si povedal?
+
+Áno.
+
+Ako to, že o nich vieš?
+Aj keď, prečo sa vôbec pýtam...
+Vzhľadom na to, že si tu,
+už by si toho mal veľa vedieť...
+
+Len chvíľku,
+Musím si sadnúť.
+
+A?
+
+Neviem čo povedať...
+Ale musím pokračovať,
+pokračovať po ceste, ktorú pre mňa robí prsteň.
+
+Máš jej prsteň?
+Nečudo
+že si našiel toto miesto.
+
+Presne tak.
+Takže, môžeš mi pomôcť?
+S prepínačmi?
+
+Jasné.
+Pôjdem.
+S prepínačmi...
+
+
+Mita, no tak...
+Poďme už.
+
+Uh?
+V poriadku.
+Poďme.
+
+
+// MitaDreamer fall
+Vstaň.
+Si taká ospalá?
+
+// MitaDreamer again sleep
+Zobuď sa.
+Sme tam.
+
+
+// Switches
+Dobre,
+Som pripravená.
+
+Aj ja som pripravený.
+
+Dobre.
+začnem
+odpočítavať.
+A spolu stiahneme vypínače.
+Dobre?
+
+Len buď hore, OK!
+Choď.
+
+
+3
+2
+1
+
+// Player lose 1
+Dávaš si odstup?
+No tak,
+skúsme to znova...
+
+// Player lose 2
+Ešte jeden pokus?
+no tak
+ja...
+ja tu zaspávam...
+
+// Player lose 3
+Už skoro zaspávam...
+
+
+
+Úžasné,
+ďakujem, Mita.
+
+Mm-hmm.
+
+
+Dvere...
+takže...
+pomaly...
+
+
+Idem spať...
+
+// Why kitchen?
+Prečo ísť do kuchyne?
+Ak zaspím na studenej podlahe,
+bude to tvoja chyba.
+
+// Why bathroom?
+Nerozumiem...
+s akými prepínačmi tu potrebuješ pomoc?
+
+// Put button
+Nič sa nestalo?
+Čo tu potom robí toto tlačidlo?
+
+// Cofee
+Ešte chceš kávu?
+Alebo znova zaspíš.
+
+Čo?
+Nieee...
+Táto káva chutí hrozne...
+Som úplne v pohode...
+
+// Button
+Mita? Tlačidlo nefunguje... Počuješ ma?
+Halooo?

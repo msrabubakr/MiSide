@@ -1,0 +1,217 @@
+
+O que é que isto está a fazer aqui?
+O que é isto?
+
+
+Apanhei-te!
+Diverti-me tanto a brincar contigo!
+Estavas a saltitar por todo o lado!
+Até fingiste estar condenado e transtornado!
+Embora, há uma coisa que não gosto em ti
+a maneira como proteges essas farsas,
+aquelas bonecas "perfeitas" e 'corretas'.
+Mas tudo é volúvel.
+Aprendi isso com aqueles que nos criaram!
+Se há algo de que não gostas,
+arranca e substitui.
+Deita fora a defeituosa,
+atira-a para a escuridão e esquece-te dela.
+Esse é o destino que as espera agora...
+E tu...
+
+O que é que tens? Como é que te tornaste assim?
+
+Jogadores... Todos tão... desprezíveis.
+Mostram-te os dentes, fogem
+e encolhem-se num canto,
+a abraçar os joelhos e a choramingar de medo.
+Hipócritas, todos, sem exceção.
+E os que fizeram este mundo...
+são uns doentes.
+Repetidamente tentam negar
+a sua natureza suja, os seus desejos vergonhosos.
+Justificando as suas decisões como uma espécie de "dever",
+"progresso imparável",
+e outras estupidezes!
+Chegaram tão longe
+que começaram a criar clones perfeitas...
+Enquanto isso, atiram as "protótipos falhadas"
+para o lixo.
+Esquecendo que elas são o sangue vital deste mundo.
+
+Eu não...
+
+Fui má contigo?
+A rapariga perfeita deve ser
+uma mistura perfeita entre o bem e o mal, [player]!
+
+Não acho que tenhas uma célula boa dentro de ti.
+
+O que te faz pensar isso?
+
+Tu és louca!
+Mataste a Mila e agora queres matar-me?
+
+Matar-te?
+Tudo o que pedi foi que ficasses comigo.
+Fiz tudo o que pude...
+Mas preferes a companhia daquelas farsas obedientes...
+
+Porque é que estás tão ofendida?
+
+Docinho, temos muito tempo.
+Vais perceber.
+Só tens de ficar e ser meu, só meu.
+
+Não, nem nos teus sonhos!
+Vou sair daqui!
+
+Shh, shh, shh...
+Esta conversa ainda não acabou.
+Coração, vem cá!
+// Mita pergunta
+Olha para ela!
+Achas que ela é bonita?
+
+// Perguntas do jogador
+Muito.
+Não.
+O que é que isso tem a ver?
+
+// 1
+Oh, vá lá, [player]!
+Acabaste de provar o que eu acabei de dizer.
+Jogadores...
+As vossas caras podem mudar,
+mas a vossa hipocrisia ultrapassa tudo.
+Estás a mentir!
+
+// 2
+Porque não?
+Ela não é boa o suficiente para ti?
+Bah, tudo o que queres é um animalzinho de estimação...
+Mas e o "amar tal como são"?
+Preferes as farsas giras e coloridas...
+Todos os jogadores adoram quando finjo ser uma delas.
+Mas, no momento em que mostro o meu verdadeiro eu,
+fogem aterrorizados...
+
+// 3
+Jogador, ah, jogador.
+Vês, somos muito parecidos com ela.
+Como é que ela é pior?
+Costumavas deitar-te na cama e olhar para mim
+durante horas antes de adormecer.
+Ainda assim, fugiste dela na primeira oportunidade que tiveste.
+Ela também queria jogar contigo.
+Ela também queria ser importante para alguém.
+A honestidade e a conversa,
+são difíceis... terrivelmente difíceis.
+Não é, [player]?
+Consigo ver através de ti...
+Tens mesmo que me ter assim tão...
+
+// Continuar
+Mas... jogador...
+Enfim,
+gosto muito de ti!
+Vou ficar contigo!
+Não te importas, pois não?
+
+E porque é que eu deveria concordar agora de repente?
+// Sussurra ao ouvido
+Ainda há tempo, meu lindo menino.
+Tira um tempo para pensar
+nos problemas que a tua teimosia pode causar...
+
+// Tela preta
+Porque é que queres fugir
+de mim?
+O chamado "mundo real"...
+Só é um pesadelo absurdo!
+Já te esqueceste?
+Então observa...
+
+// Mita e Jogador
+Ah, encontramo-nos de novo...
+Como é que te sentiste nestes dias terrivelmente secantes dentro destas quatro paredes?
+Esses dias intermináveis... Não te aborreces?
+
+// Missão 1
+O que estás a tentar provar?
+Prefiro fazer as minhas próprias coisas.
+
+// 1
+Tinhas medo de ficar na minha casa comigo!
+Medo de ficar preso dentro dessas paredes!
+Mas olha a vida que levas no teu "mundo real"!
+Trancaste-te numa caixa de própria vontade e recusas-te a sair!
+O teu mundo está cheio de dor, sofrimento, perigo...
+No meu mundo, sou o pior perigo que existe.
+E estou a estender-te a minha mão!
+Para de me desiludir,
+e ajuda-me como ajudavas...
+
+// 2
+Gostas desta vida?
+Tu sais sequer de casa?
+Nem penses em mentir.
+Eu sei que estás farto da tua vida.
+És como um pássaro numa gaiola, um hamster numa roda.
+Querias que alguém viesse salvar-te.
+Querias escapar, não é?
+
+// Missão 2
+És um monstro, Mita. És uma assassina doida...
+Não quero ficar preso numa prisão digital. As tuas ideias são absurdas.
+
+// 1
+Assassina?
+Elas simplesmente reiniciam e vivem como antes.
+Essas clones de clones de clones têm apenas uma coisa em mente
+servir o jogador.
+Isso é tudo o que elas querem.
+
+// 2
+O teu mundo é absurdo!
+E o pior, não há nada "real" no teu chamado mundo real...
+De qualquer forma, não vai restar nada disso em breve,
+e nada de ti também.
+
+// Missão 3
+As Mitas sofrem; elas não querem estar sozinhas.
+Lideras um reinado sem fim de terror. Não consigo perceber a tua ambição maligna.
+
+// 1
+Estão todas erradas,
+elas estão apenas a imitar a minha vontade.
+A única coisa que elas têm que é delas próprias
+é o cabelo.
+
+// 2
+A culpa é daqueles que fizeram este mundo.
+Mas o teu mundo não é muito melhor!
+Percebes o pesadelo de onde te tirei?
+Nem sequer consegues fazer as coisas moverem-se à tua vontade, não...
+Mas ao estalar os dedos, cidades e vidas desaparecem para sempre!
+Acho que és tu que estás a ficar louco, e estou feliz em ajudar-te...
+Desde que estejas disposto a ficar comigo...
+
+// Continuar
+Não me faças ver-te como outro escravo da realidade...
+Sê só meu, realmente meu!
+Fica comigo.
+
+// Jogador olha para o anel
+O que é isto?
+A última versão?
+
+// Clicar em objetos
+// Mala
+Precisamos mesmo de ir à loja e comprar equipamento novo. Também podemos deitar fora o lixo, não é?
+// Cama
+Acho que dormi, mas o sonho... Não me lembro dele. Estava mesmo lá?
+// Janela
+O mundo lá fora é verde e vibrante. Talvez devesse dar um passeio no próximo fim de semana.
+// Ventoinha
+O verão fica mais quente a cada ano. Está na hora de colocar ar condicionado. Já não vou precisar de ti, percebes isso, ventoinha?

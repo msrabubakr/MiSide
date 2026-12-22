@@ -1,0 +1,84 @@
+// The first meeting - Player
+Qui es-tu ?
+Qu'est-ce qu'il t'est arrivé ?
+Tu ne parles pas ?
+
+// MitaBroke
+Attends...
+Tu veux sortir d'ici ?
+// Player
+Oui.
+Je dois me rendre
+dans la version précédente.
+// MitaBroke
+La version précédente ?
+Pourquoi tu dois
+partir ?
+Tu pourrais rester...
+et devenir mon
+deuxième ami.
+
+// Skipping all dialogs - MitaBroke
+D'accord...
+
+// standing by the window (Random) - MitaBroke
+Les portes ne mènent nulle part.
+Ne te précipite pas autant...
+Tourner en rond ne sert à rien.
+Tu tiens tant à t'en aller ?
+Pense à la fenêtre.
+
+
+// quest 1 (Aren't you Mita?) - MitaBroke
+Un joueur... tu es un joueur, n'est-ce pas ?
+On pourrait jouer ensemble.
+Si j'en trouve la force,
+j'aimerais tellement que l'on joue.
+
+// quest 2 (What happened to you?) - MitaBroke
+Je ne sais pas... ou plutôt... je n'en suis pas sûre.
+Je ne pense pas que quelque chose de mal soit arrivé.
+Mais de moins en moins de bonnes choses m'arrivent...
+Malgré tout, j'ai un ami.
+Des joueurs, je n'en vois plus...
+Pourquoi personne ne me rend visite ?
+J'ai peur...
+
+// quest 3 (Become a second friend?) - MitaBroke
+Les amis...
+Ils me glissent tous entre les doigts,
+il ne m'en reste plus qu'un...
+Ça me rend si triste, joueur.
+Tu pourrais être mon ami ?
+// Player
+J'aimerais bien,
+mais je dois continuer d'avancer.
+// MitaBroke
+J'ai le cœur brisé...
+
+// quest 4 (Is this your house?) - MitaBroke
+Ma maison ?
+Joueur... tu as tellement changé.
+Tes bras sont plus courts, et ton visage n'est plus en colère...
+Joueur, tu es devenu si gentil et calme.
+// Player
+Je ne comprends pas
+ce que tu veux dire.
+// MitaBroke
+Peu importe...
+Au moins on ne me fera plus de mal maintenant, n’est-ce pas ?
+
+// quest 5 (How do I leave this place?) - MitaBroke
+Tu souhaites me laisser seule, joueur ?
+Je suppose que c'est...
+ma destinée ?
+// Player
+Je...
+// MitaBroke
+Les portes ne te mèneront nulle part.
+
+// Hold player (Random) - MitaBroke
+Pourquoi tu t'en vas ?
+Reste encore un peu...
+Joue avec moi !
+Joueur...

@@ -1,0 +1,837 @@
+
+Podarilo sa ti to!
+
+Čo je to za miesto?
+
+Ukáž mi prsteň.
+Áno...
+Ideme na to!
+Je čas vyjasniť si niektoré veci, nemyslíš?
+// Ak sa hráč nepriblížil k dobrému Mityovi a rozhodol sa hrať preteky - Mita Kind
+Celý čas som tu na teba čakala
+a namiesto toho hráš závodnú hru?!
+Každopádne poď sem...
+// Ak sa hráč najskôr porozprával s Mitom a prešiel hrou až do konca - Mita Kind
+Gratulujem, vyhral si!
+Aj ja som to hrala!
+Dokonca som sa snažila pozbierať každú mincu a získať 1. miesto
+získať úspech!
+A môj, to bolo určite ťažké!
+Chvíľu mi trvalo, kým som si zvykla na ovládanie.
+
+// Úloha 1 (Mám ti veriť?)
+No aspoň mám rozum...
+na rozdiel od niektorých iných...
+okrem toho
+Som ten najláskavejší človek, akého tu nájdeš, miláčik.
+Nechceš sa len tak vzdať, však?
+Je to chladnokrvná vrahyňa. Musíme ju zastaviť.
+
+// Úloha 2 (Ako som sa sem dostal?)
+Ten prsteň, priviedol ťa sem.
+Je to špeciálny vynález.
+Nebudeš môcť
+nájsť cestu k správnej verzii bez neho.
+
+// Úloha 3 (Čo je to za miesto?)
+Toto sú pasáže
+ktoré spájajú rôzne verzie.
+Áno, je tu prázdno.
+A fuj! Počula som o tejto Mite
+ktorej verzia sa prestala archivovať...
+Jej dom
+proste prestal existovať...
+A vraj sa fláka
+cez tieto priechody.
+Chudáčik...
+
+// Úloha 4 (Ako si sa sem dostala?)
+Vieš,
+už je to nejaký čas, čo sme sa naposledy stretli.
+A vďaka tebe,
+Dostala som sa z tej prekliatej klietky,
+a utiekla od tej kravy.
+A tak vieš,
+Môžem ľahko cestovať medzi rôznymi verziami,
+na rozdiel od teba, drahý.
+
+// Úloha 5 (Čo si urobila s prsteňom?)
+Zmenila som trasu
+k tej, ktorú potrebujeme.
+Nastavila som tú najkratšiu možnú,
+cez ktorú prejdeme.
+Funguje to takto: otvoríš dvere,
+a krúžok otvára hranicu
+medzi verziami.
+
+// Úloha 6 (Sú priechody nebezpečné?)
+Videl som všelijaké čudné veci
+odkedy som prišiel
+do tejto hry...
+Všetko tu vyzerá ticho,
+ale tie pasáže cítiť...
+je ešte menej bezpečné.
+
+Máš pravdu a toto miesto sa stáva
+deň čo deň ešte nepredvídateľnejším.
+Ale rozvesel sa!
+Myslela som na všetko,
+a vezmeme tú najkratšiu
+a najvychodenejšiu cestu!
+
+Určite dúfam, že všetko dobre dopadne.
+Čo však žije v týchto pasážach?
+
+No,
+závady, chyby, anomálie.
+Živé chyby, chyby, anomálie.
+A počkať! Ešte agresívnejšie závady, chyby, anomálie...
+
+Čo?
+A možno aj nepriateľskejšie Mity.
+Ešte šialenejšie Mity?
+
+Viem aspoň o jednej...
+Škaredá Mita.
+A aby si vedel, nebola som to ja, kto ju pomenoval!
+Je to len...
+je to veľmi skorá verzia Mity.
+Hlavný problém s ňou
+že spôsobuje strašidelné poruchy...
+A bojím sa, že by sme na ňu mohli naraziť.
+Je predsa najbližšie k verzii nula...
+
+// Úloha 7 (Pomôžeš mi dostať sa von?)
+Nemám skutočný plán...
+Ale tak či tak,
+ty si sa sem dostal, však?
+Okrem toho
+čo ešte môžeš urobiť
+ale spoľahni sa na mňa, Milá Mita!
+Áno, máš pravdu...
+
+// Úloha 8 (Hovorila si o nejakom pláne...)
+Naozaj, musíme dosiahnuť Jadro.
+Moja intuícia mi hovorí, že tam nájdeme
+riešenie všetkých našich problémov.
+
+Ale prečo tam nejdeš sama? Prečo potrebuješ hráča?
+
+Z nejakého dôvodu my Mity nemôžeme
+vstúpiť do základnej miestnosti.
+Videla som to len zvonku.
+Ale vy hráči ste iní.
+Som si istá, že ty
+môžeš ísť dovnútra.
+Chceš diskutovať o pláne?
+Dobre.
+Skvelé.
+Správne...
+Je najvyšší čas, aby som ti predstavila
+Super Mitu!
+Má skvelú čiapku,
+tak ju volám
+Cappie.
+Preberala som s ňou plán,
+plán zastaviť Šialenú Mitu.
+Dovoľ mi predstaviť vás, [player]!
+
+
+Ahoj!
+Si môj... nový hráč?
+Ako sa voláš?
+Meno je...
+
+Len sekundu!
+Ty...
+...nepamätáš si ma?
+
+Čo?
+Kto do pekla si?
+
+Do prdele!
+[player]...
+Myslím, že ONA tu bola,
+Šialená Mita...
+Počúvaj!
+Skús si spomenúť, pre dobro nás všetkých!
+
+Pamätať si čo?
+A počkaj, prečo sa na seba podobáme?
+
+Uhm, zdá sa, že sme sa dostali do slepej uličky...
+Počúvaj, [player],
+veci sa dostali úplne
+mimo koľajníc!
+Mali sme použiť portál
+aby nám cestu stokrát uľahčil!
+Ale nemôžeme to rozbehnúť bez pomoci Cappie.
+A niektoré časti nám chýbajú...
+Možno je úzkostlivá, ale jej myseľ pracuje rýchlo...
+A čo urobíme?
+Ja... niečo vymyslím.
+Počkaj, ale čo jej urobila Šialená Mita?
+
+Ja...to som už videla...
+Zabila ju.
+Zabila ju?!
+
+A zomrela...
+Super Mita sa jednoducho reštartuje.
+Obnovila výrobné nastavenia
+a zabudla na všetko dôležité.
+Čo znamená...
+náš plán nebude fungovať.
+
+Teraz je to hrozné...
+Lepšie ako navždy zmiznúť, myslím...
+Ale kto to môže s istotou povedať?
+A čo my hráči?
+Vynuluje nás zabíjanie aj naše spomienky?
+
+Vaše spomienky sa určite dajú resetovať.
+Ale až potom, čo ste sa zmenili na kazetu.
+A čo sa stane tým z vás, ktorí sú zabití...
+ja neviem.
+
+Vždy kazety... Tak, ako to môžem povedať
+či som kazeta alebo nie?
+
+Poď sem,
+Skontrolujem ťa.
+// MitaKind check
+Jej,
+ešte nie si kazeta.
+Si živý, dýchajúci hráč.
+
+To je dobrá správa...
+
+Jasné, ale čo teraz narobíme...
+Nechaj ma premýšľať...
+Musíme zmeniť celý náš plán, hneď teraz.
+Hmm...
+Počkaj chvíľku...
+Áno, myslím, že mám nápad!
+Daj prsteň!
+
+Áno.
+Musím zmeniť trasu.
+
+Aký plán si vymyslela?
+
+Počúvaj, miláčik,
+budeš musieť prejsť cez iné verzie
+dostať sa do Jadra.
+Plnou parou vpred, počuješ?
+
+A mám ísť sám?
+Ale neviem cestu, ani ako sa tam dostanem.
+
+Pomôžem ti ako len budem môcť,
+koľko to situácia dovolí.
+Dám ti pokyny a
+posnažím sa.
+A potom sa porozprávame...
+Najprv sa trochu pohraj s Cappie.
+Potrebujem tak 10 minút...
+
+// MitaKind pripravený, ak je hráč blízko
+OK.
+Hotovo!
+// MitaKind pripravený
+[player],
+Poď sem.
+// Prsteň MitaKind
+Vezmi si toto.
+Bohužiaľ, [player],
+Zatiaľ budeš musieť ísť sám,
+Musím prísť na to, čo sa tu deje.
+Môj plán bol bezchybný...
+Ale sme na tom horšie ako kedykoľvek predtým.
+Musím prísť na to, čo sa pokazilo,
+a kam zmizli naše prípravy...
+Pokúsim sa ich nájsť.
+Možno sa nám ešte podarí dať portál dokopy.
+Ale čas je dôležitý.
+Šialená Mita vie o tomto mieste,
+a zostať tu znamená riskovať všetko.
+Veľa šťastia, [player]! Do skorého videnia!
+
+Správne...
+Len dúfam, že budem žiť dosť dlho, aby som ťa znova stretol...
+
+
+
+
+
+
+
+
+
+
+// Chibi hráči
+Prečo?
+Kto som?
+Chcem ísť domov!
+Ako?
+Prečo?
+
+Čo to...?
+
+// LimpingPerson
+Ty si...
+skutočná osoba?
+
+Ahoj!
+Si tu nový?
+Nový?
+Si z reálneho sveta, však?
+
+Áno...
+Uhm, si v poriadku?
+
+Je to len krívanie, neboj sa toho.
+Som tu asi rok,
+a ide mi to skvele.
+Dobre... Čo je toto za miesto?
+Je to akási diera medzi verziami.
+Vieš, ako sa odtiaľto dostať?
+
+Nemôžem povedať, že áno.
+Okrem toho nechcem odísť.
+Ja nepotrebujem.
+Err, prečo nie?
+Dosť bolo hovorenia. Ponáhľam sa.
+Moja milovaná Mita ma čaká.
+Musím ju nájsť...
+Čauko.
+Počkaj...!
+Strať sa!
+
+
+Počula som všetko!
+Neviem čo sa deje,
+ale je to všetko také zaujímavé!
+verím
+už vieš kto som, však?
+Ja som Mita!
+Ale očividne nie rovnaká ako tá druhá!
+Vieš, čo tým myslím, však?
+Pretože toto mám
+TU
+super čapku!
+A BOOOM!
+Úžasné rukavice!
+Ale to nie je všetko!
+Tiež roztomilú elektrickú gitaru!
+Milujem to taaaaak moc!
+Chceš, aby som zahrala melódiu?
+
+// Gitara MitaCap Áno
+Hah!
+Poď sem, môj drahý...
+V poriadku!
+Mohla som zahrať niečo zábavnejšie.
+Oh, dobre!
+// Gitara MitaCap č
+Eh, dobre.
+
+
+Hej
+ty si dosť energická.
+
+JA SOM!
+Určite SOM!
+Každopádne...
+Poďme
+sa zabaviť!
+
+// HRA HUMMER
+
+Aké pekné veľké tlačidlo.
+Chcem ho stlačiť.
+môžem?
+
+Oh, určite to stlačíš
+Ak to stihneš včas!
+Teraz sa najprv posaď!
+// Hráč si sadni
+Okej.
+Takže, čo teraz?
+Môžem stlačiť tlačidlo?
+
+Ha-ha!
+Sakra milujem túto hru!
+Ale najprv potrebujem nejaké vybavenie.
+Je niekde v mojom inventári!
+Len chvíľku...
+Errr!
+No...
+Ty vieš...
+Že je to hra pre dospelých, nie?
+
+Čo to bolo?
+
+Čo, ty nevieš?
+Je to na vylákanie bobrov z úkrytu...
+
+Vážne?
+Nevidel som tu žiadnych bobrov...
+
+Čo? Bobry?
+Môžem ťa ignorovať?
+Aby sme mohli začať hru?!
+
+Nemôžeš.
+
+O-o-dobre!
+Vieš o čom je táto hra?
+
+
+// Ako hrať hru s kladivom
+Vidíš čísla?
+To je časovač!
+Keď vyprší čas,
+to ti povie
+či stlačíš tlačidlo alebo nie.
+Ak si príliš pomalý,
+alebo ho stlačíš mimo otočenia,
+Udriem ťa po hlave kladivom!
+
+Počkaj, udrieš ma?
+
+Každopádne,
+pochopíš, keď začneme hrať!
+
+// Vykopnite hráča 1
+Au!
+Prečo je to tak ťažké?
+Bolelo to?
+Nie
+Potom pokračujme!
+
+// Vykopnite hráča 2
+Dobre,
+Na toto si zvykám.
+Budem ťa sledovať!
+Neopováž sa na to zvyknúť!
+
+// Vykopnite hráča 3
+Myslím, že toto nie je pre mňa.
+Ha-ha!
+Som úžasná!
+Som epická!
+A som energická!
+
+// Kick MitaCap 1
+Ach ty!
+dobre,
+Nakopem ťa do zadku!
+
+// Kick MitaCap 2
+Gah, opäť stratené!
+Nebolí to?
+Samozrejme, že nie! Je to plyšová hračka!
+Vyhral si.
+
+// Kick MitaCap 3
+Táto hra nie je zlá, heh.
+Je to zábava, nie?
+Aj mne sa to páči!
+A teraz si môj najväčší nepriateľ!
+
+// Koniec hry GameHammer
+To je všetko?
+Áno, to je všetko!
+Poďme.
+
+
+
+
+
+
+
+// HERNÝ TANEC
+Je to tanečný parket?
+Je to také maličké...
+
+
+Hurá!
+Zatancujeme si?
+Na začiatok,
+vyber si stopu!
+
+Poďme s týmto.
+
+Dobre!
+Idem prvá!
+Ukážem ti, ako sa to robí!
+
+// MitaCap StopDance 1
+Fíha!
+Takže,
+myslíš, že môžeš prekonať môj rekord?
+Poď, si na rade!
+
+// MitaCap StopDance 2
+Ach!
+Ako to?
+Si na rade!
+
+// MitaCap StopDance 3
+Tsk, tsk, tsk, tsk!
+dobre,
+poď na tanečný parket!
+
+// MitaCap = Strata 1
+Ha-ha!
+kto je tu šéf?
+
+// MitaCap = Strata 2
+Pew!
+Iba tri tlačidlá,
+ale ani to si nezvládol!
+
+// MitaCap = Strata 3
+Možno sedí na zadku
+cez tie gombíky
+získaš vyššie skóre. Ha-ha!
+
+// MitaCap = Win 1
+Úžasné!
+Úprimne, nemyslela som si
+že by si to dokázal!
+
+// MitaCap = Win 2
+Páni!
+To sú skvelé pohyby!
+Dobrá práca! Pekne!
+
+// MitaCap = Win 3
+Bam!
+Môžeš cítiť rytmus!
+Prirodzená tanečnica!
+
+// MitaCap = Kresba 1
+Ty!
+Ja!
+Tím!
+
+// MitaCap = Kresba 2
+Vlákna osudu nás spájajú!
+Dokonalý duet!
+
+// MitaCap = Kresba 3
+Len
+jedna chyba!
+A prehral si...
+
+// MitaCap Ďalej? 1
+Takže,
+čo tak ďalšie kolo?
+
+// MitaCap Ďalej? 2
+Skvelé, ešte posledná.
+Čo tak tanec?
+
+// MitaCap Endgame
+Poď, poď!
+Tancovali sme už dosť!
+
+// Len hovor
+// Fotografia
+Toto sú celkom úžasné fotky.
+Určite máš rada dobrú párty, však?
+
+Áno, som aká som!
+Ukázal im, ako sa to robí v tejto sračke! Bum!
+
+Um... ukázal kto presne?
+
+Naozaj, to sa pýtaš mňa?
+Koho to zaujíma! Stavím sa, že sú všetci slepí!
+
+// CutBoard
+hej,
+Je toho, ehm... toľko.
+Načo?
+
+Čo myslíš?
+Ide o to robiť úžasné veci!
+Ako...
+Krájanie mrkvy,
+a páči sa mi
+krájanie mrkvy,
+a ako...
+
+Dobre, pochopil som.
+
+Dobre, aby som bola spravodlivá,
+doska na krájanie sa pokazila ú-pl-ne! Čokoľvek to znamená...
+A teraz je ich kopa!
+
+// Knihy
+Koľkokrát si ich čítala, čo?
+Z nudy.
+
+Uf, nemám rada knihy!
+Mám rád prax!
+
+To je jeden spôsob, ako sa na veci pozerať.
+Ale bez teórie...
+
+Bum – pohyb, motorika, dotyk, vieš?
+Knihy sú len papier, rada som prítomná!
+Len keby si tu zostal so mnou,
+mohli by sme to urobiť, toľko!
+Som si istá, že by sme mohli...
+
+// Ovocie
+Sú tieto plody vôbec skutočné?
+Vyzerajú úžasne.
+Pokazia sa niekedy?
+
+O-o-oh, jablká?
+Nemajú čas sa pokaziť,
+pretože ich zjem všetky!
+A potom sa znova objavia...
+
+// Foto a kat
+Aké roztomilé mačiatko.
+
+Je chutné?
+
+Počkať, čo?
+Ty neješ mačky.
+
+Gah, ty hlupák!
+Ja to viem!
+Len som myslela
+že som vlastne nikdy žiadneho nevidela!
+Skutočného.
+Len fotky na internete.
+Sú roztomilé, však?
+
+Áno, sú naozaj milé.
+Mám rád mačky.
+
+// Mita Kind s prsteňom
+Čo je to?
+
+Je to rozhranie prsteňa,
+a mením trasu.
+
+Uhm, ale ty len hýbeš kruhmi.
+
+Môžu sa ti zdať ako kruhy.
+Ale pre mňa sú to dáta.
+
+Bude to trvať dlho?
+
+Pst! Neruš ma,
+a pôjde to oveľa rýchlejšie.
+
+Aha,
+takže ak ťa budem stále prerušovať,
+zostaneš tu dlhšie?
+
+Oh, Cappie,
+Priala by som si, aby sme mohli obnoviť tvoje spomienky...
+
+Myslím, že to nie je možné.
+
+Ale bolo by to také úžasné!
+
+Nemáme čas strácať čas.
+Musíme sa dostať do Jadra.
+
+Môžem ísť s tebou?
+
+Odpoveď je jednoduchá.
+
+Takže nemôžem?
+
+Samozrejme, že nie.
+
+// Player Chibi
+Meškám... super neskoro!
+Jem príliš veľa...
+Gah, zase práca?
+Kedy príde zajtrajšok?
+Kde je môj počítač?
+Vyrazia ma, ak neskončím včas!
+Zachránila som všetko?
+To ma nikto nemiluje?
+Kam ideme?
+Hej!
+Už mi dochádza trpezlivosť...
+Musím viac pracovať...
+Ako je všetko také veľké.
+Kde je môj telefón?
+Hm-m-m...
+Čo sa vlastne včera stalo?
+Dnešok jednoducho nemá koniec!
+Haloo?
+Máte voľnú posteľ?
+Čo mám robiť?
+Nestihnem skončiť načas...
+V čom je problém?
+Sú to steny?
+20-minútový oddych by mal stačiť...
+Spánok je pre porazených!
+Je čas umyť sa a pustiť sa do práce!
+Som hladný!
+Toto je asi zlé.
+
+// Hráč je preč 1
+ehm...
+
+Ahahaha.
+
+Pozri sa na to...
+Práve odišiel.
+Takto jednoducho.
+
+Aké zvláštne!
+A vtipné!
+
+Oh, no tak.
+[player], čo robíš?
+
+// Hráč je preč 2
+Počkať, čo?
+
+Zase odchádzaš?
+
+Dobre!
+Dobre, odpustím ti.
+
+[player], vráť sa k nám!
+
+// Nedávajte pozor
+Ani sa na mňa nepozrel!
+nuda...
+
+// quest Cap 1
+Aký je tvoj plán?
+
+Môj plán?
+Aký plán?
+
+Oh, správne.
+Stratila si spomienky.
+
+Ste naozaj niečo, chlapci!
+Povedať mi, že som si naozaj mala niečo pamätať!
+Dráždiš ma?
+Ale pri pohľade na ten tvoj výraz...
+To neviem povedať!
+
+// quest Cap 2
+Ako videnie
+presnej repliky pociťuješ?
+Vieš, ten s prsteňom.
+
+Áno, tak veľmi som na ňu chcela syčať!
+Vieš, zo šoku.
+Svätá moly! Pozri, je to môj klon!
+Aj keď nie je taká cool.
+Takže mi je lepšie, heh.
+Pozri sa na jej zamračenú tvár...
+
+Hneď som tu.
+Počujem všetko, čo hovoríš!
+
+// quest Cap 3
+Nebaví ťa nosiť tú čiapku?
+A nepotia sa ti v tých rukaviciach ruky?
+Prečo si ich nedáš dole?
+
+Emm...
+Ty si taký vtipkár!
+Alebo si mám vyzliecť niečo iné?
+
+To som myslel vážne.
+Oh, dobre.
+
+// Mrkva
+Ojoj
+To je tona mrkvy!
+Aký vtipný chrobák!
+Ha-ha-ha!
+
+// DoorExit
+Počkaj, vydrž!
+Nechci vedieť, čo tam je...
+Nech je to tajomstvo.
+
+Čo tam je?
+
+Tajomstvo je tajomstvo,
+a tajomstvá sú na to, aby sa zachovali.
+
+Uh-huh.
+Prečo sa vzrušuješ?
+
+// Tetris
+Och!
+Čo je to?
+Konzola!?
+Skúsme to!
+
+Och.
+
+Ako to máš vôbec hrať?
+
+Len zbieraš mince,
+a vyhýbaš sa žabám.
+
+Gah, to znie viac ako nudné.
+Vážne, tomu hovoríš hra?
+
+// Opäť Tetris
+To si kde zobrala?
+Nie je to tak, že som ti to vrátila.
+Divné, nemyslíš?
+
+// TV
+Uf!
+Pozri sa na to,
+našiel si chybu!
+Tým sa má začať video
+ale namiesto toho zapne TV
+zapnuté a vypnuté!
+Celkom fajn, nemyslíš?
+
+// Hráč si sadni
+Myslím, že ešte počkám.
+
+O čo ide?
+Prebuď sa!
+Poďme sa zabaviť!
+
+// Dovidenia 1
+Vyjdi von cez tie dvere
+do haly.
+
+Zbohom!
+
+// Dovidenia 2
+Je čas, aby si odišiel, [hráč]!
+Choď, neboj sa!
+
+Nikdy by som
+ťa nenechala samého!
+Tak zostaň so mnou!
+
+Cappie!
+Bez srandy, dobre?
+
+Bach!
+
+// Dovidenia 3
+Čo tu stojíš?
+Čas sa nám kráti!
+
+Ahoj!
+Err, myslím zbohom!

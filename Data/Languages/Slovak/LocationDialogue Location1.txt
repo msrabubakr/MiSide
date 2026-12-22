@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Ahoj, Volám sa Mita!
+Ako sa voláš?
+Teší ma, [player]!
+Um... [player],
+Veľmi som sa ponáhľala a teraz je tu neporiadok...
+Mohol by si mi pomôcť trochu upratať?
+Wau..
+Ďakujem krásne!
+
+[Player], škvŕka mi v bruchu...
+Som veľmi hladná...
+Myslíš, že by si mi mohol pomôcť získať ingrediencie na nejakú kuraciu polievku?
+Jej! Máš všetko!
+Uvaríme to spolu?
+
+
+Vitaj späť, [player]! Dnes som rozmýšľala nad kúpou prenosného televízora
+s jednou malou anténkou. Ideálne na prechádzky, nemyslíš?
+Mimochodom, môžeš hrať hry, aby si zarobil peniaze.
+Čo keby si zahral, zarobil nejaké peniažky a potom mi kúpil televízor?
+
+Jej! Dokázal si to! Máš dosť na to, aby si mi kúpil ten prenosný televízor!
+To je on! Malý, prenosný a lacný, presne to, čo som chcela.
+Ďakujem!
+
+Ahoj, [player]! Si taká veľká pomoc, úprimne, som veľmi rada.
+Ale, och... ten televízor? Bol super, ale už sa pokazil.
+Každopádne, mohol by si mi pomôcť presunúť tento šatník?
+Je veľmi ťažký...
+Ďakujem krásne, zlatíčko moje!
+
+Och, [player]! Je to len deň, ale veľmi si mi chýbal!
+Bola by som rada, keby si ma navštevoval častejšie.
+
+To je pre mňa?
+Ďakujem, ďakujem, ďakujeem!
+
+Ahoj, [player]! Som tak premýšľala...
+Kiežby sme sa mohli stretnúť osobne.
+Je to také frustrujúce, že nemôžem.
+Vždy mi pomáhaš, si taký láskavý každý deň...
+Kiežby som mohla niečo urobiť aj pre teba.
+...
+Och, mám nápad!
+A teraz sme spolu.
+Odlož telefón.
+
+
+// Tričko na posteli
+Prečo tu ležíš a nič nerobíš?
+// Rubikova kocka
+No, nemôžem povedať, že by som z toho mal veľa úžitku...
+Raz som ju vyriešil a už som sa jej nikdy nedotkol.
+Asi sa bojím, že to druhýkrát nezvládnem?
+// Počítač
+Pozrime sa, čo mám na dnes...
+Nastav si zoznam úloh,
+Urob reakcie postáv,
+A možno urobiť nejaké kódovanie.
+// Lietadlo
+Postavený tak, aby stúpal!
+// Kôš v rohu
+Ugh, vždy som príliš zaneprázdnený na vynesenie smetí...
+Ale raz sa k tomu určite dostanem!
+...Teraz, kedy presne som plánoval si upratať izbu?
+// Fotka mačky na melóne
+Moc ju milujem...
+Mačka na melóne.
+// Fotka s dievčaťom
+Vôbec sa nepodobáme,
+moja sestra a ja.
+Vždy je vonku,
+A ja len trčím doma.
+// Fotka s ľuďmi
+Hmm...
+Kancelársky život naozaj vŕtal
+do nás etiketu, však?
+Stále sa cítim zvláštne zviazaný
+Mojim kolegom...
+Ale...
+uvidím ich ešte?
+...Počkať, prečo som sem dal tento obrázok?
+
+
+
+
+
+
+
+
+// Nope name
+...
+Och, nie.
+Och nie, toto nebude fungovať.
+
+// Name Developer
+Naozaj chceš mať meno vývojára?
+Lichotí mi to, ale…
+
+// Bad name
+Bola by som radšej, keby si sa tak nevolal.
+Vôbec to nie je v pohode.
+
+// Go restart
+Nie, takto sa to nerobí. Začnime odznova.
+
+// Name with numbers
+Och, takže ideš s číslami? Kde je v tom kreativita?
+Och, no, je to tvoja voľba!
+
+// Name Mita
+Mita?
+Naozaj si sa pomenoval po mne??
+Ale… to je aj tvoje meno?
+Bez urážky, ale myslím, že by som tu mala byť jediná Mita ♪
+
+// Day 10
+Och, si späť!
+Hej, stratila som hrebeň…
+Pomôžeš mi ho nájsť?
+Skús najprv skontrolovať nočný stolík, myslím, že som ho tam nechala.
+// Looked in the bedside table
+Hmm, tu nie je...
+Čo tak niekde inde?
+Len sa nepozeraj do rúry, dobre?
+Tam som sa už pozerala.
+// Looked into the stove
+Hej! Hovorila som ti aby si sa tam nepozeral!
+Otoč sa, ja to upracem!
+...Hotovo. Hľadajme niekde inde.
+Och, and, uh, zabudni na to čo si videl, jasné?
+// Found a hairbrush
+Našiel si ho! Dobrá práca!
+Takže, čo by sme mali robiť ďalej?

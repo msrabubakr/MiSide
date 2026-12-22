@@ -1,0 +1,150 @@
+﻿
+Mita?
+
+Te meg hogy a csudába kerültél ide?
+
+Te vagy az, Mita?
+De mégis olyan más vagy...
+
+Jó megfigyelés.
+És igen,
+Én más Mita vagyok.
+Vele nagyon vigyázz.
+Téboly-Mita rosszban sántikál.
+
+Téboly-Mita?
+
+Nincs idő elmagyarázni.
+Majd később, addig is...
+add ide a kulcsot! A kanapé mellett találod.
+
+De...
+
+Majd utána beszélgetünk!
+Add ide a kulcsot.
+Itt egy gyűrű.
+Egy gyűrű?
+Ki akarsz szabadulni, nem?
+Hát, igen...
+Akkor húzd fel az ujjadra.
+Hidd el,
+nagyon nagy szükséged lesz rá.
+
+Értem...
+Be se mutatkoztam.
+Én [player] vagyok.
+
+Örvendek,
+[player].
+Én Mita vagyok.
+
+
+
+
+
+
+
+
+// MitaKind quest 1
+Látod azt a
+konzolt ott lent?
+
+Ez egy videó?
+Ki van most Mitával?
+
+Ez most zajlik éppen.
+Jelenleg egy másik játékost
+használ ki.
+Téged is kazettává
+fog alakítani!
+
+Sürgősen el kell tünnöm innen.
+És neked is.
+
+Igen, igen.
+
+Szóval, hogy van ez?
+Éppen kihasználja az embert, nem?
+Mi történik, ha kihúzom innen a kazettát?
+
+Maradandó károsodást
+okozhat a kazettában.
+Vagyis akkor...
+A játékos meghalhat.
+
+...
+És ha csak szimplán kikapcsolom a konzolt?
+
+Megpróbálhatod...
+Találni fogsz egy piros gombot.
+Látod?
+Megvan.
+Nyomd meg.
+
+// MitaKind quest 2
+Még itt kell maradnom.
+Többet kell róla megtudnom,
+ezért még kikérdezem őt...
+Bár nem biztos, hogy válaszolni fog.
+
+// MitaKind quest 3
+Ez eredetileg az én verzióm.
+Éppen egy játékossal töltöttem az időm,
+amikor valami hirtelen megváltozott.
+Aztán ő megjelent.
+A játékost kazettává változtatta,
+engem meg ide zárt be.
+
+Kazettává változtatott egy játékost?
+Ilyet is tud csinálni?
+De miért?
+Mi haszna van neki a kazettákkal?
+
+Nyilván nem százas a nő...
+Velünk játszadozik, hogy a tervét megvalósítsa,
+a játékosok kazettákká alakítását.
+Páran még észbe se kaptak, hogy mi történt velük.
+De akik meg igen, azok semmit se tettek, hogy mentsék a bőrüket... Mita bájossága miatt.
+Ez nem semmi.
+Segítened kell nekünk!
+Én? Hogyan?
+Majd kitaláljuk!
+Ha segítesz, én is segítek neked!
+Talán ez az egyetlen esélyünk.
+A gyűrű elvezet téged egy másik verzióba.
+Majd ott találkozunk.
+
+// MitaKind quest 4
+Még mindig nem értem
+mi történt odafent.
+Az a Mita...
+megpróbált engem ölni?
+
+Megölni?
+Annál is rosszabbat talált ki a számodra.
+Szóval siess!
+
+// Hide!
+A csudába! Bújj el, gyorsan!
+Hogy mit csináljak...?
+Siess! Mindjárt itt van!
+A gyűrű megmondja hová bújj el, majd fuss ki az ajtón!
+
+
+Elárulod, hogy hol van?
+
+Miért tenném?
+Biztos megölöd őt.
+
+Szóval nemet mondasz, mi?
+Értem én, szeretsz játszadozni.
+Tudom, hogy itt van valahol.
+
+Miért bánsz velünk így?
+Semmit sem értek, komolyan mondom!
+És egyáltalán...
+mi hasznod van a játékosokkal?
+Ők emberek, nem játékok!
+Komolyan, mit képzelsz?
+
+Pofád lapos, te zajbábú!

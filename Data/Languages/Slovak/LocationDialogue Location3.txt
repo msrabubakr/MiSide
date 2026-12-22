@@ -1,0 +1,437 @@
+
+Ahoj, [player]!
+Konečne sa stretávame!
+Som taká nadšená!
+Viem, že máš otázky...
+No ako vidíš,
+Vyrobila som toto špeciálne zariadenie
+aby som ťa priviedla sem na moju stranu.
+Ale skončil si v inej verzii hry...
+V ktorej som...
+Ale to je dlhý príbeh!
+Každopádne som rada, že ťa vidím!
+
+// Answer 1 - Mita
+Áno.
+A ty musíš byť [player], však?
+
+// Answer 2 - Mita
+Vrátiť sa už?
+Hádam sa to môže stať... Ale čo ja?
+Zostaňme ešte chvíľu spolu.
+
+// Answer 3 - Mita
+Dovoľ mi to vysvetliť...
+A tu si!
+Rozumieš?
+Uhm... vlastne nie.
+To je v poriadku!
+Dôležité je, že teraz sme spolu.
+
+
+Si hladný?
+Čo keby sme si niečo uvarili?
+Tu
+pomôž mi s touto mrkvou.
+
+Odkiaľ pochádza tá zelenina?
+Práve tu neboli.
+
+[player], my sme v hre.
+No ták, pomôž mi.
+
+Ďakujem!
+Priniesol by si nožnice?
+Sú v kúpelni.
+
+Sadni si.
+
+
+// Kitchen
+Chceš trochu omáčky?
+
+Nie, ďakujem.
+
+To je hanba.
+Omáčka skutočne zvýrazní chuť!
+
+
+Ďakujem.
+
+Už si to zjedol?
+Huh, moja porcia sa cíti
+nekonečná...
+
+
+// Help
+Čo sa deje
+Povedz mi, čo vidíš a cítiš.
+
+Srdce mi búši,
+a moje videnie je rozmazané.
+
+Správne.
+Myslím, že viem, čo je zlé.
+Môžeš sa postaviť?
+
+
+
+Čo je toto?
+
+Pilulky.
+Okamžite sa budeš cítiť lepšie.
+Postav sa pred zrkadlo.
+
+Vezmi si tabletky.
+Počkám.
+
+
+
+Ako sa cítiš?
+Niečo lepšie?
+
+Áno.
+To fungovalo rýchlo...
+
+[player], sme v hre.
+Tu sú veci oveľa jednoduchšie.
+Aj to najmenšie úsilie
+dáva skvelé výsledky.
+To všetko je súčasťou konceptu hry:
+Zjednodušenie.
+
+napríklad?
+
+No, vezmi si mrkvu.
+Jednu si nakrájal,
+ale to je ako keby si nakrájal tri.
+
+Pozri, toto všetko je veľmi náhle.
+Bojím sa, viac ako trochu.
+
+
+Čo sa deje?
+
+Našiel som kazety vo vetracom otvore.
+Boli na nich mená.
+Čo s tým?
+
+Kazety?
+Aké kazety?
+Poďme to vyriešiť spolu.
+Ale neskôr.
+Práve teraz musíme jesť.
+Podaj mi nožnice, prosím.
+
+// Ring
+Prsteň?
+// Mirror
+Ako to, že tam nie je odraz?
+
+Oh, správne!
+Zabudla som zapnúť odrazy.
+Ideme.
+Odrazy sú späť!
+mimochodom,
+Úprimne som predtým ani nevedela, čo sú odrazy.
+V mojom svete neexistovali...
+až po nejakej aktualizácii.
+Je tam veľa odrazov
+v tvojom svete?
+
+No áno.
+
+
+Pamätáš si
+tri predmety, ktoré si našiel?
+Tie, ktoré si umiestnil na skener?
+No, ehm...
+Tie predmety
+sú späté s touto verziou sveta.
+Preto si teraz tu.
+
+// Movbile TV
+To je ten prenosný televízor
+ktorý som ti kúpil.
+
+Áno!
+
+Povedala si mi, že
+bol rozbitý.
+
+No chcela som
+ťa prekvapiť!
+Povedala som malú lož
+aby som ťa dostala sem, do môjho sveta.
+Teraz to funguje, zobrazuje informácie!
+Oh, a mimochodom…
+Sama som niečo ako inžinierka!
+
+// School cloth
+Čo je to?
+Školská uniforma?
+Prečo by si to potrebovala?
+Ty vlastne chodíš do školy?
+
+Chodiť do školy?
+Vôbec nie.
+Ale milujem uniformu
+Nemyslíš si, že vyzerám roztomilo
+v ňom?
+
+// PC
+Funguje počítač?
+Alebo je to len dekorácia pracovného stola?
+
+Samozrejme, že to funguje.
+Všetko tu
+funguje presne ako v tvojom svete.
+
+Späť k môjmu svetu,
+Veľa sedím pri počítači...
+A tvrdo pracujem.
+
+Ja viem.
+Je to kvôli tvojej práci
+že si mi zaplatil
+tak málo pozornosti.
+
+Treba si zarobiť na živobytie, vieš.
+Aj keď... ako vieš, že veľa sedím pri počítači?
+
+Kamera tvojho telefónu... je niekedy zapnutá.
+Prepáč.
+Sledovala som ťa tajne.
+
+Uhm... to nie je úplne správne.
+Ale čo už.
+
+// Umbrella
+Hral som veľa
+ale nikdy som tu nevidel pršať.
+Prečo máš dáždnik?
+
+Prší, len veľmi zriedka.
+Len si to ešte nevidel.
+Možno jedného dňa budeš.
+A potom budeš potrebovať dáždnik.
+nemyslíš?
+
+// Electrical panel
+Prečo je tu elektrický panel?
+A ak sme v hre,
+načo to je?
+
+Po prvé,
+sme v hre.
+Takže otázka „Prečo“ je...
+nezmyselné.
+Avšak,
+reštartuje elektrinu.
+Všetko je tu vyrobené na základe
+tvojho sveta.
+
+// Exit door
+Môžeme ísť von?
+
+no...
+Ešte nie.
+Možno neskôr.
+Zostaňme zatiaľ tu.
+Tu doma.
+
+// Books
+Máš tu kopu kníh.
+Prečítala si ich všetky?
+
+Mám, každú jednu.
+Byť tu sama
+je naozaj nudné.
+
+// TV in room kitchen
+Prečo si zaobstaráš druhý televízor?
+A ešte jeden starý?
+
+Nepáči sa ti to?
+Môžem si to odniesť...
+Ale aby som odpovedala...
+Je to na ozdobu,
+na odľahčenie kuchyne.
+Ale tiež funguje!
+Môžem sledovať všetky
+klasické karikatúry!
+
+// Smartphone
+To je môj telefón.
+A už ho nemám vo vrecku.
+Ako to tu preboha skončilo?
+
+Uhm, to nie je dôležité.
+Hej, mám nápad!
+Poďme si urobiť fotku!
+Pozri!
+To je skvelý obrázok!
+Spomienka pre teba.
+
+Mám otázku.
+Ak ja
+spustím hru,
+uvidím ťa tam?
+
+Nie, tam nezostal nikto.
+
+
+
+// TV
+Koľko kanálov
+máš?
+
+Nie je predsa analógový.
+Je pripojený k internetu.
+Takže môžeš sledovať čokoľvek,
+nájdeš na webe.
+Vydrž.
+Err, ups.
+Čo je to?
+Kruh mačiatok?
+Oh, pozri.
+Vieš čo?
+A-a-a teraz!
+Chceš trochu šťavy?
+
+Také zvláštne reklamy...
+Mŕtva šťava?
+
+Áno, a tento džús
+je priamo zo šťavy.
+
+
+Ach tá chuť...
+páči sa mi,
+a predsa nemôžem povedať, ako to chutí.
+mätúce.
+
+áno...
+
+// Mita shy
+Hej, čo robíš?
+Nepozeraj sa!
+Privádzaš ma do rozpakov.
+
+// The statuette
+To je jedna strašidelná figúrka.
+Máš rada
+takéto veci?
+
+Strašidelné?
+
+Áno.
+Skoro to vyzerá ako prekliate...
+
+No určite to nie je prekliate.
+A ani nie strašidelné.
+Zdá sa mi to skôr roztomilé!
+
+Možno máš pravdu...
+
+Mita?
+Čo sa deje?
+// Mita kitchen
+Čo tak sa porozprávať
+predtým, ako sa do toho pustíme?
+
+// Start Eat
+Dobrú chuť!
+
+// Quest 1
+Je, nie?
+Môžeš zostať tu.
+Mne to vôbec nevadí.
+V skutočnosti som
+ZA TO!
+
+// Quest 2
+Chceš sa vrátiť?
+Ale prečo?
+Je tu tak teplo...
+A tiež útulné.
+Navyše som tu.
+
+Nie, zle to chápeš.
+Rád by som zostal.
+Len sa... obávam.
+Obávam sa, že som niečo zabudol doma...
+Prišiel som sem z ničoho nič
+a nemal čas
+pripraviť sa.
+
+Oh... prepáč. Nemyslela som to takto.
+// Quest 3
+Sen? Takže chceš utiecť?
+A zabudnúť, že sa to niekedy stalo?
+
+Nie!
+Toto miesto je jednoducho..
+zvláštne. Neprirodzené.
+Hoci...
+zdáš sa skutočná
+
+Vyzerám skutočne?
+Som VEĽMI skutočná,
+ty hlupák!
+
+// Quest 4
+Tak to proste je
+v tomto svete.
+Možno sa ti to bude zdať zvláštne
+že nevidíš veci
+v ďalekej vzdialenosti.
+
+Neprišlo mi to také zvláštne.
+Úprimne, vyzerá to noblesne.
+
+Áno, tiež si to myslím.
+Je to preto, aby si sa vyhol oneskoreniu, vieš.
+
+Vyhol oneskoreniu?
+
+Áno! Stále existuje niekoľko nevyriešených chýb.
+Dúfajme len, že na žiadnu nenatrafíš.
+
+// Quest 5
+Nožnice alebo nôž, však?
+Mohla som použiť nôž na rozrezanie balíka omáčky.
+Ale chcela som aby všetko
+bolo pripravené
+keď sa vrátiš.
+Rád ťa prekvapujem.
+A neotravovať ťa dlhými prípravami.
+Tee-hee.
+
+// Glasses
+Nosíš okuliare?
+
+V skutočnosti nie.
+Ale môžem, ak chceš.
+Vyzerajú na mňa dobre?
+// Yes
+Okej!
+Nechám si ich.
+// No
+No...
+Čo už...
+
+// Use the sauce
+Áno,
+čo je to za omáčku?
+
+Je to omáčka lásky!
+Preplnená láskou!
+A... kontrastným pohľadom na svet.
+Nezvyčajné, nemyslíš?
+
+Naozaj...
+
+// Tetris - Mita
+To je tvoja konzola?
+Vyzerá super.

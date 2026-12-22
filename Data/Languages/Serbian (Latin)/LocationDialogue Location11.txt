@@ -1,0 +1,188 @@
+
+Pozdrav!
+Ups!
+Praštaj,
+zamalo te ubih.
+...
+Frižider, to jest... frižider te je zamalo ubio.
+Nisam ja ništa kriva,
+Kunem se!
+Majke mi!
+
+Aha, verujem ti!
+
+Ali ozbiljno,
+ovo mesto je opasno...
+pogotovo za tebe.
+
+// After a while 1
+Izgleda da uopšte nisi kukavica!
+Gledajući te
+kako prolaziš
+ova mesta je zabavno...
+Beži, slatkišu, beži!
+Stići ći te!
+Bravo, dečko!
+Vau, ovo je zabavno!
+
+// After a while 2
+Videla da ideš ka žičari.
+To je najduži put
+između verzija...
+Pitam se kako ćeš se snaći
+sa onima koji žive tu
+u toj magli.
+
+// Panties
+Šta misliš da radiš?
+Molim te...
+Ne gledaj!
+Budalo!
+Blesavko...
+
+
+Oh, dobro...
+
+
+Srećno!
+
+
+Ko je to?
+Mogu da te osetim...
+Slušaj me,
+ti si igrač,
+zar ne?
+Pomozi mi da pronađem...
+da pronađem...
+Čekaj da razmislim...
+um mi je zamućen...
+Šta se za ime sveta dešava ovde?
+// Cry 1
+Želela sam jednom sve da zaboravim...
+Slomila sam svako ogledalo,
+pocepala sve fotografije...
+ali sada...
+sada žalim što sam to uradila.
+Koliko sam samo bila glupa...
+Svako pravi greške, da...
+Ali šta radiš
+kad su posledice katastrofalne?
+Volela bih da mogu da vratim vreme...
+// Cry 2
+Kažu da vreme rane leči...
+Ali šta je vreme?
+Više ni u šta ne verujem...
+Ali ako vreme može da leči,
+ili makar da me odvede,
+daleko od ovog sveta...
+Onda te molim,
+ubrzaj vreme.
+I nek me ono konačno ubije,
+jednom za svagda.
+// Cry 3
+Ona je voljena...
+Jesam li i ja volela, ikada?
+Ali moja ljubav je drugačija;
+njena ljubav je živopisna,
+vredna prezira...
+vatrena...
+nemilosrdna...
+zavidna...
+besna...
+luda...
+// Cry 4
+Zvali su me osećajnom...
+"Previše brineš, Mita"...
+"Proći ćeš kroz ovo, Mita"...
+"Nisi sama, Mita"...
+To su mi pričali. I šta je ostalo?
+Tuga,
+očajanje...
+i strah.
+// Cry 5
+Beskosirna sam...
+Ne mogu se setiti...
+ičega...
+Samo beskrajni odjeci u glavi...
+Ne mogu podneti činjenicu
+da sam zarobljena ovde...
+Oduvek sam bila ovde,
+ali zašto?
+Ne mogu da se setim...
+Hoće li ikad prestati?
+Ne znam...
+
+// Mita get picture
+Ovo je...
+crtež...
+Sada se sećam,
+hvala ti...
+Ali, moje lice...
+Nemam svoje lice...
+ONA je kriva.
+Uzela je deo mene...
+i bacila ga...
+Snažna je...
+i pametna.
+Nemam prava da te zaustavim, igraču.
+Pogledaj u ormar...
+
+
+Hej!
+Na putu si mi!
+Samo ćeš stojati tu?
+Samo mi se skloni sa puta!
+Pusti me da prođem!
+Samo zato što si veliki, ne znači da si svemoćan!
+
+// HEY! STOP!
+Zašto me pratiš?!
+Gubi se!
+
+
+
+
+// Funicular - radio voice
+Čekaj malo... Igraču?
+Šta ti radiš ovde?
+
+Ko je to?
+
+Još jedan igrač.
+Ja sam Mitafon.
+Ja kontrolišem žičaru.
+Shvataš li
+da si se uputio u svoju propast?
+
+Možda,
+Ali to mi je jedini put.
+
+U pravu si.
+Pritisni dugme i sedi za top.
+
+Top?
+
+Aha.
+Mislio si da ćeš da kruziraš žičarom?
+Moraš da uništiš čudovišta u ovoj mini-igri,
+tako da se pripremi.
+
+// Funicular go
+U redu, vreme je da krenemo.
+// Funicular win
+Neverovatno!
+Uspeo si.
+// Funicular stop
+Hej, beži odavde.
+Lepo i brzo!
+// Funicular wait 2
+Zašto si i dalje ovde?
+Rekla sam ti da bežiš odavde.
+// Funicular wait 3
+Ne shvatam...
+zašto samo stojiš tu?
+// Funicular tetris
+Šta? Konzola?
+Čoveče...
+// Funicular goodbye
+Ćao.

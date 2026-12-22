@@ -1,0 +1,87 @@
+
+Hey, du!
+Hallo!
+Du willst hier raus?
+Dann hilf mir, den Schlüssel zu finden!
+// Key Search
+Mist! Da ist kein Schlüssel...
+Leer!
+Rein gar nichts!
+Gefunden!
+
+// The usual conversation
+Ich dachte, du wärst kleiner!
+Aber du bist so groß...
+Wie eine Schwester!
+
+Ähm… Schwester?
+
+Ja, Schwester.
+Tu nicht so, als hättest du sie nie getroffen!
+
+Hast du denn? Das ist nicht die korrekte Bezeichnung...
+
+Bist du ein Trottel?
+
+Ähm…
+
+Offenbar schon…
+Na los, zeig mir, wo ich den Schlüssel finde!
+
+// Next work
+Hier.
+Kipp das Eisen in die Röhre!
+Danke!
+Hol jetzt das Holz für mich herunter!
+Danke dir.
+Hilf jetzt hierbei!
+Fertig! Und nun…
+Sieh nur, wie hübsch!
+Drück drauf, na los!
+Hey!
+Das war's. Nimm ihn!
+Der Schlüssel gehört dir!
+
+
+
+
+
+
+
+
+
+// Quest 1 (Are you Mita?)
+Ich bin ChibiMita.fbx!
+Mit einer Menge Zeilen,
+der simpelsten Ausstattung
+und dem reizendsten Haar!
+
+// Quest 2 (Have we seen each other yet?)
+Herr Dummkopf...
+Du bist wirklich süß,
+wenn du so blöde Fragen stellst.
+Allerdings
+sehe ich dich zum ersten Mal!
+Aber…
+Falls jemand doch mein zauberhaftes Antlitz stehlen würde,
+hätte er ein schlechtes Gewissen!
+
+// Quest 3 (Why are you here?)
+Kapierst du es nicht?
+Das hier ist ein Checkpoint -
+ein Test, bei dem du Köpfchen beweisen musst!
+Und jetzt komm!
+Ich eskortiere die töricht Verlorenen!
+
+// Quest 4 (Why are you helping me?)
+Und wer bist du,
+dass ich dir NICHT helfen sollte?
+
+Was?
+
+Dummkopf.
+Du bist einfach so erschienen!
+Du solltest nicht hier sein...
+Also helfe ich dir!
+
+Tschüssi, Dummerchen!

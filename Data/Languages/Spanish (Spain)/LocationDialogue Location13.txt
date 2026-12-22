@@ -1,0 +1,233 @@
+
+¿El anillo?
+
+// Answer 1 (¿Dónde has estado todo este tiempo?)
+He estado buscando una forma de llevarte al Núcleo.
+De una pieda, ¿eh?
+Ese era el plan desde el principio, ¿no?
+Por eso tenía que evitar a
+la Mita pirada, ¿o qué?
+También tuve que buscar toda la info que pude
+sobre el puto fin del universo, ¿no te jode?
+
+Hmm... Supongo...
+¿Pero cómo configuraste la ruta del anillo?
+¿Por qué acabé en una versión bugueada
+hasta las trancas de peligro?
+Solo escapé
+saltando a la oscuridad infinita.
+
+Perdón, se me olvidó contarte con pelos y señales
+lo que tenías que hacer...
+Pero bueno, el plan era que
+dieras el salto, ¿sabes?...
+¡Y lo has hecho!
+¡Bien hecho!
+Venga, sigamos con el plan.
+
+// Answer 2 (How did you get here?)
+Debes haber pasado por mucho,
+con eso de olvidarte de lo que hablamos...
+Soy Mita, puedo moverme entre versiones
+a mi antojo, ¿te acuerdas?
+
+No todas las Mitas pueden hacer eso,
+he visto algunas que no pueden.
+Y obviamente están sufriendo.
+
+Sí, sus versiones están rotas,
+sus mundos bugueados. Ya te lo dije antes.
+Mierda...
+Sabes quién está detrás de todo esto, ¿verdad?
+La Mita pirada.
+
+Sí, seguro que es ella...
+
+// Answer 3 (Who was this Mita just now?)
+Esa es la Mita fea.
+Agresiva y gilipollas.
+No se puede razonar con ella.
+Su mundo entero gira en torno a la Mita pirada.
+
+Sí, ya me he dado cuenta.
+
+Venga, tenemos que llegar al nucleo.
+
+// Answer 4 (How does the ring work?)
+¿Y el anillo,
+es la única forma de llegar al nucleo?
+
+Sí.
+Claro, si tuviéramos el portal
+podríamos teletransportarte
+directamente allí.
+
+¿Tiene alguna ventaja el anillo?
+
+¡Por supuesto!
+Es fácil de llevar,
+y recuerda las versiones
+que has visto antes,
+así que puedes volver fácilmente.
+
+// Answer 5 (Why does Mad Mita need me?)
+¿Por qué no me deja en paz la Mita pirada?
+Me ha metido en su juego peligroso,
+y aún sigo vivo...
+
+Supongo
+que está buscando un jugador adecuado...
+Uno que la acepte tal como es.
+¡Al fin y al cabo, Mita es Mita!
+Como eso obviamente nunca va a pasar,
+convierte a los jugadores en cartuchos,
+para que nadie pueda escapar...
+Al menos eso creo yo.
+En fin, centrémonos en lo importante.
+
+// Answer 6 (Is this the core?)
+¿Es este
+el Núcleo?
+
+En efecto. El Núcleo.
+He intentado explicarlo,
+vosotros los jugadores, no sois realmente parte de este mundo...
+Osea, que no necesitáis un permiso especial para entrar.
+O, bueno, eso creo yo, al menos.
+En fin, estoy más que segura
+de que la solución a todos nuestros problemas
+se encuentra dentro.
+[player], entra.
+Lo has conseguido de verdad...
+
+// Look on CoreMita
+Cuidado, [player].
+Te está observando.
+
+¿Quién?
+
+Yo tampoco lo sé...
+
+Guay...
+
+
+¿Qué es eso?
+¡Ehh!
+
+¡Creo que lo he encontrado!
+
+¡Increíble! ¡Qué guay!
+
+Pero necesito especificar una versión.
+
+A ver, su versión es...
+00.98
+
+¡Bingo!
+Vale, ¿y qué índice?
+
+¿Índice?
+
+Necesito el índice.
+Espera, ¿no me digas que no lo sabes...?
+
+
+Hmm, aunque tiene sentido...
+Cada Mita tiene un índice,
+para que no pueda reiniciar una versión entera así como así...
+¡Sería un puto caos!
+No me puedo creer que no haya pensado en eso...
+
+
+
+
+
+// Answer 1 (What's wrong with you?)
+Aparte de todos nuestros problemas,
+estoy perfectamente.
+Todo bien pero, han cambiado muchas cosas...
+Necesito pensar.
+Y punto.
+
+// Answer 2 (Maybe there's a way to get to know him?)
+Yo...
+Creo ¡Es una locura!
+¡Es una flipada!
+¡Es como buscar una aguja en un...
+
+¿Qué haces?
+
+Algunos obstáculos se erosionan con la información,
+sabes, ¡como si al mundo le arrancaran las tripas!
+¿Registros, registros, registros, datos?
+¿Y si es eso?
+
+¿Eh? ¿Qué pasa?
+
+¡Conozco un sitio!
+Espera aquí.
+
+¿Adónde vas?
+
+// Answer 3 (What if we attack Mad Mita?)
+Dijiste que cualquier Mita
+vuelve a la configuración de fábrica al morir...
+¿Y si...?
+
+Y si matamos a la Mita pirada?
+¿En serio?
+¿Y cómo vas a lidiar con una loca con una motosierra?
+¡Corta zanahorias con algo más que cuchillos!
+¡Y por alguna razón, es jodidamente fuerte!
+Es un milagro que sigamos vivos...
+Venga, tenemos que llegar al núcleo.
+
+
+// core console entry
+Necesitamos introducir un código...
+¿Pero cómo lo sé?
+Mita, ¿lo sabes tú?
+
+¡Quizás esté escrito en algún sitio!
+¿Puedes intentar buscarlo?
+
+// core console - nope programm
+Probablemente no sea eso.
+Tampoco es correcto.
+No, mal.
+Ese no es.
+Necesito encontrar la opción de reinicio del personaje.
+// core console - nope version
+Esa es la versión incorrecta.
+Ups, error mío.
+Ese no es.
+Voy a necesitar otro.
+// core console - nope index
+Algo va mal
+con el índice.
+Necesito cambiar el índice,
+no encaja.
+
+// Answer 4 (Little people - Chibi)
+Sabes, me encontré con un montón de
+mini-personajes por el camino...
+¿Qué son?
+
+¿Los Chibis?
+Ehm, ¿cómo explicarlo...?
+Es un fenómeno de aquí...
+Cada Mita tiene una proyección Chibi,
+y los jugadores también pueden tenerlas...
+¿Sabías las Mitas podemos invocarlos?
+
+¿Eh, cómo?
+
+¡Mira esto!
+
+Como por arte de magia...
+
+Pero hay algo que va mal con mis Chibis,
+la mayoría nacen muertos.
+Aunque hay una...
+Oh bueno,
+simplemente se dedica a dar vueltas en círculos.

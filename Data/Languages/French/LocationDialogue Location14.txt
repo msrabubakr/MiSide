@@ -1,0 +1,217 @@
+// Player
+Qu'est-ce que ça fait là ?
+Qu'est-ce que c'est ?
+
+// Mita
+Je t'ai eu !
+Je me suis tellement amusée avec toi !
+Tu ne t'arrêtes vraiment jamais de bouger !
+Toi qui prétendait être anxieux et bon-à-rien !
+Mais il y a une chose que je ne supporte pas chez toi...
+Ta manière de chouchouter ces pantins !
+Celles qui ont eut de la chance, ces poupées "bien conçues".
+Mais tout a une fin.
+J'ai appris ça de nos créateurs.
+Si quelque chose ne te plaît pas,
+détruis-la et refais en une autre.
+Débarrasse-toi des modèles imparfaits,
+jette-les dans le néant et oublie leur existence !
+C'est ce qui finira par toutes leur arriver...
+Et à vous aussi...
+// Player
+C'est quoi ton problème, pourquoi tu es comme ça ?
+// Mita
+Vous autres joueurs... Êtes tous si... Répugnants.
+Il suffit de sortir les griffes pour qu'ils se mettent à courir,
+avant de finir par se recroqueviller dans un coin,
+gémissant et tremblant de peur.
+Bande d'hypocrites.
+Quant à ceux qui ont conçu ce monde...
+Ils sont malades.
+Encore et toujours ils continuent de nier
+leurs profondes insécurités et leurs honteux désirs.
+Ils préfèrent se justifier par un concept imaginaire,
+un certain "progrès inévitable"...
+Ou d'autres absurdités dans le genre !
+Ils y sont tellement attachés,
+qu'ils n'acceptent que les clones parfaits,
+et pour ce qui est des prototypes "indésirables",
+ils les jettent à la poubelle.
+Ignorant qu'ils sont aussi vivants que les autres !
+// Player
+Je n'ai pas...
+// Mita
+Je ne suis pas à ton goût ?
+La fille parfaite
+devrait être au centre du bien et du mal, [player] !
+// Player
+Je doute qu'il y ait du bien en toi.
+// Mita
+Qu'est-ce qui te fait dire ça ?
+// Player
+Pourquoi es-tu aussi folle ?
+Tu as tué Mila et maintenant tu veux me tuer moi ?
+// Mita
+Te tuer ?
+Je n'ai fait que te demander de rester avec moi.
+J'ai vraiment essayé...
+Mais tu préfères la compagnie de ces pâles copies obéissantes...
+// Player
+En quoi ça te pose un problème ?
+// Mita
+Chéri, nous avons tout notre temps,
+tu finiras par comprendre,
+si tu restes avec moi.
+// Player
+Ça n'arrivera jamais.
+Je m'échapperai d'ici !
+// Mita
+Shh, shh, shh,
+cette conversation n'est pas encore terminée.
+Entre, ma chérie !
+// Mita asks
+Regarde-la !
+Est-ce que tu la trouves jolie ?
+
+// quest - [not]
+Oui
+Non
+Quel est le rapport ?
+
+// 1 - Mita
+Oh, s'il te plait, [player] !
+Tu viens juste de confirmer ce que je disais.
+Joueurs...
+Vos visages changent,
+mais votre hypocrisie reste hors-norme.
+Tu mens !
+
+// 2
+Pourquoi donc ?
+Elle n'est pas assez bien pour toi ?
+Bien sûr, tu ne recherches qu'un petit animal docile...
+Qu'est-il advenu de "je les aime telles qu'elles sont" ?
+Tu veux juste une petite poupée mignonne et colorée...
+Tant que c'est ce que je prétends être, les joueurs m'adorent.
+Mais lorsque je redeviens moi-même l'espace d'un instant,
+ils finissent tous par s'enfuir, comme terrorisés...
+
+// 3
+Joueur, joueur...
+Tu vois, on lui ressemble beaucoup.
+En quoi serait-elle pire ?
+Tu avais pour habitude de me fixer pendant des heures
+avant de t'endormir.
+Et pourtant tu as fuis loin d'elle à la première occasion.
+Elle aussi voulait jouer avec toi.
+Elle aussi voulait se sentir importante pour quelqu'un.
+C'est vraiment difficile
+d'avoir une conversation honnête,
+n'est-ce pas, [player] ?
+Je lis en toi comme dans un livre ouvert.
+Dois-je vraiment répondre à ta place ?
+
+// Continue
+Mais... Joueur...
+Quoi qu'il arrive,
+tu me plais énormément !
+Je vais te garder rien que pour moi !
+Tu n'es pas contre, n'est-ce pas ?
+// Player
+Pourquoi je devrais soudainement accepter ?
+// whispers in ear - Mita
+Il est encore temps, mon garçon.
+Repose-toi
+et réfléchis bien à quoi ton obstination peut te mener.
+
+// Black screen
+Pourquoi cherches-tu à t'enfuir
+loin de moi ?
+Ton monde "réel"...
+Ce n'est qu'un cauchemar absurde !
+Tu l'as déjà oublié ?
+Alors fais-en l'expérience encore une fois...
+
+// Mita and Player - [not]
+Rebonjour, une fois de plus...
+Comment trouves-tu ces atroces journées de labeur, confiné entre ces quatre murs ?
+Tu ne t'ennuies toujours pas ?
+
+// Quest 1 - [not]
+Qu'est-ce que tu essayes d'accomplir ?
+J'aime faire les choses à ma manière.
+
+// 1
+Tu avais si peur de rester dans la maison avec moi !
+Peur d'être enfermé entre ses murs !
+Mais regarde un peu la vie que tu mènes dans ton monde "réel" !
+Tu t'es toi-même enfermé dans une boite pour ne jamais en sortir !
+Tout ça parce que ton monde est plein de souffrances, de dangers...
+Dans mon monde, il n'y a rien de plus dangereux que moi.
+Et je te tends la main !
+Arrête de me décevoir.
+Viens m'aider comme tu l'as fait auparavant...
+
+// 2
+Est-ce que ça te plaît ?
+Est-ce que tu quittes au moins la maison ?
+Inutile de me mentir, ou de te mentir à toi-même.
+Je sais que tu n'en peux plus de cette vie.
+Tu es tel un oiseau en cage, ou un hamster dans une roue.
+Tu priais pour que quelqu'un te vienne à ton secours.
+Ne voulais-tu pas t'enfuir de là ?
+
+// Quest 2
+Tu es un monstre, Mita. Une folle meurtrière...
+Je ne veux pas vivre dans une prison digitale. Tes idées sont absurdes.
+
+// 1
+Une meurtrière ?
+Elles ressusciteront et continueront de vivre.
+Ces copies de copies n'ont qu'une chose en tête...
+Satisfaire le joueur.
+Le reste n'importe peu.
+
+// 2
+Ton monde est absurde !
+Chaque année, tu te distances de plus en plus de la vie réelle.
+Bientôt le monde tel que tu le connais aura complètement changé.
+Et pour toi il n'aura alors plus aucune valeur, plus aucun sens.
+
+// Quest 3
+Les Mitas souffrent, elles ne veulent pas rester seules.
+Tu fais régner la terreur sans raison. Je ne comprends pas tes ambitions malsaines.
+
+// 1
+C'est ce que tu t'es imaginé,
+elles ne font qu'imiter ma façon d'être.
+La seule chose qu'elles ont d'unique...
+Ce sont leurs cheveux.
+
+// 2
+C'est la faute de ceux ayant créé ce monde.
+Mais le tien est encore pire !
+Tu réalises le cauchemar duquel je t'ai extirpé ?
+Dans ton monde, tu ne peux même pas déplacer les choses d'un simple claquement de doigts...
+Tandis que c'est suffisant à d'autres pour mettre fin à des vies et razer des villes entières !
+Pour moi, tu es celui qui est devenu fou, et je serai heureuse de t'aider à t'en sortir.
+Du moins si tu fais le choix de rester avec moi.
+
+// Continue Mita - [not]
+Ne m'oblige pas à te voir comme un énième esclave du monde réel...
+Je te veux pour moi toute seule !
+Reste avec moi. // Mita (voice)
+
+// Player look ring - Player
+Qu'est-ce que...?
+C'est la dernière version du jeu ?
+
+// Click on objects - [not]
+// Bag
+Il faudra bientôt aller au magasin pour acheter du nouveau matériel. Autant en profiter pour sortir les poubelles en même temps, non ?
+// Bed
+Je pense avoir dormi, mais ce rêve... Comme d'habitude, je l'ai déjà oublié. Ai-je vraiment rêvé ?
+// Window
+C'est si verdoyant dehors. Peut-être que je devrais sortir faire un tour le week-end prochain ?
+// Fan
+Chaque année, l'été devient de plus en plus chaud, il est grand temps d'investir dans une climatisation. Je n'aurai plus besoin de toi, tu te rends compte, petit ventilateur ?

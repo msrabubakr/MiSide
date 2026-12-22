@@ -1,0 +1,221 @@
+
+Aí estás tu!
+Porque é que saíste do Núcleo?
+Disse-te para esperares por mim!
+
+Pensava que ias demorar mais...
+
+Bem, tudo bem...
+Acho que encontrei algo...
+Acho que é um índice...
+Vamos ver se funciona!
+Vamos sair daqui.
+A Mita louca...
+Acho que ela está ocupada com um novo jogador.
+Então, espero que esteja demasiado ocupada para nos incomodar...
+
+Mita?
+Espera por mim.
+
+
+Deixaste cair alguma coisa?
+Encontra-a outra vez!
+
+Mita...
+
+Apanha!
+
+
+Como é que...
+
+Quem és tu?
+
+Tu... tu estás viva!
+Não te lembras de mim?
+
+Eu conheço-te?
+
+O que está a acontecer...
+O que é que eu devo fazer agora?
+Não consigo sair...
+
+O que queres dizer com "sair"?
+
+Espera...
+Esse é o anel...
+E aquilo?
+
+Não faço ideia do que seja.
+
+É um índice!
+Encontraste-o!
+
+Não sei o que dizer.
+
+Temos de voltar ao Núcleo.
+E tu...
+Talvez devesses vir comigo...
+
+Hã, o quê?
+Claro...
+
+Espera aqui.
+
+Mm-hmm.
+Vou ficar sentada aqui.
+
+
+Merda...
+Foi por pouco.
+Então... conseguimos?
+Bom.
+Estou na versão correta.
+
+
+Alô!
+És um jogador, não és?
+Qual é o teu nome?
+
+Quero sair deste lugar...
+
+Queres sair assim tão depressa?
+Como é que vieste parar aqui sequer?
+Ah bem...
+Está bem, podes sair...
+Tenta a porta.
+Boa sorte com isso!
+
+
+Uma parede?
+Hmm, isto não está certo.
+Talvez...
+haja algo na cave que te ajude.
+Descobri recentemente
+uma porta no meu guarda-roupa...
+Acontece que leva a uma cave.
+Mas está cheia de lixo,
+lixo e uma tonelada de equipamentos chiques.
+Tens de introduzir algum tipo de código ou algo do tipo.
+Não entendo muito bem.
+E não me importo.
+Também é um pouco desconfortável, quero dizer, muito desconfortável.
+Vais dar uma vista de olhos?
+
+Uhm, okay.
+
+// Pensamento do jogador
+Não acho
+que ela se lembre de alguma coisa...
+Resultou?
+Reiniciámo-la?
+Então tudo o que tenho de fazer é
+sair deste maldito jogo...
+
+
+Não tão rápido.
+Gostava de te abraçar.
+
+Hã?
+// Abraços
+Foi bom ver-te.
+
+Ahh...
+É uma pena
+que tu e eu
+tenhamos passado tão pouco tempo juntos.
+
+Err...
+Do que é que estás a falar?
+
+Quero dizer,
+podias ter ficado comigo...
+Tudo é culpa minha...
+Aquele roupeiro e os... os sons.
+Eu devia de tê-la MATADO mais cedo!
+
+Espera aí,
+Tu não...?
+Como é que te lembras disso tudo?
+
+HA!
+Pensaste mesmo que ia ser assim tão fácil?
+És só um tolo...
+Tal como todos os outros jogadores...
+Fizemos tudo bem, olha!
+O VERDADEIRO
+tu não és
+mais necessário.
+Desculpa, tee-hee.
+
+Não posso crer...
+Falhamos...?
+Não... Reiniciei-te, tenho a certeza...
+
+Ainda não percebes...
+Ha-ha-ha!
+Sou uma atriz tão boa!
+Devias ter visto a tua cara, docinho!
+Isto é tão divertido!
+
+Porque é que és assim?!
+O que  é que se passa contigo?!
+
+Ya...
+O que é que se passa comigo?
+Não faço ideia...
+Porque não me dizes tu porque é que sou assim?
+Porque é que nunca serei uma Mita real?
+A minha versão, nunca
+existiu sequer para começar!
+Estou só a despir estas tolas ingénuas,
+e a esconder-me sob as suas peles...
+Não há maneira de me
+reiniciares!
+
+Inacreditável...
+Tu...
+Elas não são o problema!
+És tu que não devias existir!
+
+Tu também...
+Dói ouvir-te dizer isso.
+E ainda assim!
+Está na hora de ires!
+Vejo-te em breve!
+Todos estão prontos!
+Está
+na hora de tirar-te da consola!
+Até já!
+Serás o meu cartucho favorito...
+Um jogador com um nome interessante.
+
+// consola do núcleo - nope programa
+Provavelmente não é isto.
+Também não está certo.
+Não, está errado.
+Isto não é.
+Preciso encontrar a opção de reiniciar personagem.
+
+// consola do núcleo - nope versão
+Esta é a versão errada.
+Ups, enganei-me.
+Não é isto.
+Vou precisar de outra.
+
+// consola do núcleo - nope índice
+Algo não está certo
+com o índice.
+Preciso trocar o índice,
+este não serve.
+
+// Porquê cozinha
+Tens fome?
+Sou ótima a cortar cenouras. :)
+
+// Porquê casa de banho
+Ah, acho
+que querias ir sozinho?
+
+// Porquê quarto de volta
+Porque é que estamos a dar voltas?
+Porquê voltar aqui?

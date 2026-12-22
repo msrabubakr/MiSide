@@ -1,0 +1,87 @@
+// Mita Chibi - [not]
+Hé, toi !
+Salut !
+Tu veux sortir d'ici ?
+Alors aide-moi à trouver la clé !
+// Key Search - MitaChibi  - [not]
+Fichtre ! Pas de clé !
+C'est vide !
+Zéro, zip, nada !
+Trouvée !
+
+// MitaChibi - [not]
+Je t'imaginais plus petit !
+Mais tu es tellement grand !
+Comme sœurette !
+// Player
+Hm... sœurette ?
+// MitaChibi - [not]
+C'est ça, sœurette.
+Ne fais pas comme si tu ne l'avais pas déjà rencontrée !
+// Player
+Rencontrée ? C'est le moins que l'on puisse dire.
+// MitaChibi - [not]
+Est-ce que tu es bête ?
+// Player
+Euh...
+// MitaChibi - [not]
+On dirait bien que oui...
+Allez, aide-moi à trouver la clé !
+
+// MitaChibi - [not]
+Voilà.
+Mets les lingots dans la cheminée !
+Merci !
+Maintenant fais descendre les bûches !
+Merci !
+Aide-moi avec ça !
+Tout est prêt ! Et maintenant...
+Waouh, que c'est joli.
+Allez, appuie là !
+Tadaa !
+C'est bon, prends-la !
+La clé est à toi !
+
+
+
+
+
+
+
+
+
+// quest 1 - MitaChibi - [not]
+Je suis ChibiMita.fbx !
+Avec juste quelques arrêtes,
+le plus simple des modèles,
+et de superbes cheveux !
+
+// quest 2 - MitaChibi - [not]
+Monsieur le grand dadais,
+tu as l'air bien gentil
+à poser des questions stupides.
+Cela dit,
+c'est la première fois qu'on se voit !
+Mais... // Player
+Si quelqu'un me vole ma superbe apparence,
+alors il aura affaire à moi !
+
+// quest 3 - MitaChibi - [not]
+Tu n'as pas encore compris ?
+C'est un point de contrôle !
+Pour voir ce que tu as dans le crâne !
+Vas-y maintenant !
+Je suis là pour guider ceux qui se sont perdus !
+
+// quest 4 - MitaChibi - [not]
+Et qui es-tu donc
+pour que je ne t'aide pas ?
+// Player
+Hein ?
+// MitaChibi - [not]
+Idiot.
+Tu débarques de nulle part !
+Tu ne devrais pas être ici,
+alors je te viens en aide !
+
+Bye bye, bécasse !

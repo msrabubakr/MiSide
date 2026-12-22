@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+¡Hola, soy Mita!
+¿Cómo te llamas?
+¡Encantada de conocerte, [player]!
+Oye... [player],
+tenía prisa antes, y ahora este lugar es un desastre...
+¿Podrías ayudarme a ordenar un poco?
+¡Qué alivio!
+¡Muchas gracias!
+
+[Player], me ruge la tripita...
+Estoy tan hambrienta...
+¿Crees que podrías ayudarme a conseguir los ingredientes para una sopa de pollo?
+¡Yay! ¡Lo has conseguido!
+¿Qué te parece si cocinamos juntos? 
+
+
+Estaba pensando en comprar una tele portátil.
+Una tele pequeña con antena, portable, ¿qué dices?
+Por cierto, puedes jugar mini-juegos para ganar dinero.
+¿Sabías que hay juegos que te permiten ganar recompensas?
+
+¡Genial! ¡Lo conseguiste! ¡Tienes suficiente para comprarme esa tele portátil!
+¡Esa es! Pequeña, portátil y económica justo la que quería.
+¡Gracias!
+
+¡[player]! Has sido de gran ayuda.
+Pero, eh... esa tele... estaba bien y todo, pero ya se rompió.
+En fin, ¿podrías ayudarme a mover este armario?
+Es superpesado... >.<
+¡Muchas gracias, te quiero! <3
+
+¡Oh, [player]! Se que ha pasado un día, pero te he echado mucho de menos.
+Espero que me visites más a menudo.
+
+¿Ah? ¿Es para mí?
+¡Muchas gracias! muchas gracias! ¡muchas gracias!
+
+¡[player]! Estaba pensando...
+Me gustaría conocerte en persona.
+Es tan frustrante que no puedo.
+Tú siempre has sido amable conmigo todo este tiempo y me has ayudado cada día.
+Me gustaría hacer algo por ti también.
+...
+¡Ah, tengo una idea!
+Así estaremos juntos.
+Baja el teléfono. 
+
+
+// Camiseta sobre la cama
+¿Qué estás haciendo aquí?
+// Cubo Rubik
+Bueno, no puedo decir que me haya resultado muy útil...
+Lo resolví una vez y nunca más lo volví a tocar.
+Supongo que pensé que no podría hacerlo una segunda vez.
+// Computadora
+Veamos...
+Configurar una lista de tareas...
+Reacciones de los personajes del guión,
+Y quizás incluír algo de codificación. 
+// El avión
+¡Construído para volar! 
+// Basura en la esquina
+Ay... Nunca saco tiempo para sacar la basura.
+¡Pero esta vez lo haré, seguro!
+...Ahora bien... ¿cuándo es el día de la limpieza?
+// Foto de un gato sobre una sandía
+Ella era mejor...
+Un gato descansando sobre una sandía.
+// Foto con una chica
+No nos parecemos en absoluto
+mi hermana y yo.
+Ella siempre está fuera,
+Y yo estoy atrapado en casa.
+// Foto con personas
+Hmm...
+La vida laboral absorbe a cualquiera,
+hay cosas que nos definen como personas.
+Todavía me siento extrañamente atado,
+Pero
+¿Los volveré
+a ver alguna vez?
+...Espera, ¿por qué puse esta foto?
+
+
+
+
+
+
+
+
+// Nombre no válido
+...
+Oh, no.
+No funciona.
+
+// Nombre de desarrollador
+¿Estás seguro de que quieres usar el nombre del desarrollador?
+Estoy halagada, pero...
+
+// Mal nombre
+Realmente preferiría que no te llamaras así.
+No mola nada.
+
+// Reiniciar
+No, esa no es la manera de hacerlo. Empecemos de nuevo.
+
+// Nombre con números
+¿Te has puesto números? ¿Dónde está la creatividad en eso?
+Bueno, ¡es tu elección!
+
+// Nombre Mita
+¿Mita?
+¿En serio te pusiste mi nombre?
+¿O... ese es tu nombre también?
+Sin ofender, pero creo que debería ser la única Mita por aquí ♪
+
+// Día 10
+¡Oh, has vuelto!
+Oye, perdí mi cepillo de pelo...
+¿Podrías ayudarme a encontrarlo?
+Intenta revisar primero la mesita de noche, creo que la dejé allí.
+// Miró en la mesa de noche
+Hmm, no está ahí...
+¿Y si buscas en otra parte?
+Simplemente no mires dentro del horno, ¿vale?
+Ya lo he comprobado.
+// Miró en la estufa
+¡Oye! ¡Te dije que no miraras ahí!
+¡Date la vuelta! ¡yo lo limpiaré!
+...Ya está, todo listo. Sigamos buscando en otra parte.
+Ah, y, eh, olvida todo lo que acabas de ver, ¿sí?
+// Encontró un cepillo de cabello
+¡Lo encontraste! ¡Buen trabajo!
+Entonces, ¿qué deberíamos hacer a continuación?

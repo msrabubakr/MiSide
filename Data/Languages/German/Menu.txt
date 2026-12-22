@@ -1,0 +1,165 @@
+Neues Spiel
+Fortsetzen
+Hauptmenü
+Beenden
+Einstellungen
+Errungenschaften
+Mitwirkende
+Zurück
+Laden
+Sprache
+Wird geladen…
+Grafik
+Sound
+Tastatur & Maus
+Gamepad
+Auflösung
+Fenstermodus
+Grafische Effekte
+Farbeffekte
+Weiche Schatten
+Blur
+Glanz
+Anti-Aliasing
+Schatten
+Welt-Anzeigequalität
+Programmierung
+Animationen
+Soundeffekte
+Musik
+Partikel
+Texturen
+3D-Modelle [98%]
+Skript
+Zurücksetzen
+Vor
+Zurück
+Links
+Rechts
+Interaktion
+Maus-Sensibilität
+Spiel beenden?
+Ja
+Nein
+Zurück zum Hauptmenü
+Geglättete Kanten
+Spieleinstellungen
+Schattenstil
+Kleidung
+Interface
+3D-Modelle [2%]
+Sprachlautstärke
+Pause
+Menü
+Glückwunsch! Du hast das Spiel beendet!
+Deine Spielzeit:
+Untertitel
+Helligkeit
+V-Sync
+Gespeichert
+Charaktere
+Charaktere - Mitas
+Charaktere - Speicherkarten
+Speicherkarten
+Mitas
+Spielstand löschen
+Bist du sicher, dass du deinen gesamten Fortschritt löschen und von vorne beginnen möchtest?
+Shader werden kompiliert, geschätzte Wartezeit: 2 Stunden.
+Eine zweistündige Kompilation?! Das ist ja wohl ein Witz! Wir umgehen die Warteschlange für dich!
+Realistische Schattenverfolgung wird erstellt, dies dauert 10 Minuten.
+Nur Spaß, sowas Extravagantes gibt es hier nicht.
+Ähm…
+Oh, wir sind bereit!
+Schwanken beim Laufen
+Hinweise anzeigen
+Spielerstimme
+Discord
+Charakterprofil hinzugefügt
+Heran-/herauszoomen
+Voiceover
+Aus
+Hand greift nach Tür
+Animation
+Spielerstimme aktivieren
+Mita
+Kurzhaar-Mita
+Lieblings-Mita
+Mützen-Mita
+Mager-Mita
+Müde-Mita
+2D-Mita
+Mila
+Grusel-Mita
+Mita-Kern
+Geist-Mita
+Chibi-Mita
+Mita-Mannequin
+
+
+
+// Name load location
+Bin ich im Spiel?
+Wir sind vereint
+Anfänge des Absurden
+Der Keller
+In der Zwischenwelt
+Die Endlosschleife
+Mini-Mita
+Mannequins und verdrängte Puzzleteile
+Schlafenszeit
+Novelle
+Bücher lesen, Glitch beheben
+Fangen- und Versteckspiel!
+Alte Version
+Ehrliches Gespräch
+Neustart
+Mützchen
+Schreckgespenst
+Realität
+Raus aus dem Kernstück!
+Spieler 1
+Spieler 2
+Spieler 3
+Spieler 4
+Spieler 5
+Spieler 6
+Spieler 7
+Spieler 8
+Spieler 9
+Spieler 10
+
+Friedlicher Modus
+Dieser Modus befindet sich noch in Entwicklung; er ist so umfangreich, dass die Entwickler noch nicht im Stande waren, ihn zu vollenden! Aber keine Sorge - sie haben versprochen, ihn bald mit einem großen Update zur Verfügung zu stellen. Und was dich betrifft... gut gemacht! Du hast es probiert und Zugriff erhalten; jetzt heißt es nur noch abwarten...
+Was ist der Friedliche Modus? Nun, du wirst die Möglichkeit haben, erneut Kontakt mit Mita aufzunehmen! Sie wird überglücklich sein, von morgens bis abends Zeit mit dir verbringen zu können - was mit einer Vielfalt an Unterhaltung einhergeht. Es erwarten dich persönliche Gespräche sowie Kochkunst, Spiele und lustige Situationen!
+
+
+Zensur
+Besonderer Dank:
+Symbole für Errungenschaften: Icecloud
+Eingerahmte Bilder: Nineko Hori
+Übersetzer
+Übersetzung des Spiels in andere Sprachen
+Publisher
+Vermarktung des Spiels
+Beta-Tester
+Wir haben gespielt und nach Fehlern gesucht.
+Dieses Sprachpaket wurde von Enthusiasten der Fangemeinde erstellt und dem Spiel auf deren Wunsch hinzugefügt.
+Warnung! Dieses Spiel enthält Jumpscares mit lauten Geräuschen und blinkenden visuellen Effekten. Für Menschen mit Herzproblemen oder Epilepsie können bestimmte Momente im Spiel potenziell gefährlich sein. Daher wird angeraten, mit Bedacht und nach eigenem Ermessen zu spielen.
+Friedlicher Modus freigeschaltet!
+
+Fotomodus
+Fotomodus: Alle Begrenzungen aufgehoben! Bedenke, dass du Dinge sehen kannst, auf die du keinen Zugriff haben solltest.
+Fotomodus verlassen
+Interface verstecken
+Halten, um Kamera zu drehen
+Kamerabewegung beschleunigen
+Kamera-Sensibilität
+Kamera-Geschwindigkeit
+Effekte
+Zeitraffer/-lupe
+Helligkeit
+Kontrast
+Vignette
+Screenshot machen
+Screenshot-Ordner öffnen
+Kamerawinkel

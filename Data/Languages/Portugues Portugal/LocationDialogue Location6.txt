@@ -1,0 +1,150 @@
+
+Mita?
+
+Como raios é que vieste parar aqui?
+
+És a Mita, não és?
+Mas há algo de diferente em ti...
+
+Observador, estou a ver.
+E tens razão.
+Não sou a Mita que conheceste antes.
+Cuidado, ela está a aprontar algo
+sinistro.
+
+Huh, algo sinistro?
+
+Não há tempo para explicar
+se isto correr bem, conto-te tudo.
+Pega na chave. Está ao lado do sofá.
+
+Mas...
+
+Guarda as tuas perguntas para depois!
+Dá-me a chave.
+Toma este anel.
+Huh?
+Queres sair daqui, não queres?
+Uhm, ya...
+Então usa-o.
+É um artefacto útil,
+provavelmente vais precisar dele em breve.
+
+Okay...
+A propósito, sou
+[player].
+
+Mmm,
+[player].
+Eu sou... a Mita.
+
+
+
+
+
+
+
+
+// Missão MitaKind 1
+Vês aquela
+consola? Pega nela.
+
+Estamos a ver uma gravação?
+Quem é que está com ela?
+
+Isto está a acontecer neste preciso momento.
+É outro jogador.
+Ela está a usá-lo.
+Ela pode tentar
+transformar-te também num cartucho.
+
+Eu preciso de sair daqui o mais rápido possível.
+E tu também.
+
+Sim, precisamos.
+
+Então, estás a dizer
+que ela está a usá-lo.
+E se eu tirar o cartucho, o que acontece?
+
+Isso pode muito bem
+danificar irreversivelmente o cartucho.
+O que significa que...
+o jogador morreria.
+
+...
+E se eu simplesmente desligar?
+
+Isso pode funcionar...
+Vale a pena tentar. Há um botão vermelho de energia!
+Vês?
+Encontrei-o.
+Pressiona-o.
+
+// Missão MitaKind 2
+Eu preciso de ficar.
+Há perguntas que preciso de fazer-lhe
+para saber mais sobre ela.
+Embora seja improvável que ela coopere...
+
+// Missão MitaKind 3
+Para dizer-te a verdade, esta é a minha versão.
+Eu estava a fazer companhia a um jogador,
+quando algo mudou de repente.
+Então ela apareceu...
+e transformou o jogador num cartucho
+e trancou-me aqui.
+
+Espera, ela transformou-o num cartucho?
+Ela consegue fazer isso?
+Mas porquê?
+Para quê que ela precisa dos jogadores?
+
+Ela é obviamente maluca...
+Ela está apenas a brincar connosco, e a usar-nos para as suas próprias invenções!
+Transformar jogadores em cartuchos...
+Alguns nem sequer percebem o que lhes está a acontecer...
+E alguns que percebem, nem sequer lutam... Gah!
+Ora isso é uma reviravolta sombria...
+Tens de nos ajudar!
+Eu? Mas como?
+Eu preciso de ti!
+Se me ajudares, eu ajudo-te!
+Esta pode ser a nossa única oportunidade.
+O anel vai levar-te à versão correta.
+Eu encontar-te-ei lá.
+
+// Missão MitaKind 4
+Ainda não percebo muito bem
+o que vi lá em cima...
+Aquela Mita...
+Ela estava a tentar matar-me?
+
+Matar?
+Ela tem um destino pior do que isso em mente para ti...
+Precisas de te apressar.
+
+// Esconde-te!
+Oh, merda! Esconde-te!
+Espera, o quê...?
+Rápido, ela está a chegar!
+Segue o anel—ele vai deixar-te em segurança!
+
+
+Bem, bem, vais contar-me onde é que ele está?
+
+Porque é que contaria?
+Não vais matá-lo, ou vais?
+
+Ah, então recusas-te a contar-me.
+Hah, gosto de um desafio.
+Sei que ele está por aqui algures.
+
+Porque é que és tão má connosco?
+Nem sequer me dizes o que se passa!
+Para além disso...
+para que é que precisas dos jogadores?
+Eles não são brinquedos!
+O que se passou contigo?!
+
+Basta! Calada, bonequinha!

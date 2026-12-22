@@ -1,0 +1,16 @@
+// Quest none
+Boş ver.
+// Quest "First Mita"
+Sen Mita mısın?
+Ya geri dönmek istiyorsam?
+Oyuna nasıl girdim?
+// Quest "Kitchen eat"
+Evin rahat duruyor.
+Eve ne zaman giderim?
+Bu rüya gibi hissettiriyor…
+Neden tüm pencerelerde sadece beyaz ışık var?
+Bıçak varken neden makas kullandın?
+Afiyet olsun!
+// TV
+Havalı içecek!
+kaslı İÇECEK!!!

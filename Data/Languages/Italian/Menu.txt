@@ -1,0 +1,165 @@
+Nuovo gioco
+Continua
+Menu principale
+Esci
+Impostazioni
+Obiettivi
+Crediti
+Indietro
+Carica
+Lingua
+Caricamento...
+Grafica
+Volume
+Tastiera e mouse
+Controller
+Risoluzione
+Modalità a finestra
+Effetti grafici
+Effetti colore
+Ombre morbide
+Sfocatura
+Abbagliamento
+Anti-aliasing
+Ombre
+Qualità di visualizzazione del mondo
+Programmazione
+Animazione
+Effetti sonori
+Musica
+Particelle
+Texture
+Modelli 3D (98%)
+Scrittura
+Azzeramento
+Avanti
+Indietro
+A sinistra
+A destra
+Interazione
+Sensibilità del mouse
+Uscire dal gioco?
+Sì
+No
+Torna al menu principale
+Giri fluidi
+Impostazioni di gioco
+Stile dell'ombra
+Vestiti
+Interfaccia
+Modelli 3D (2%)
+Volume Voce
+Pausa
+Menù
+Congratulazioni! Hai completato il gioco!
+Il tuo tempo:
+Sottotitoli
+Luminosità
+Sincronizzazione verticale
+Salvato
+Personaggi
+Personaggi - Mita
+Personaggi - Cartucce
+Cartucce
+Mita
+Ricomincia da zero
+Sei sicuro di voler cancellare completamente tutti i tuoi progressi e ricominciare da zero?
+Compilazione degli shader, tempo di attesa stimato: 2 ore.
+2 ore di compilazione?! Impossibile! Abbiamo saltato la coda per voi!
+Creazione di un tracciamento realistico delle ombre: tempo stimato di 10 minuti.
+Scherzo, qui non usiamo queste cose sofisticate.
+Umm...
+Oh, siamo pronti!
+Oscilla mentre cammini
+Mostra suggerimenti
+Voce giocatore
+Discord
+Aggiunta del profilo del personaggio
+Campo Visivo
+Voce
+Spento
+Tendere la mano verso la porta?
+Animazione
+Abilita la voce del giocatore
+Mita
+Mita dai capelli corti
+Mita Gentile
+Mita Tosta
+Mita Piccola
+Mita Dormigliona
+Mita 2D
+Mila
+Mita Deforme
+Mita del Nucleo
+Mita Fantasma
+Chibi Mita
+Mita Manichino
+
+
+
+// Name load location
+Sono dentro un gioco?
+Finalmente insieme
+Le cose si fanno strane
+Il seminterrato
+Oltre il mondo
+Il Loop
+Mini Mita
+Manichini e puzzle dimenticati
+Vuole solo dormire
+Light Novel
+Leggere libri, distruggere i problemi
+Corri e nasconditi!
+Vecchia versione
+Sii candido
+Riavvio
+Cappie
+Mita Fantasma
+Il mondo reale
+Lascia il nucleo!
+Giocatore 1
+Giocatore 2
+Giocatore 3
+Giocatore 4
+Giocatore 5
+Giocatore 6
+Giocatore 7
+Giocatore 8
+Giocatore 9
+Giocatore 10
+
+Modalità pacifica
+Questa modalità è ancora in fase di sviluppo! È così ampia che gli sviluppatori non sono ancora riusciti a completarla. Ma non preoccupatevi: hanno promesso che sarà inclusa in un aggiornamento importante in arrivo. E guarda un po', sei già in anticipo sulla curva e hai sbloccato l'accesso! Ora non resta che aspettare...
+Allora, cos'è la Modalità Pacifica? È la possibilità di riconnettersi con Mita in un modo completamente diverso! Mita sarà felicissima di trascorrere più tempo con voi, dalla mattina alla sera, in un mondo pieno di divertimento e sorprese. Aspettatevi conversazioni sincere a tu per tu, condivisione di biscotti, giochi e tanti momenti esilaranti insieme.
+
+
+Censura Sangue
+Ringraziamenti speciali:
+Icona dei risultati: Iceсloud
+Fotografia: Nineko Hori
+Traduttori
+Hanno convertito il testo del gioco in un'altra lingua.
+Partner editoriale
+Marketing del gioco
+Tester
+Giocano e trovano ogni sorta di bug.
+Questa traduzione è stata realizzata da appassionati della comunità dei fan e aggiunta al gioco su loro richiesta.
+Attenzione! Questo gioco include jump scares, suoni improvvisi e acuti e occasionali sfarfallii dello schermo. Si consiglia ai giocatori affetti da epilessia fotosensibile, disturbi cardiaci o problemi di salute simili di non giocare.
+Modalità pacifica ora disponibile!
+
+Modalità foto
+Modalità foto: Restrizioni di volo della fotocamera rimosse. Ora puoi esplorare aree normalmente inaccessibili.
+Esci dalla modalità Foto
+Nascondi interfaccia
+Tieni premuto per muovere la fotocamera
+Movimento rapido
+Movimento fluido
+Velocità
+Effetti
+Controllo del tempo di gioco
+Luminosità
+Contrasto
+Vignetta
+Effettua uno screenshot!
+Accedi alla cartella degli screenshot
+Angolo della fotocamera

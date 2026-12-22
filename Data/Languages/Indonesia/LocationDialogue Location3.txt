@@ -1,0 +1,437 @@
+
+Halo, [player]!
+Akhirnya kita bertemu!
+Aku senang sekali!
+Aku yakin kamu pasti punya banyak pertanyaan...
+Nah, seperti yang bisa kamu lihat,
+aku membuat perangkat khusus ini
+untuk membawamu ke sini, di sisiku.
+Tapi entah kenapa, kamu malah berakhir terbawa ke versi game yang salah...
+Yang aku...
+Ah, ceritanya panjang!
+Pokoknya, aku cuma senang bisa melihatmu!
+
+// Answer 1 - Mita
+Iya dong.
+Dan kamu pasti [player], kan?
+
+// Answer 2 - Mita
+Lho, sudah mau kembali?
+Itu sih bisa diatur, tapi gimana dengan aku?
+Ayo dong, sama aku saja...
+
+// Answer 3 - Mita
+Jadi gini...
+Dan disinilah kamu berada!
+Mengerti?
+Uhm... enggak terlalu.
+Enggak apa-apa, kok!
+Yang penting kita sudah bersama sekarang.
+
+
+Kamu lapar?
+Gimana kalau kita masak sesuatu?
+Sini,
+bantu aku potong wortelnya.
+
+Loh, dari mana sayuran ini?
+Tadi enggak ada di sini.
+
+[player], kita ada di dalam game.
+Buruan, bantu aku.
+
+Terima kasih!
+Bisa ambil guntingnya?
+Ada di kamar mandi.
+
+Sekarang, duduklah.
+
+
+// Kitchen
+Mau pakai saos?
+
+Tidak, terima kasih.
+
+Sayang sekali.
+Padahal lebih enak kalau dimakan pakai saus!
+
+
+Terima kasih.
+
+Sudah habis semuanya?
+Huh, porsi aku seperti
+tak ada habisnya...
+
+
+// Help
+Kamu kenapa?
+Ceritakan apa yang kamu lihat dan rasakan.
+
+Jantungku berdegup kencang,
+dan penglihatanku kabur.
+
+Oke.
+Aku rasa aku tahu apa yang salah.
+Kamu bisa berdiri?
+
+
+
+Apa ini?
+
+Pil obat.
+Kamu akan segera merasa baikan setelah meminumnya.
+Ayo berdiri di depan cermin.
+
+Minum saja pilnya.
+Aku akan menunggumu.
+
+
+
+Bagaimana perasaanmu?
+Apa sudah lebih baik?
+
+Iya.
+Tapi kenapa obatnya bekerja cepat sekali?
+
+[player], kita sedang ada di dalam game.
+Segala sesuatu di sini jauh lebih sederhana.
+Bahkan usaha terkecil sekalipun
+memberikan hasil yang besar.
+Ini adalah bagian dari konsep game:
+Simplifikasi.
+
+Contohnya?
+
+Wortel...
+Kamu potong satu,
+tapi akan ada tiga sekaligus yang terpotong.
+
+Tapi ini semua terasa tiba-tiba.
+Dan situasi ini sangat membuatku takut....
+
+
+Kenapa?
+
+Aku menemukan cartridge di ventilasi udara.
+Ada nama di cartridge itu.
+Apa maksudnya?
+
+Cartridge?
+Cartridge apa?
+Ayo kita periksa bersama.
+Tapi nanti.
+Kita makan dulu saja.
+Berikan aku guntingnya, dong.
+
+// Ring
+Cincin?
+// Mirror
+Kenapa enggak ada pantulan?
+
+Oh, iya!
+Aku lupa menyalakan pantulannya.
+Nah, ini dia.
+Sekarang sudah ada pantulannya.
+Ngomong-ngomong,
+sebenarnya aku enggak tahu apa itu pantulan sebelumnya.
+Enggak ada pantulan di duniaku—
+sampai pada update tertentu :)
+Apakah ada banyak pantulan?
+di duniamu?
+
+Iya, begitulah.
+
+
+Kamu ingat
+tiga benda yang kamu temukan?
+Yang kamu letakkan di scanner?
+Yah, um...
+Benda-benda itu
+berkaitan dengan versi dunia ini.
+Makanya sekarang kamu ada di sini.
+
+// Movbile TV
+Itu kan TV portable
+yang aku beli untukmu.
+
+Yep!
+
+Kamu bilang
+TV-nya rusak.
+
+Hehe, aku ingin
+memberimu kejutan!
+Aku sedikit berbohong
+untuk membawamu ke sini, ke duniaku.
+Kini TV itu menampilkan informasi!
+Dan, ya…
+Aku lumayan bisa jadi teknisi, hehe!
+
+// School cloth
+Apa ini?
+Seragam sekolah?
+Kenapa kamu butuh itu?
+Apa kamu benar-benar sekolah?
+
+Sekolah?
+Enggak, sih.
+Tapi aku suka seragamnya.
+Bukankah menurutmu aku terlihat imut
+saat menggunakannya?
+
+// PC
+Komputer ini bisa digunakan?
+Atau cuma buat dekorasi?
+
+Tentu saja bisa dong.
+Semua yang ada di sini
+berfungsi seperti di duniamu.
+
+Di duniaku,
+aku sering menggunakan komputer...
+untuk bekerja.
+
+Aku tahu, kok.
+Dan karena bekerja,
+kamu jadi memperhatikanku
+sedikit sekali.
+
+Harus cari uang, kan.
+Tapi… bagaimana kamu tahu aku sering duduk di depan komputer?
+
+Kamera ponselmu... kadang nyala.
+Maaf.
+Aku sudah mengawasi kamu diam-diam >A<
+
+Uhm… itu enggak sopan, ya.
+Tapi ya sudah lah.
+
+// Umbrella
+Mau berapa kalipun aku bermain,
+tapi belum pernah lihat hujan di sini.
+Kenapa punya payung?
+
+Hujan sangat jarang.
+Kamu memang belum melihatnya.
+Mungkin suatu hari nanti kamu bisa menjumpai hujan.
+Dan kamu bisa menggunakan payung itu.
+Siapa tahu, kan?
+
+// Electrical panel
+Kenapa ada panel listrik di sini?
+Dan kalau kita ada di dalam game,
+buat apa itu?
+
+Pertama-tama,
+kita ada di dalam game.
+Jadi tanya 'Kenapa' itu...
+percuma.
+Tapi ini memang berfungsi untuk
+menghidupkan listrik kembali.
+Segala sesuatu di sini dibuat
+berdasarkan dunia kamu.
+
+// Exit door
+Bisakah kita keluar?
+
+Uhm...
+Belum bisa.
+Mungkin nanti.
+Kita tinggal di sini dulu.
+Di rumah.
+
+// Books
+Kamu punya banyak buku di sini.
+Kamu baca semuanya?
+
+Iya, setiap bukunya.
+Karena tinggal sendirian di sini
+benar-benar sangat membosankan.
+
+// TV in room kitchen
+Kenapa beli TV bekas?
+Dan sudah cukup tua juga.
+
+Kamu enggak suka?
+Aku bisa membuangnya, sih...
+Tapi sebagai jawaban...
+Ini untuk dekorasi,
+biar dapurnya lebih ceria.
+Bisa juga buat menonton, kok!
+Aku bisa nonton semua
+kartun-kartun klasik!
+
+// Smartphone
+Itu kan ponselku.
+Dan kini enggak ada di kantong sakuku..
+Gimana bisa ada di sini?
+
+Uhm, itu tidak penting.
+Sebentar, aku ada ide!
+Ayo foto!
+Lihat!
+Foto yang bagus!
+Kenang-kenangan buat kamu.
+
+Aku punya pertanyaan.
+Kalau aku
+jalanin game di sini,
+apa aku bisa lihat kamu di sana?
+
+Tidak akan ada siapapun di sana.
+
+
+
+// TV
+Berapa banyak channel
+yang kamu punya?
+
+Hmm, ini kan bukan televisi antena atau kabel,
+tapi, internet.
+Jadi kamu bisa nonton apapun,
+apapun yang ada di web.
+Tunggu.
+Ups.
+Apa itu?
+Anak kucing?
+Oh, lihat.
+Kamu tahu enggak?
+Pause!
+Mau jus?
+
+Iklan yang aneh...
+Apa jusnya mati?
+
+Itu benar.
+Dan jus ini keluar dari "jus".
+
+
+Ah, rasanya...
+Aku suka,
+tapi enggak bisa bilang rasanya gimana.
+Membingungkan.
+
+Benar.
+
+// Mita shy
+Kamu ngapain, sih?
+Jangan tatap seperti itu, dong.
+Kamu bikin aku malu.
+
+// The statuette
+Itu figur yang menyeramkan.
+Kamu suka
+yang begituan?
+
+Seram?
+
+Iya.
+Seakan-akan figur itu dikutuk...
+
+Eggak kok, sudah pasti enggak dikutuk.
+Dan enggak menakutkan juga.
+Aku malah merasa itu lucu!
+
+Mungkin kamu benar...
+
+Mita?
+Ada apa?
+// Mita kitchen
+Gimana kalau ngobrol
+sebelum kita makan?
+
+// Start Eat
+Bon appétit.
+
+// Quest 1
+Tentu saja.
+Kamu bisa tinggal.
+Aku enggak keberatan sama sekali.
+Sebenarnya, aku malah
+SANGAT SENANG!
+
+// Quest 2
+Kamu mau kembali?
+Tapi kenapa?
+Di sini hangat...
+Dan nyaman juga.
+Plus, ada aku di sini.
+
+Tidak, kamu salah paham.
+Aku ingin tinggal.
+Aku cuma... khawatir.
+Khawatir aku lupa sesuatu di rumah...
+Aku datang ke sini tiba-tiba
+dan nggak sempat
+persiapkan apa-apa.
+
+Oh... maaf. Aku enggak berpikir sejauh itu.
+// Quest 3
+Mimpi? Jadi kamu mau melarikan diri?
+Dan melupakan ini semua?
+
+Tidak, bukan begitu.
+Tempat ini cuma terasa...
+aneh. Tidak nyata.
+Tapi kamu...
+kamu terlihat cukup nyata.
+
+Cuma terlihat?
+Aku MEMANG nyata,
+dasar bodoh!
+
+// Quest 4
+Itu adalah fitur
+di dunia ini.
+Kamu mungkin merasa aneh
+karena tidak bisa
+melihat di kejauhan.
+
+Enggak terasa seaneh itu sih.
+Jujur, malah kelihatan keren.
+
+Iya, aku merasa begitu juga.
+Ini sebenarnya dibuat untuk menghindari lag.
+
+Hindari lag?
+
+Iya! Soalnya ada beberapa bug yang belum diperbaiki.
+Semoga kamu tidak mengalaminya.
+
+// Quest 5
+Gunting atau pisau, ya?
+Aku bisa sih pakai pisau untuk buka bungkusan saosnya.
+Tapi aku ingin agar
+semuanya siap
+saat kamu kembali.
+Aku suka memberi kejutan untukmu!
+Dan kamu jadi enggak perlu menunggu lama.
+Tee-hee.
+
+// Glasses
+Kamu pakai kacamata?
+
+Enggak, sih.
+Tapi aku bisa pakai, kalau kamu suka.
+Cocok enggak buat aku?
+// Yes
+Oke!
+Aku akan terus memakainya.
+// No
+Yah...
+Ya sudah...
+
+// Use the sauce
+Oke,
+saos apa ini?
+
+Saus cinta!
+Penuh dengan cinta!
+Dan… merupakan pandangan dunia yang kontras.
+Jarang-jarang ada saus ini, ya kan?
+
+Benar...
+
+// Tetris - Mita
+Itu konsolmu?
+Terlihat sangat keren.

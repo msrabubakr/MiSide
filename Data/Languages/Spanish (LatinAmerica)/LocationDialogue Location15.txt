@@ -1,0 +1,221 @@
+
+¡Por fin te encontré!
+¿Por qué dejaste el núcleo?
+¡Te pedí que me esperaras ahí!
+
+Creí que te había pasado algo...
+
+Bueno, está bien...
+Encontré algo que podría sernos útil...
+creo que es un índice.
+¡Tenemos que revisar si funciona!
+¡Vamos! Te sacaré de aquí.
+La Mita Loca...
+parece estar ocupada con un nuevo jugador.
+Ojalá eso la mantenga entretenida y no se fije en nosotros...
+
+¿Mita?
+¡Espérame!
+
+
+¿Se te perdió algo, mi amor?
+¡¿Por qué no la saludas una vez más?!
+
+¡Mita...!
+
+¡Atrápala!
+
+
+¿Cómo es posible...?
+
+¿Quién eres?
+
+Tú... ¡estás viva!
+¿Me recuerdas?
+
+Disculpa, ¿te conozco?
+
+No...
+¿qué debo hacer ahora?
+No podré salir...
+
+¿A qué te refieres con... 'salir'?
+
+Espera...
+¿Es el anillo...?
+¿Y eso?
+
+Ah... sinceramente no tengo idea.
+
+¡Es el índice!
+¡Lo encontraste!
+
+La verdad, no comprendo que está pasando, cariño.
+
+Debemos regresar al núcleo.
+Y tú...
+tal vez deberías venir conmigo...
+
+¿Qué?
+Sí... claro.
+
+Espera aquí.
+
+Sí.
+Me sentaré justo aquí.
+
+
+Carajo...
+estuvo cerca.
+¿Lo... logramos?
+Bien.
+Estoy en la versión correcta.
+
+
+¡Hola!
+Eres un jugador, ¿verdad?
+¿Cuál es tu nombre?
+
+Quiero dejar este lugar...
+
+¿Ya te vas?
+¿Cómo llegaste aquí en primer lugar?
+Oh bueno...
+Está bien, puedes irte...
+Prueba con la puerta principal.
+¡Buena suerte!
+
+
+¿Una pared?
+Hmm, algo está mal.
+Tal vez...
+haya algo en el sótano que te ayude.
+Recientemente descubrí 
+una puerta en mi armario...
+Lleva a un sótano.
+Pero está lleno de basura,
+y varios dispositivos complicados.
+Uno te pide ingresar un código o algo así.
+La verdad, no lo entiendo bien.
+Y no sé si quiero hacerlo.
+Es... un lugar muy inquietante.
+¿Quieres echar un vistazo?
+
+Uh... está bien.
+
+// Player thinks
+Creo
+que no recuerda nada...
+¿Lo logramos?
+¿La restablecimos?
+Entonces lo único que falta
+es salir de este maldito juego...
+
+
+¡Espera!
+Me gustaría... darte un abrazo.
+
+¿Eh?
+// Hugs
+Fue lindo conocerte.
+
+Ah...
+pero es una pena
+que tú y yo... hayamos pasado
+tan poco tiempo juntos.
+
+Eh...
+¿de qué estás hablando?
+
+Quiero decir,
+que pudiste haberte quedado conmigo...
+Pero fue mi culpa...
+Ese armario y... los sonidos.
+Debí haberla... ¡¡MATADO ANTES!!
+
+Espera un momento,
+¿acaso...?
+¿Cómo puedes recordar eso?
+
+¡JA!
+¿Pensaste que sería tan fácil?
+Ay, qué iluso eres... jajaja.
+Igual que los demás jugadores...
+Y justo a tiempo. ¡Mira!
+Tu yo REAL
+ya no es
+necesario.
+Qué lástima, ¡upsie!
+
+De verdad...
+¿no funcionó...?
+No... te reinicié, estoy seguro que lo hice...
+
+¿Aún no lo entiendes...?
+¡JAJAJAJAJAJAJAJAJA!
+¡SOY TAN BUENA ACTRIZ!
+¡Debiste ver tu cara, cariño!
+¡Esto es... TAN divertido!
+
+¡¿Por qué eres así?!
+¡¿Cuál es tu problema?!
+
+Sí...
+¿cuál es mi problema?
+No lo sé...
+¿por qué no me lo dices TÚ?
+Dime por qué nunca seré una Mita real.
+¿Sabes? Mi versión...
+¡¡JAMÁS EXISTIÓ EN PRIMER LUGAR!!
+Yo sólo despelleje a esas muñecas,
+y me escondí bajo su piel...
+¡No hay forma de que
+PUEDAS REINICIARME! ¡¡JAJAJAJA!!
+
+No puedo creerlo...
+Tú...
+¡No hay nada de malo con ellas!
+¡Tú eres quien no debería existir!
+
+Y ahora tú también...
+Ah... me duele escuchar... eso de ti.
+¡Pero bueno!
+¡Es hora de que te vayas!
+¡Nos volveremos a ver!
+¡Ahora sí!
+¡¡HA LLEGADO EL MOMENTO
+DE SACARTE DE LA CONSOLA!!
+¡Adiosito!
+Tú serás mi cartucho favorito...
+el jugador con un nombre interesante.
+
+// core console - nope programm
+Ese probablemente no es.
+Ese tampoco es el correcto.
+No, mal.
+Ese no es.
+Debo de encontrar la opción de reiniciar personaje.
+
+// core console - nope version
+Esa es la versión incorrecta.
+Oops, error mio.
+Esa no es.
+Debo intentar con otra.
+
+// core console - nope index
+No es correcto.
+Índice equivocado.
+Debo cambiar el índice.
+Ese no es.
+
+// Why kitchen
+Oye... ¿tienes hambre?
+Resulta que soy muy buena cortando zanahorias, cariño. :)
+
+// Why bathroom
+¡Ay! Supongo que...
+Preferías estar solito aquí, ¿verdad?
+
+// Why bedroom back
+¿Estamos caminando en círculos?
+¿Por qué regresamos aquí?

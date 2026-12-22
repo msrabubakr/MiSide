@@ -1,0 +1,221 @@
+
+Tu si!
+Zašto si napustio Jezgro?
+Rekla sam ti da me sačekaš!
+
+Mislio sam da si otišla na duže vreme...
+
+Svakako...
+Mislim da sam pronašla nešto...
+Mislim da je to indeks broj...
+Moramo da proverimo da li radi!
+Idemo odavde.
+Mislim da je Luda Mita...
+trenutno zauzeta sa novim igračem.
+Nadajmo se da nas neće primetiti...
+
+Mita?
+Sačekaj me.
+
+
+Tražiš nešto?
+Upoznajte se ponovo!
+
+Mita...
+
+Hvala!
+
+
+Ti, prokleta...
+
+Ko si ti?
+
+Ti... Živa si!
+Zar me se ne sećaš?
+
+Znam li te?
+
+Šta se dešava...
+Šta treba da uradim sada?
+Ne mogu da pobegnem...
+
+Kako misliš "da pobegneš"?
+
+Čekaj...
+To je prsten...
+A ovo?
+
+Nemam pojma šta je ovo.
+
+To je indeks broj!
+Pronašla si ga!
+
+Ne znam šta da kažem.
+
+Moramo da se vratimo u Jezgro.
+A ti...
+Možda bi bilo bolje da pođeš sa mnom...
+
+Ha, šta?
+U redu...
+
+Čekaj me ovde.
+
+Okej.
+Sedeću ovde.
+
+
+Prokletstvo...
+To je bilo blizu.
+I... jesmo li uspeli?
+Dobro je.
+Na pravoj sam verziji.
+
+
+Ćao!
+Ti si igrač, zar ne?
+Kako se zoveš?
+
+Želim da napustim ovo mesto...
+
+Ideš tako brzo?
+Kako si uopšte i došao ovde?
+Ma...
+U redu, možeš otići...
+Probaj sa ulaznim vratima.
+Srećno sa tim!
+
+
+Zid?
+Hm, nešto nije u redu.
+Možda...
+ima nečega u podrumu što će ti pomoći.
+Skoro sam saznala
+da vrata mog ormara
+vode ka nekakvom podrumu.
+Ali dole je puno đubreta,
+smeća i puno korisne opreme.
+Moraš da ukucaš nekakav kod ili nešto.
+Ne razumem se baš.
+Niti me je briga.
+Takođe je i malo nelagodan, Hoću reći, veoma nelagodan.
+Hoćeš li da proveriš?
+
+Uh, u redu.
+
+// Player thinks
+Mislim
+da se ničega ne seća...
+Jesmo li uspeli?
+Jesmo li je resetovali?
+Onda, sve što treba da uradim
+jeste da napustim ovu prokletu igricu...
+
+
+Čekaj malo.
+Volela bih da te zagrlim.
+
+Ha?
+// Hugs
+Bilo je lepo videti te.
+
+Ah...
+baš šteta
+što nismo mogli
+da provedemo više vremena zajedno.
+
+Err...
+Šta hoćeš da kažeš?
+
+Hoću da kažem
+da si mogao ostati sa mnom...
+Za sve sam ja kriva...
+Taj ormar i... ti zvukovi.
+Trebalo je ranije da je UBIJEM!
+
+Čekaj malo,
+kako...?
+Kako se sećaš svega toga?
+
+HA!
+Stvarno si mislio da će biti tako lako?
+Stvarno si budala...
+Kao i svi ostali igrači...
+Uspeli smo, vidi!
+Pravi ti
+više
+nije potrebam.
+Praštaj, he-he.
+
+Ne mogu da verujem...
+Nismo uspeli...?
+Ne... resetovao sam te, siguran sam u to...
+
+I dalje ne kapiraš...
+Ha-ha-ha!
+Tako sam dobra glumica!
+Treba da vidiš svoju facu, šećeru!
+Ovo je tako zabavno!
+
+Zašto si ovakva?!
+Šta nije u redu sa tobom?!
+
+Da...
+Šta nije u redu sa mnom?
+Živo me interesuje...
+Zašto mi ti ne bi rekao zašto sam ovakva?
+Zašto nikada neću biti prava Mita?
+Moja verzija nikada
+nije ni postojala ovde!
+Samo derem kožu ovim naivnim budalama,
+krijući se ispod njihove kože...
+Ne postoji način
+da me resetuješ!
+
+Neverovatno...
+Ti...
+Nisu one problem!
+Ti si ta koja ne treba da postoji!
+
+I ti isto...
+Boli kad mi kažeš tako nešto.
+Ali opet!
+Vreme je da ideš!
+Uskoro ću te ponovo videti!
+Svi su spremni!
+Vreme je
+da te izvučemo iz konzole!
+Vidimo se uskoro!
+Bićeš moja omiljena kaseta...
+Igrač sa veoma interesantnim imenom.
+
+// core console - nope programm
+Verovatno nije ovo.
+Nije ni ovo.
+A ni ovo.
+Ne, nije ovo.
+Moram da nađem opciju za resetovanje karaktera.
+
+// core console - nope version
+Pogrešna verzija.
+Ups, moja greška.
+Nije ta.
+Druga verzija mi treba.
+
+// core console - nope index
+Nešto nije u redu
+sa indeks brojem.
+Moram da promenim indeks broj,
+ovaj nije taj.
+
+// Why kitchen
+Jesi li gladan?
+Dobra sam u sečenju šargarepa. :)
+
+// Why bathroom
+Ah, pretpostavljam
+da si želeo ovde da budeš sam?
+
+// Why bedroom back
+Zašto kružimo unaokolo?
+Zašto smo se vratili ovde?

@@ -1,0 +1,4 @@
+Encontra uma saída.
+Persegue as mini-pessoas até à saída.
+Fala com a Mita.
+Segue em frente.

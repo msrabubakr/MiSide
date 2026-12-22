@@ -1,0 +1,143 @@
+
+
+
+
+
+
+
+
+
+Ahoj, já jsem Mita!
+Jak se jmenuješ?
+Ráda tě poznávám, [player]!
+Um... [player],
+Předtím jsem trochu pospíchala a nechala tu nepořádek...
+Pomohl bys mi uklidit?
+Tyjo...
+Mockrát děkuji!
+
+[Player], kručí mi v bříšku...
+Mám velký hlad...
+Myslíš, že bys mi mohl pomoct sehnat ingredience na kuřecí vývar?
+Jupí! Máme všechno!
+Co takhle ho uvařit společně?
+
+
+Ahoj, [player]! Přemýšlela jsem, že bych si koupila přenosnou televizku.
+Nějakou malou s anténkou. Ideální na procházky, nemyslíš?
+Mimochodem, můžeš hrát hry abys vydělal peníze.
+Věděl jsi, že můžeš hrát hry a dostat za to peníze?
+
+Hurá! Dokázal jsi to! Máš dost na to, abys mi koupil tu přenosnou televizku!
+To je ona! Malá, přenosná a levná - přesně jak jsem chtěla.
+Děkuji!
+
+Ahoj, [player]! Jsem moc ráda za tvou pomoc.
+Ale... ta televizka? Byla super, ale už se rozbila.
+Každopádně, mohl bys mi pomoct přestěhovat tuhle skříň?
+Je strašně těžká... >.<
+Moc ti děkuju, zlatíčko! <3
+
+Ah, [player]! Byl to jen jeden den, ale už se mi tak hrozně stýskalo!
+Kéž bys mě mohl navštěvovat častěji.
+
+To je pro mě?
+Mockrát děkuji, opravdu!
+
+Ahoj, [player]! Tak jsem přemýšlela...
+Kéž bychom se mohli setkat osobně.
+Je škoda, že to nejde.
+Pořád mi pomáháš, každý den jsi ke mně tak laskavý...
+Kéž bych pro tebe taky mohla něco takového udělat.
+...
+Mám nápad!
+Teď jsme spolu. // Záměrně krkolomnější dialog
+Polož ten telefon.
+
+
+// T-shirt on the bed - Player
+Co děláš tady na posteli?
+// Rubik's Cube - Player
+No, nemůžu říct, že by mi k něčemu byla...
+Jednou jsem ji složil a pak už jsem se jí nikdy nedotkl.
+Beztak bych to podruhé nezvládl.
+// Computer
+Tak co tu máme...
+Sepsat seznam úkolů...
+Naskriptovat reakce postav,
+A možná se tam vejde i nějaké programování.
+// The airplane
+Pro let jako dělané!
+// Trash in the corner
+Fuj, vždycky zapomenu vynést odpadky...
+Ale tentokrát na to určitě nezapomenu!
+...Počkat, kdy že jsem si měl uklidit?
+// Photo of a cat on a watermelon
+Tak se mi líbila...
+Kočka na melounu.
+// Photo with a girl - Player
+Vůbec si nejsme podobní,
+Já a moje sestra.
+Ona je pořád někde venku,
+A já trčím doma.
+// Photo with people
+Hmm...
+Být kancelářskou krysou nám opravdu navrtalo
+Korporátní etiketu do hlavy, co?
+Pořád mi trochu chybí
+Ale
+Ani vlastně nevím
+Jestli je ještě někdy uvidím.
+...Počkat, proč tady tu fotku vůbec mám?
+
+
+
+
+
+
+
+
+// Nope name - Mita
+...
+Ale ne.
+To nepůjde.
+
+// Name - Developer
+Opravdu chceš použít jméno vývojáře?
+Jsem ráda, že je znáš, ale...
+
+// Bad name
+Byla bych radši, kdyby ses tak nejmenoval.
+Vůbec se mi to nelíbí.
+
+// Go restart
+Ne, takhle to určitě nepůjde. Začneme znovu.
+
+// Name with numbers
+Ty máš v jméně čísla? To už bylo tvoje jméno zabrané?
+Jak chceš, je to tvoje volba!
+
+// Name Mita
+Mita?
+Opravdu se chceš jmenovat stejně jako já?
+Nebo... se tak jmenuješ taky?
+Bez urážky, ale myslím si, že bych tu měla být jediná Mita. ♪
+
+// Day 10
+Jsi zpátky!
+Hej, nemůžu najít svůj hřeben...
+Pomůžeš mi ho najít?
+Zkus se podívat do nočního stolku - myslím, že jsem ho nechala tam.
+// Looked in the bedside table
+Hmm, tam není...
+Co takhle někde jinde?
+Jen se nedívej do trouby, dobře?
+Tam už jsem se dívala.
+// Looked into the stove
+Hej! Říkala jsem ti, ať se tam nedíváš!
+Otoč se, já to uklidím!
+...Hotovo. Pokračujme v hledání.
+A dělej, že jsi nic neviděl, ano? <3
+// Found a hairbrush
+Našel jsi ho! Mockrát děkuji!
+Co budeme dělat dál?

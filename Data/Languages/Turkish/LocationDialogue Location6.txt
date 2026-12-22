@@ -1,0 +1,149 @@
+
+Mita?
+
+Sen buraya nasıl geldin?
+
+Sen Mita'sın değil mi?
+Ama sende bir değişiklik var.
+
+Görüyorum ki dikkatlisin.
+Ve haklısın.
+Daha önce tanıştığın Mita ben değilim.
+Dikkat et,
+onun sinsi bir planı var.
+
+He, sinsice bir şey mi?
+
+Açıklamak için zaman yok.
+Bu işe yarar ise sana her şeyi anlatacağım.
+Koltuğun önündeki anahtarı getir.
+
+Ama...
+
+Sorularını sonraya sakla!
+Anahtarı ver.
+Bu yüzüğü al.
+Hm?
+Burada çıkmak istiyorsun, değil mi?
+Eh, evet...
+O zaman yüzüğü tak.
+İşe yarar bi alet.
+İleride muhtemelen ihtiyacın olacak.
+
+Peki...
+Bu arada ben,
+[player].
+
+Hmm,
+[player].
+Ben... Mita.
+
+
+
+
+
+
+
+// MitaKind quest 1
+Şu konsolu gördün mü?
+Al onu.
+
+Bu bir video mu?
+O yanındaki kim?
+
+İzlediğin şey şu anda gerçekleşiyor.
+O başka bir oyuncu.
+Mita onu kullanıyor.
+Seni de 
+bir kartuşa dönüştürmeyi deneyebilir.
+
+Buradan ACİLEN çıkmam gerek.
+Senin de öyle.
+
+Evet, çıkmalıyız.
+
+Yani diyorsun ki
+adamı kullanıyor.
+Kartuşu çekersem ne olur peki?
+
+Bu büyük ihtimal
+kartuşa geri alınamaz bir hasar verir.
+Bu da oyuncunun...
+öleceği anlamına geliyor tabii.
+
+...
+Kapatırsam ne olur ki?
+
+İşe yarayabilir...
+Denemeye değer. Kırmızı bir tuş var!
+Gördün mü?
+Buldum.
+Bas ona.
+
+// MitaKind quest 2
+Benim burada kalmam lazım.
+Oa sormam gereken sorularım var.
+Onun hakkında öğrenmem gereken şeyler var.
+Pek konuşmaya hevesli değil ama...
+
+// MitaKind quest 3
+Sana karşı dürüst olayım, burası benim sürümüm.
+Bir oyuncuyu ağırlıyordum.
+taa ki her şey birden değişene kadar.
+Sonra o çıkageldi...
+Ve oyuncuyu kartuşa çevirip
+beni de kilitledi.
+
+Bekle, oyuncuyu kartuşa çevirdi mi dedin?
+Öyle bir şey mi yapabiliyor?
+Neden ama?
+Oyuncuları ne yapıyor ki?
+
+Bariz bir şekilde delirmiş...
+Sadece bizimle eğleniyor ve bizi entrikalarına alet ediyor!
+Oyuncuları kartuşa çeviriyor...
+Bazıları ne olduğunu bile anlayamadı...
+Bazıları karşılık bile vermedi...
+Bu beklenmedik oldu...
+Bize yardım etmelisin!
+Ben mi? Nasıl?
+Sana ihtiyacım var!
+Bize yardım et, ben de sana yardım edeyim!
+Bu tek şansımız olabilir!
+Yüzük seni doğru sürüme götürecek.
+Seninle orada buluşurum.
+
+// MitaKind quest 4
+Halen tam olarak
+yukarıda ne gördüğümü anlamadım...
+O Mita...
+Beni öldürmeye mi çalışıyordu?
+
+Öldürmek mi?
+Aklında sandığından daha kötü bir son hazırlamış senin için...
+Acele etmen gerek.
+
+// Hide!
+Ah, siktir! Saklan!
+Ne?
+Çabuk, geliyor!
+Yüzüğü takip et, o seni güvenli bir yere götürecektir!
+
+
+Bakalım, bakalım, onun nerede olduğunu söyleyecek misin?
+
+Neden söyleyeyim?
+Onu öldürmeyeceksin değil mi?
+
+Yani söylemeyi reddediyorsun.
+Heh, meydan okumaları severim.
+Burada bir yerde olduğunu biliyorum.
+
+Bize karşı niye böylesin?
+Neler olduğunu bile söylemiyorsun!
+Ayrıca...
+Oyuncuları ne yapacaksın ki?
+Oyuncak değiller!
+Sana ne oldu böyle?!
+
+Yeter! Kes sesini, kukla!
