@@ -5,9 +5,9 @@ BepInEx/config/*peacemode*.cfg
 BepInEx/config/*alwaysai*.cfg
 *_UnlockBackup_*/
 
-# Katta o'yin arxivlari (o'rnatuvchi, o'chiruvchi, patchlar)
-!Setup/
-uninstclient/
+# Katta o'yin arxivlari (release orqali yuklanadi)
+!Setup/MiSide RePack by SE7EN/data-*.bin
+!Setup/patches/*/MiSide_Patch-1.bin
 7launcher/tools/
 7launcher/logs/
 
