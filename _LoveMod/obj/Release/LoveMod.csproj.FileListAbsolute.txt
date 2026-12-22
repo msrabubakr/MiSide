@@ -1,0 +1,10 @@
+D:\MiSide\_LoveMod\obj\Release\LoveMod.csproj.AssemblyReference.cache
+D:\MiSide\_LoveMod\obj\Release\LoveMod.GeneratedMSBuildEditorConfig.editorconfig
+D:\MiSide\_LoveMod\obj\Release\LoveMod.AssemblyInfoInputs.cache
+D:\MiSide\_LoveMod\obj\Release\LoveMod.AssemblyInfo.cs
+D:\MiSide\_LoveMod\obj\Release\LoveMod.csproj.CoreCompileInputs.cache
+D:\MiSide\_LoveMod\bin\Release\LoveMod.deps.json
+D:\MiSide\_LoveMod\bin\Release\LoveMod.dll
+D:\MiSide\_LoveMod\bin\Release\LoveMod.pdb
+D:\MiSide\_LoveMod\obj\Release\LoveMod.dll
+D:\MiSide\_LoveMod\obj\Release\LoveMod.pdb

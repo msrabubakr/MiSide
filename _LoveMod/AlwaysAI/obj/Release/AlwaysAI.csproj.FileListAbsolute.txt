@@ -1,0 +1,10 @@
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.csproj.AssemblyReference.cache
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.GeneratedMSBuildEditorConfig.editorconfig
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.AssemblyInfoInputs.cache
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.AssemblyInfo.cs
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.csproj.CoreCompileInputs.cache
+D:\MiSide\_LoveMod\AlwaysAI\bin\Release\AlwaysAI.deps.json
+D:\MiSide\_LoveMod\AlwaysAI\bin\Release\AlwaysAI.dll
+D:\MiSide\_LoveMod\AlwaysAI\bin\Release\AlwaysAI.pdb
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.dll
+D:\MiSide\_LoveMod\AlwaysAI\obj\Release\AlwaysAI.pdb

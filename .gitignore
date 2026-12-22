@@ -1,0 +1,22 @@
+# API kalitlari va configlar (yuklanmaydi)
+BepInEx/config/*.cfg
+!**/*.cfg.bak
+BepInEx/config/*peacemode*.cfg
+BepInEx/config/*alwaysai*.cfg
+*_UnlockBackup_*/
+
+# Katta o'yin arxivlari (o'rnatuvchi, o'chiruvchi, patchlar)
+!Setup/
+uninstclient/
+7launcher/tools/
+7launcher/logs/
+
+# Loglar
+BepInEx/LogOutput.log
+*.log
+LogOutput.log
+
+# Wav/Temp
+Temp/
+*.tmp
+_Recovered_*
