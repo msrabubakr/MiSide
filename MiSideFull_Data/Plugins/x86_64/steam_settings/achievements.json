@@ -1,0 +1,210 @@
+[
+  {
+    "description": "Он очень кислый!",
+    "displayName": "Кислое молоко",
+    "hidden": 0,
+    "icon": "achievement_images/a83bfaf9e0f824875b7ddde9f73e9ccf818b7903.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_WinFIght"
+  },
+  {
+    "description": "Так темно...",
+    "displayName": "Щелчок тьмы",
+    "hidden": 0,
+    "icon": "achievement_images/d0bfc112e758ef4b742d042c062ca36099b443e3.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_ClickShadow"
+  },
+  {
+    "description": "Сок из сока",
+    "displayName": "Мертвый сок",
+    "hidden": 0,
+    "icon": "achievement_images/a5b28862a6ffb308ea3595d3e2621ef130594e62.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_DeathJuice"
+  },
+  {
+    "description": "Лови снежок!",
+    "displayName": "Пингвинобеда!",
+    "hidden": 0,
+    "icon": "achievement_images/376ac6acce85dd9ed23ba39be07b84dc935aff2b.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_PinguinTusim"
+  },
+  {
+    "description": "Береги свою жизнь",
+    "displayName": "Сейф жизни",
+    "hidden": 0,
+    "icon": "achievement_images/80b2e3bc5641005be6001417d14c3fe9115bd904.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_safelife"
+  },
+  {
+    "description": "Ква-Ква",
+    "displayName": "Победа мухи",
+    "hidden": 0,
+    "icon": "achievement_images/8ccec6e6d4c6bc1e4ac37e4c784138da195caf8f.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_tetro"
+  },
+  {
+    "description": "Не забывай о нас",
+    "displayName": "О великая Мита!",
+    "hidden": 0,
+    "icon": "achievement_images/bfca3094413a8dd44d5acfebbbea10e6d4f71163.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_omta"
+  },
+  {
+    "description": "Да, я слежу за тобой!",
+    "displayName": "Я нашел тебя!",
+    "hidden": 0,
+    "icon": "achievement_images/2109fa69486b820e4dab95f72e2cf3969d24d88e.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_foundu"
+  },
+  {
+    "description": "Запах гречки?",
+    "displayName": "Вкусная любовь",
+    "hidden": 0,
+    "icon": "achievement_images/e2788f7ff3da471042345fc64852a8d08ec1a4e2.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_mmnice"
+  },
+  {
+    "description": "Могу остаться с тобой?",
+    "displayName": "Условия выполнены",
+    "hidden": 0,
+    "icon": "achievement_images/b4f5b7df5b2dd8950f82741e5dc3e0c6ec77cbae.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_none"
+  },
+  {
+    "description": "Врум-Врум...",
+    "displayName": "Разгоняйся!",
+    "hidden": 0,
+    "icon": "achievement_images/dcd2659117d183db021031c580e10d7d9b458301.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_wrumwrum"
+  },
+  {
+    "description": "Эй, Моя прическа!",
+    "displayName": "Шлеп по голове!",
+    "hidden": 0,
+    "icon": "achievement_images/2f9825720bf07cd45caa7147338e48e54f250fda.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_slaphead"
+  },
+  {
+    "description": "Кто следующий?",
+    "displayName": "Все игроки у меня",
+    "hidden": 0,
+    "icon": "achievement_images/514539a990103df4813506d71633598cb29ae9c0.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_cartridgeplayers"
+  },
+  {
+    "description": "Все они разные",
+    "displayName": "Привет Мита",
+    "hidden": 0,
+    "icon": "achievement_images/b6908a41c1f366273efb64f114a2388aa2305a54.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_mitastory"
+  },
+  {
+    "description": "Конечно конец!",
+    "displayName": "Это конец?",
+    "hidden": 0,
+    "icon": "achievement_images/1d844c077b40a829ac00eab478e8b5b8e7630d3c.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_final"
+  },
+  {
+    "description": "Вииуу!",
+    "displayName": "Разогнался до предела!",
+    "hidden": 0,
+    "icon": "achievement_images/a274665746075fdd1227909dd928b964e0c75a5d.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_racingfirst"
+  },
+  {
+    "description": "Какое-то описание?",
+    "displayName": "Какое-то достижение?",
+    "hidden": 0,
+    "icon": "achievement_images/8d29c9e8c6c51598d82df600338a05b2335dd3bc.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_achi"
+  },
+  {
+    "description": "Левый, Правый, Центр!",
+    "displayName": "Великий танец",
+    "hidden": 0,
+    "icon": "achievement_images/a7b093a4349bd6e486b58e69b1c36ad3a7beac70.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_greatdance"
+  },
+  {
+    "description": "Снова яблоки?",
+    "displayName": "Длинный хвост",
+    "hidden": 0,
+    "icon": "achievement_images/3a11efba17fadbfee1058ce4480859e8572fc655.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_applesnake"
+  },
+  {
+    "description": "Построй забор",
+    "displayName": "Ты не пройдешь!",
+    "hidden": 0,
+    "icon": "achievement_images/a1ee7e765c4f587b152fbda98f0fdfbe5e03cffb.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_stopu"
+  },
+  {
+    "description": "Ошибки не найдены",
+    "displayName": "Логи первой фазы",
+    "hidden": 0,
+    "icon": "achievement_images/e25b88873226a8381214bee908636e05beca4bec.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_logA"
+  },
+  {
+    "description": "Ошибка была устранена",
+    "displayName": "Логи второй фазы",
+    "hidden": 0,
+    "icon": "achievement_images/6f27e398e60859f83680c36b4fcd2213c1379e3a.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_logB"
+  },
+  {
+    "description": "Не в мою смену",
+    "displayName": "Адская победа",
+    "hidden": 0,
+    "icon": "achievement_images/dcb4069d119e2497d562af75209420b40234d455.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_hellwin"
+  },
+  {
+    "description": "Я сама аккуратность",
+    "displayName": "И без урона!?",
+    "hidden": 0,
+    "icon": "achievement_images/76bae5a142e2a724dd02f6a26df54530c8e62017.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_hellmegawin"
+  },
+  {
+    "description": "Не смотри на меня!",
+    "displayName": "Морковка",
+    "hidden": 0,
+    "icon": "achievement_images/04f84851c4866a9c0cfdb389242f0b3639feb7ef.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_carrot"
+  },
+  {
+    "description": "Изучил всю игру",
+    "displayName": "Задротище",
+    "hidden": 0,
+    "icon": "achievement_images/a28f960c6646a6fb28d8a34c6a4f2b5a7052cdbf.jpg",
+    "icongray": "achievement_images/b2e59be77964880c08f699e2de56199422952980.jpg",
+    "name": "ACHI_supermegapuperplayer"
+  }
+]

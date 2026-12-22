@@ -16,6 +16,11 @@ BepInEx/LogOutput.log
 *.log
 LogOutput.log
 
+# Katta .resS fayllar (GitHub 100MB limiti)
+*.assets.resS
+*.resource
+resources.assets
+
 # Wav/Temp
 Temp/
 *.tmp
